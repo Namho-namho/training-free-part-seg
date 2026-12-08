@@ -1,0 +1,266 @@
+{
+ "H1_0": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction asks for a part that can contain, prefer the region highlighting the interior or opening over the region highlighting the outer shell or rim.",
+  "keep": false,
+  "all": 99.547,
+  "part": 50.875,
+  "whole": 48.672,
+  "d": {
+   "all": 0.006,
+   "part": 0.007,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 6,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H1_1": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction requires grasping an object, select the region covering the handle rather than the functional head or tines.",
+  "keep": false,
+  "all": 97.109,
+  "part": 48.677,
+  "whole": 48.431,
+  "d": {
+   "all": -2.432,
+   "part": -2.191,
+   "whole": -0.241
+  },
+  "new_lost": 2,
+  "new_rec": 2,
+  "flips": 13,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H1_2": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the alternative region is a larger area that fully contains the default region, switch to the alternative if the instruction implies interacting with the whole object or a broader functional part.",
+  "keep": false,
+  "all": 99.204,
+  "part": 50.531,
+  "whole": 48.672,
+  "d": {
+   "all": -0.337,
+   "part": -0.337,
+   "whole": -0.0
+  },
+  "new_lost": 0,
+  "new_rec": 3,
+  "flips": 13,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H1_3": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the alternative region is a smaller, specific sub-part inside the default region, switch to it when the instruction targets a precise functional component like a hammer head.",
+  "keep": true,
+  "all": 101.076,
+  "part": 52.403,
+  "whole": 48.672,
+  "d": {
+   "all": 1.535,
+   "part": 1.535,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 2,
+  "flips": 11,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H1_4": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Do not assume the default region is correct simply because it covers the main body of the object; switch if the alternative highlights the specific functional part required by the verb.",
+  "keep": false,
+  "all": 98.497,
+  "part": 49.825,
+  "whole": 48.672,
+  "d": {
+   "all": -1.044,
+   "part": -1.043,
+   "whole": -0.0
+  },
+  "new_lost": 2,
+  "new_rec": 0,
+  "flips": 7,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H1_5": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When regions partly overlap, choose the one that most accurately isolates the specific functional area described by the instruction, even if the default seems more central.",
+  "keep": true,
+  "all": 100.403,
+  "part": 51.73,
+  "whole": 48.672,
+  "d": {
+   "all": 0.862,
+   "part": 0.862,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 1,
+  "flips": 4,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 20
+  }
+ },
+ "H2_0": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction asks for a part that can contain, prefer the region highlighting the specific opening or interior over a region covering the entire outer container.",
+  "keep": false,
+  "all": 126.604,
+  "part": 70.163,
+  "whole": 56.441,
+  "d": {
+   "all": -0.839,
+   "part": -0.839,
+   "whole": 0.0
+  },
+  "new_lost": 2,
+  "new_rec": 2,
+  "flips": 7,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 28
+  }
+ },
+ "H2_1": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "For instructions involving cutting, choose the region that fully encompasses the functional cutting edges rather than a partial or incomplete section of the blade.",
+  "keep": false,
+  "all": 124.244,
+  "part": 67.803,
+  "whole": 56.441,
+  "d": {
+   "all": -3.199,
+   "part": -3.199,
+   "whole": 0.0
+  },
+  "new_lost": 4,
+  "new_rec": 0,
+  "flips": 8,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 2,
+   "n": 28
+  }
+ },
+ "H2_2": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction requires supporting an object, select the region covering the functional head or load-bearing surface instead of the handle used for gripping.",
+  "keep": false,
+  "all": 126.942,
+  "part": 70.501,
+  "whole": 56.441,
+  "d": {
+   "all": -0.501,
+   "part": -0.501,
+   "whole": 0.0
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 1,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 28
+  }
+ },
+ "H2_3": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction is to grasp an object, prioritize the specific grip area over a larger region that includes non-gripping parts of the handle.",
+  "keep": false,
+  "all": 124.446,
+  "part": 68.666,
+  "whole": 55.78,
+  "d": {
+   "all": -2.997,
+   "part": -2.336,
+   "whole": -0.661
+  },
+  "new_lost": 2,
+  "new_rec": 0,
+  "flips": 13,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 28
+  }
+ },
+ "H2_4": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the alternative region is a small part inside the default region, keep the default region unless the instruction specifically targets that smaller sub-part.",
+  "keep": false,
+  "all": 125.952,
+  "part": 69.511,
+  "whole": 56.441,
+  "d": {
+   "all": -1.491,
+   "part": -1.491,
+   "whole": 0.0
+  },
+  "new_lost": 2,
+  "new_rec": 0,
+  "flips": 5,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 1,
+   "n": 28
+  }
+ },
+ "H2_5": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the default region is a small part inside a larger alternative region, keep the default region if it precisely marks the functional part required by the instruction.",
+  "keep": true,
+  "all": 127.771,
+  "part": 71.33,
+  "whole": 56.441,
+  "d": {
+   "all": 0.328,
+   "part": 0.328,
+   "whole": 0.0
+  },
+  "new_lost": 0,
+  "new_rec": 1,
+  "flips": 7,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 28
+  }
+ }
+}

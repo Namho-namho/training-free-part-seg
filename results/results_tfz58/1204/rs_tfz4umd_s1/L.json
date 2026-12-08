@@ -1,0 +1,13 @@
+{
+ "L": [
+  "If the alternative region is a smaller, specific sub-part inside the default region, switch to it when the instruction targets a precise functional component like a hammer head.",
+  "When regions partly overlap, choose the one that most accurately isolates the specific functional area described by the instruction, even if the default seems more central.",
+  "When the default region is a small part inside a larger alternative region, keep the default region if it precisely marks the functional part required by the instruction."
+ ],
+ "from_": [
+  "H1",
+  "H1",
+  "H2"
+ ],
+ "seed": 1
+}

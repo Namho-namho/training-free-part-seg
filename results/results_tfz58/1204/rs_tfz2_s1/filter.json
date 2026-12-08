@@ -1,0 +1,266 @@
+{
+ "H1_0": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction asks to grasp a tool like a knife, fork, or spoon, prefer the region highlighting the handle over the blade or working end, as handles are designed for safe gripping.",
+  "keep": true,
+  "all": 73.597,
+  "part": 43.66,
+  "whole": 29.937,
+  "d": {
+   "all": 3.728,
+   "part": 2.773,
+   "whole": 0.955
+  },
+  "new_lost": 0,
+  "new_rec": 4,
+  "flips": 8,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 0,
+   "n": 7
+  }
+ },
+ "H1_1": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction is to retrieve an entire object such as a book, blanket, or teapot, choose the region that covers the main body or the whole item rather than a small specific part like a cap, page, or quilted section.",
+  "keep": false,
+  "all": 62.659,
+  "part": 32.401,
+  "whole": 30.258,
+  "d": {
+   "all": -7.21,
+   "part": -8.486,
+   "whole": 1.276
+  },
+  "new_lost": 11,
+  "new_rec": 2,
+  "flips": 26,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H1_2": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the two regions are separate and one highlights the target object while the other highlights a background element or unrelated part, keep the region that clearly identifies the requested object.",
+  "keep": false,
+  "all": 65.404,
+  "part": 35.507,
+  "whole": 29.897,
+  "d": {
+   "all": -4.465,
+   "part": -5.38,
+   "whole": 0.915
+  },
+  "new_lost": 7,
+  "new_rec": 1,
+  "flips": 14,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H1_3": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the regions partly overlap and one is a vague or unnamed area while the other specifically names the target object, switch to the region that provides a clearer, more specific identification of the item.",
+  "keep": false,
+  "all": 66.687,
+  "part": 36.79,
+  "whole": 29.897,
+  "d": {
+   "all": -3.182,
+   "part": -4.097,
+   "whole": 0.915
+  },
+  "new_lost": 5,
+  "new_rec": 1,
+  "flips": 12,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 4,
+   "n": 7
+  }
+ },
+ "H1_4": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "For instructions to inspect a container like a flowerpot, select the region that encompasses the entire container rather than just a small fragment of it, ensuring the whole object can be examined.",
+  "keep": false,
+  "all": 66.186,
+  "part": 35.614,
+  "whole": 30.572,
+  "d": {
+   "all": -3.683,
+   "part": -5.273,
+   "whole": 1.59
+  },
+  "new_lost": 7,
+  "new_rec": 2,
+  "flips": 20,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H1_5": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the default region highlights a functional part like a handle for a graspable object, do not switch to a larger region that includes the entire object unless the instruction explicitly requires moving the whole assembly.",
+  "keep": true,
+  "all": 72.69,
+  "part": 42.794,
+  "whole": 29.897,
+  "d": {
+   "all": 2.821,
+   "part": 1.907,
+   "whole": 0.915
+  },
+  "new_lost": 0,
+  "new_rec": 3,
+  "flips": 9,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 0,
+   "n": 7
+  }
+ },
+ "H2_0": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction is to bring or pass an object, prefer the region highlighting a dedicated handle over the main body, as handles are specifically designed for secure gripping.",
+  "keep": true,
+  "all": 83.524,
+  "part": 44.067,
+  "whole": 39.457,
+  "d": {
+   "all": 3.621,
+   "part": 4.162,
+   "whole": -0.541
+  },
+  "new_lost": 1,
+  "new_rec": 5,
+  "flips": 14,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 0,
+   "n": 11
+  }
+ },
+ "H2_1": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction targets a specific part like a lid, cap, or control panel, choose the region that isolates that functional part rather than the entire object or a different component.",
+  "keep": false,
+  "all": 76.689,
+  "part": 36.136,
+  "whole": 40.553,
+  "d": {
+   "all": -3.214,
+   "part": -3.769,
+   "whole": 0.555
+  },
+  "new_lost": 5,
+  "new_rec": 2,
+  "flips": 13,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 11
+  }
+ },
+ "H2_2": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When one region is a small part inside a larger region, keep the larger region only if the task requires moving the whole object; otherwise, switch to the smaller region if it represents the specific functional part needed.",
+  "keep": false,
+  "all": 78.774,
+  "part": 38.222,
+  "whole": 40.551,
+  "d": {
+   "all": -1.129,
+   "part": -1.683,
+   "whole": 0.553
+  },
+  "new_lost": 2,
+  "new_rec": 1,
+  "flips": 8,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 11
+  }
+ },
+ "H2_3": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "For objects like scissors or tools, select the region highlighting the handle or grip area instead of the working end or the entire object, as the handle is the only safe and effective point to grasp.",
+  "keep": true,
+  "all": 83.452,
+  "part": 43.682,
+  "whole": 39.77,
+  "d": {
+   "all": 3.549,
+   "part": 3.777,
+   "whole": -0.228
+  },
+  "new_lost": 2,
+  "new_rec": 7,
+  "flips": 15,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 0,
+   "n": 11
+  }
+ },
+ "H2_4": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction asks for a specific item like a pillow, choose the region that clearly marks the pillow itself rather than the furniture it rests on or an unrelated surface.",
+  "keep": false,
+  "all": 74.083,
+  "part": 33.535,
+  "whole": 40.548,
+  "d": {
+   "all": -5.82,
+   "part": -6.37,
+   "whole": 0.55
+  },
+  "new_lost": 8,
+  "new_rec": 1,
+  "flips": 14,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 6,
+   "n": 11
+  }
+ },
+ "H2_5": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When regions partly overlap, avoid switching to a larger region that includes non-graspable parts like lenses or blades, and instead keep the region that focuses on the structural frame or handle.",
+  "keep": true,
+  "all": 83.011,
+  "part": 42.784,
+  "whole": 40.227,
+  "d": {
+   "all": 3.108,
+   "part": 2.879,
+   "whole": 0.229
+  },
+  "new_lost": 0,
+  "new_rec": 4,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 2,
+   "n": 11
+  }
+ }
+}

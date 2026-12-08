@@ -1,0 +1,506 @@
+{
+ "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25": {
+  "id": "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+  "trps": "Can you preheat the oven?",
+  "table": "C0: \"the oven cavity of the oven\". Whole object (covers 97% of the object). Found by 4 methods.\nC1: \"the handle of the oven\". Object part (covers 27% of the object). Found by 4 methods.\nC2: \"the knobs of the oven\". Object part (covers 1% of the object). Found by 2 methods.\nC3: \"an unnamed region\". Object part (covers 39% of the object). Found by 2 methods.\nC4: \"the door of the oven\". Object part (covers 32% of the object). Found by 3 methods.",
+  "choice": "C1",
+  "reason": "The handle of the oven (C1) is the part you would typically use to open the oven door to preheat it."
+ },
+ "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12": {
+  "id": "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+  "trps": "I need a toothbrush.",
+  "table": "C0: \"the toothpaste of the toothbrush holder\". Outside the object. Found by 4 methods.\nC1 (default candidate): \"the whole toothbrush holder\". Outside the object. Found by 9 methods.\nC2: \"the base of the toothbrush holder\". Object part (covers 16% of the object). Found by 3 methods.\nC3: \"the body of the toothbrush holder\". Object part (covers 65% of the object). Found by 3 methods.\nC4: \"the whole toothbrush holder (another region)\". Outside the object. Found by 2 methods.",
+  "choice": "C4",
+  "reason": "C4 is the correct region because it represents the entire toothbrush holder, which contains the toothbrush needed."
+ },
+ "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49": {
+  "id": "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49",
+  "trps": "Could you hand me the frying pan?",
+  "table": "C0: \"the interior of the frying pan\". Object part (covers 57% of the object). Found by 5 methods.\nC1 (default candidate): \"the handle of the frying pan\". Object part (covers 17% of the object). Found by 10 methods.\nC2: \"the blade of the frying pan\". Object part (covers 7% of the object). Found by 3 methods.\nC3: \"the rim of the frying pan\". Whole object (covers 82% of the object). Found by 3 methods.\nC4: \"the body of the frying pan\". Whole object (covers 99% of the object). Found by 7 methods.",
+  "choice": "C1",
+  "reason": "The handle of the frying pan (C1) is the part you would grasp to hand it over."
+ },
+ "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37": {
+  "id": "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37",
+  "trps": "Open the door.",
+  "table": "C0: \"the lid of the door\". Object part (covers 77% of the object). Found by 5 methods.\nC1: \"the door handle of the door\". Object part (covers 12% of the object). Found by 8 methods.\nC2 (default candidate): \"the handle of the door\". Object part (covers 6% of the object). Found by 10 methods.\nC3: \"the whole door\". Whole object (covers 87% of the object). Found by 3 methods.\nC4: \"the base of the door\". Object part (covers 6% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the door handle, which is the part used to open the door."
+ },
+ "ego_07603_D64D4E4ADD3DFBD95542AF5950F61F26_07_50": {
+  "id": "ego_07603_D64D4E4ADD3DFBD95542AF5950F61F26_07_50",
+  "trps": "Can you get me a spoon from the drawer?",
+  "table": "C0: \"the inner body of the bowl\". Whole object (covers 89% of the object). Found by 4 methods.\nC1: \"the body of the bowl\". Object part (covers 78% of the object). Found by 3 methods.\nC2: \"the handle of the spoon\". Object part (covers 7% of the object). Found by 3 methods.\nC3: \"the spoon of the bowl (another region)\". Object part (covers 3% of the object). Found by 6 methods.\nC4 (default candidate): \"the spoon of the bowl\". Object part (covers 10% of the object). Found by 8 methods.",
+  "choice": "C4",
+  "reason": "C4 is the spoon resting in the bowl, which is the object the instruction asks to retrieve."
+ },
+ "ego_12481_B23801FA2CCE45F8EEBA1DDCF8EC04CB_01_0": {
+  "id": "ego_12481_B23801FA2CCE45F8EEBA1DDCF8EC04CB_01_0",
+  "trps": "Find a pair of scissors.",
+  "table": "C0: \"the whole scissors\". Whole object (covers 95% of the object). Found by 5 methods.\nC1 (default candidate): \"the blade of the scissors\". Object part (covers 27% of the object). Found by 6 methods.\nC2: \"the handle of the scissors\". Object part (covers 64% of the object). Found by 3 methods.\nC3: \"the blades of the scissors\". Object part (covers 32% of the object). Found by 4 methods.\nC4: \"the blades of the scissors (another region)\". Object part (covers 9% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the correct region because it encompasses the entire pair of scissors, including both the blades and the handles."
+ },
+ "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72": {
+  "id": "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+  "trps": "Can you bring me a fork?",
+  "table": "C0 (default candidate): \"the fork of the plate\". Outside the object. Found by 8 methods.\nC1: \"the strawberry of the plate\". Whole object (covers 98% of the object). Found by 4 methods.\nC2: \"the tines of the fork\". Outside the object. Found by 4 methods.\nC3: \"the body of the plate\". Object part (covers 55% of the object). Found by 5 methods.\nC4: \"the yellow bowl of the plate\". Object part (covers 41% of the object). Found by 5 methods.",
+  "choice": "C0",
+  "reason": "C0 is the fork located to the left of the plate, making it the correct region to fulfill the request for a fork."
+ },
+ "ego_08133_9985216EA42C1161319FF2178A85405E_02_23": {
+  "id": "ego_08133_9985216EA42C1161319FF2178A85405E_02_23",
+  "trps": "I require a knife to cut the vegetables.",
+  "table": "C0 (default candidate): \"the blade of the knife\". Object part (covers 42% of the object). Found by 11 methods.\nC1: \"the tang of the knife\". Object part (covers 47% of the object). Found by 1 method.\nC2: \"the base of the knife\". Object part (covers 3% of the object). Found by 3 methods.\nC3: \"the knife of the cutlery\". Whole object (covers 95% of the object). Found by 7 methods.\nC4: \"the handle of the knife\". Object part (covers 56% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "C3 is the whole knife on the table, which is the tool needed to cut vegetables."
+ },
+ "ego_09016_7445FB271EB1D5DF8DFA816CBDFF78CF_03_32": {
+  "id": "ego_09016_7445FB271EB1D5DF8DFA816CBDFF78CF_03_32",
+  "trps": "Can you open the drawer for me, please?",
+  "table": "C0: \"the body of the drawer\". Object part (covers 61% of the object). Found by 4 methods.\nC1: \"the wooden surface of the drawer\". Whole object (covers 99% of the object). Found by 3 methods.\nC2 (default candidate): \"the handle of the drawer\". Outside the object. Found by 6 methods.\nC3: \"the whole drawer\". Object part (covers 11% of the object). Found by 3 methods.\nC4: \"the knob of the drawer\". Outside the object. Found by 5 methods.",
+  "choice": "C2",
+  "reason": "C2 is the handle of the drawer, which is used to open it."
+ },
+ "ego_08146_9C4FC0810461C2D6467ECAAEE13D0025_01_22": {
+  "id": "ego_08146_9C4FC0810461C2D6467ECAAEE13D0025_01_22",
+  "trps": "I need a knife.",
+  "table": "C0 (default candidate): \"the handle of the knife\". Object part (covers 75% of the object). Found by 11 methods.\nC1: \"the spine of the knife\". Whole object (covers 95% of the object). Found by 3 methods.\nC2: \"the whole knife (another region)\". Whole object (covers 85% of the object). Found by 2 methods.\nC3: \"the tang of the knife\". Whole object (covers 95% of the object). Found by 6 methods.\nC4: \"an unnamed region\". Object part (covers 5% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "C0 is the handle of the knife, which is the part you grip to use the knife for cutting."
+ },
+ "ego_12399_93DB1A2CFEC49546C9DAE3F920857D8F_02_0": {
+  "id": "ego_12399_93DB1A2CFEC49546C9DAE3F920857D8F_02_0",
+  "trps": "We need scissors.",
+  "table": "C0: \"the top of the table\". Object part (covers 59% of the object). Found by 4 methods.\nC1 (default candidate): \"the scissors of the table\". Object part (covers 1% of the object). Found by 8 methods.\nC2: \"the handle of the scissors\". Object part (covers 1% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Object part (covers 0% of the object). Found by 4 methods.\nC4: \"the table structure of the table\". Whole object (covers 80% of the object). Found by 5 methods.",
+  "choice": "C1",
+  "reason": "C1 is the correct region because it specifically identifies the scissors on the table, which are the object needed."
+ },
+ "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12": {
+  "id": "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+  "trps": "Can you hand me a spoon for stirring?",
+  "table": "C0: \"the handle of the spoon\". Outside the object. Found by 1 method.\nC1: \"the handle of the rice cooker\". Object part (covers 4% of the object). Found by 2 methods.\nC2: \"the lid of the rice cooker\". Object part (covers 34% of the object). Found by 6 methods.\nC3: \"the steam vent of the rice cooker\". Whole object (covers 98% of the object). Found by 5 methods.\nC4: \"an unnamed region\". Object part (covers 4% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "The handle of the rice cooker (C1) is the closest object resembling a spoon handle, making it the best match for the request."
+ },
+ "ego_12553_B6A5A567D70BC0D2DC7DD03503C78AB1_05_77": {
+  "id": "ego_12553_B6A5A567D70BC0D2DC7DD03503C78AB1_05_77",
+  "trps": "Please find a pair of scissors for me.",
+  "table": "C0 (default candidate): \"the handle of the scissors\". Whole object (covers 87% of the object). Found by 11 methods.\nC1: \"the metal blades of the scissors\". Object part (covers 8% of the object). Found by 4 methods.\nC2: \"the mouth of the scissors\". Object part (covers 14% of the object). Found by 5 methods.\nC3: \"the finger hole of the scissors (another region)\". Object part (covers 16% of the object). Found by 3 methods.\nC4: \"the whole scissors\". Whole object (covers 98% of the object). Found by 7 methods.",
+  "choice": "C4",
+  "reason": "C4 is the whole scissors, which is the complete object needed to fulfill the request for a pair of scissors."
+ },
+ "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73": {
+  "id": "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+  "trps": "Can you bring me a fork, please?",
+  "table": "C0 (default candidate): \"the handle of the fork\". Object part (covers 41% of the object). Found by 8 methods.\nC1: \"the handle of the fork (another region 2)\". Outside the object. Found by 1 method.\nC2: \"the handle of the fork (another region)\". Object part (covers 74% of the object). Found by 4 methods.\nC3: \"the fork of the cutlery\". Object part (covers 62% of the object). Found by 4 methods.\nC4: \"the tines of the fork\". Object part (covers 18% of the object). Found by 5 methods.",
+  "choice": "C3",
+  "reason": "C3 is the fork part of the cutlery set on the placemat, which directly answers the request for a fork."
+ },
+ "ego_07591_D3CEC2D6FFE7F40397E8BCD07A22875F_01_35": {
+  "id": "ego_07591_D3CEC2D6FFE7F40397E8BCD07A22875F_01_35",
+  "trps": "Can you hand me a spoon, please?",
+  "table": "C0: \"an unnamed region\". Object part (covers 1% of the object). Found by 4 methods.\nC1: \"the handle of the plate\". Object part (covers 5% of the object). Found by 3 methods.\nC2: \"the green plate of the plate\". Object part (covers 79% of the object). Found by 5 methods.\nC3 (default candidate): \"the spoon of the plate\". Object part (covers 11% of the object). Found by 13 methods.\nC4: \"the orange spoon of the plate\". Object part (covers 5% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "C3 is the orange spoon on the green plate, which is the object requested in the instruction."
+ },
+ "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70": {
+  "id": "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+  "trps": "I need a fork for dinner.",
+  "table": "C0: \"the fork of the cutlery (another region 3)\". Whole object (covers 96% of the object). Found by 2 methods.\nC1: \"the fork of the cutlery (another region)\". Object part (covers 24% of the object). Found by 2 methods.\nC2 (default candidate): \"the fork of the cutlery\". Object part (covers 48% of the object). Found by 13 methods.\nC3: \"the knife of the cutlery\". Object part (covers 47% of the object). Found by 6 methods.\nC4: \"the fork of the cutlery (another region 2)\". Object part (covers 20% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the fork on the napkin, which is the utensil needed for eating dinner."
+ },
+ "ego_09228_0C9683E73388D6F514BF2F81C75785AD_04_13": {
+  "id": "ego_09228_0C9683E73388D6F514BF2F81C75785AD_04_13",
+  "trps": "Please hand me the toothbrush.",
+  "table": "C0: \"the lid of the toothbrush\". Object part (covers 18% of the object). Found by 4 methods.\nC1 (default candidate): \"the handle of the toothbrush\". Object part (covers 51% of the object). Found by 5 methods.\nC2: \"the head of the toothbrush (another region)\". Whole object (covers 93% of the object). Found by 2 methods.\nC3: \"an unnamed region\". Object part (covers 47% of the object). Found by 4 methods.\nC4: \"the handle of the toothbrush (another region)\". Object part (covers 8% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "C1 is the handle of the toothbrush, which is the part typically held and used for brushing teeth."
+ },
+ "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41": {
+  "id": "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41",
+  "trps": "Please open the door.",
+  "table": "C0: \"the lid of the door\". Object part (covers 56% of the object). Found by 6 methods.\nC1: \"the base of the door\". Object part (covers 3% of the object). Found by 2 methods.\nC2 (default candidate): \"the handle of the door\". Object part (covers 2% of the object). Found by 11 methods.\nC3: \"the door handle of the door\". Object part (covers 5% of the object). Found by 8 methods.\nC4: \"the door frame of the door\". Object part (covers 7% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "C2 is the door handle, which is the part used to open the door."
+ },
+ "ego_07604_D64D4E4ADD3DFBD95542AF5950F61F26_07_51": {
+  "id": "ego_07604_D64D4E4ADD3DFBD95542AF5950F61F26_07_51",
+  "trps": "Can you find me a spoon?",
+  "table": "C0 (default candidate): \"the handle of the spoon\". Object part (covers 70% of the object). Found by 6 methods.\nC1: \"the neck of the spoon\". Object part (covers 57% of the object). Found by 3 methods.\nC2: \"an unnamed region\". Outside the object. Found by 4 methods.\nC3: \"the spoon of the bowl\". Whole object (covers 98% of the object). Found by 3 methods.\nC4: \"the handle of the spoon (another region)\". Object part (covers 27% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "C3 is the whole spoon inside the bowl, which directly answers the request to find a spoon."
+ },
+ "ego_00609_6DB4BC4B04465928B8551EB7A7D980C6_03_35": {
+  "id": "ego_00609_6DB4BC4B04465928B8551EB7A7D980C6_03_35",
+  "trps": "Can you please find a blanket for me?",
+  "table": "C0: \"an unnamed region\". Object part (covers 3% of the object). Found by 5 methods.\nC1: \"the striped border of the blanket\". Object part (covers 12% of the object). Found by 4 methods.\nC2: \"the soft texture of the blanket\". Object part (covers 77% of the object). Found by 3 methods.\nC3 (default candidate): \"the quilted section of the blanket\". Object part (covers 25% of the object). Found by 13 methods.\nC4: \"the quilt of the bed\". Object part (covers 51% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "C3 is the quilted section of the blanket, which is the most prominent and identifiable part of the blanket in the photo."
+ },
+ "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30": {
+  "id": "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+  "trps": "Could you reach for the bottle on the table?",
+  "table": "C0: \"the whole bottle\". Whole object (covers 98% of the object). Found by 1 method.\nC1: \"the neck of the bottle\". Whole object (covers 98% of the object). Found by 4 methods.\nC2: \"the top of the bottle\". Object part (covers 9% of the object). Found by 3 methods.\nC3: \"an unnamed region\". Object part (covers 48% of the object). Found by 4 methods.\nC4 (default candidate): \"the lid of the bottle\". Object part (covers 50% of the object). Found by 11 methods.",
+  "choice": "C1",
+  "reason": "C1 is the neck of the bottle, which is the part you would typically grasp to pick up the bottle."
+ },
+ "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102": {
+  "id": "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102",
+  "trps": "Please hand me the book.",
+  "table": "C0: \"the lid of the book\". Object part (covers 3% of the object). Found by 3 methods.\nC1: \"the spine of the book\". Object part (covers 20% of the object). Found by 3 methods.\nC2 (default candidate): \"the cover of the book\". Object part (covers 7% of the object). Found by 10 methods.\nC3: \"the handle of the book\". Object part (covers 15% of the object). Found by 5 methods.\nC4: \"the pages of the book\". Object part (covers 50% of the object). Found by 6 methods.",
+  "choice": "C4",
+  "reason": "C4 is the region that answers the instruction because it represents the pages of the book, which are the main part of the book that one would typically hand over."
+ },
+ "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59": {
+  "id": "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+  "trps": "Can you inspect the flowerpot?",
+  "table": "C0 (default candidate): \"the flowerpot of the plant\". Object part (covers 31% of the object). Found by 9 methods.\nC1: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC2: \"the leaves of the plant\". Object part (covers 5% of the object). Found by 2 methods.\nC3: \"the stem of the plant\". Object part (covers 68% of the object). Found by 3 methods.\nC4: \"the pot of the plant\". Whole object (covers 94% of the object). Found by 4 methods.",
+  "choice": "C4",
+  "reason": "C4 is the white container holding the plant, which is the flowerpot."
+ },
+ "ego_05259_703EA2F97BF1EC438E3837B274E092BD_03_51": {
+  "id": "ego_05259_703EA2F97BF1EC438E3837B274E092BD_03_51",
+  "trps": "I need sunglasses for the outdoor.",
+  "table": "C0: \"the frame of the sunglasses\". Whole object (covers 86% of the object). Found by 4 methods.\nC1: \"the nose pad of the sunglasses\". Object part (covers 3% of the object). Found by 3 methods.\nC2: \"the mouth of the sunglasses\". Object part (covers 12% of the object). Found by 4 methods.\nC3: \"the nose pad of the sunglasses (another region)\". Object part (covers 12% of the object). Found by 5 methods.\nC4 (default candidate): \"the lens of the sunglasses\". Object part (covers 41% of the object). Found by 7 methods.",
+  "choice": "C0",
+  "reason": "C0 is the frame of the sunglasses, which is the main part needed for wearing them outdoors."
+ },
+ "ego_00351_ECBA6EAEB03E90F85F30918AC1AD644A_08_126": {
+  "id": "ego_00351_ECBA6EAEB03E90F85F30918AC1AD644A_08_126",
+  "trps": "Please pick up the book.",
+  "table": "C0: \"the whole book\". Whole object (covers 100% of the object). Found by 1 method.\nC1: \"the background of the book\". Whole object (covers 92% of the object). Found by 2 methods.\nC2: \"the pen of the book\". Object part (covers 8% of the object). Found by 2 methods.\nC3: \"an unnamed region\". Object part (covers 2% of the object). Found by 2 methods.\nC4: \"the cover of the book\". Outside the object. Found by 2 methods.",
+  "choice": "C0",
+  "reason": "C0 is the entire book, which is the main object on the table, making it the correct region to pick up."
+ },
+ "ego_03156_601066D3340A901C7832674D9BAAE45A_04_44": {
+  "id": "ego_03156_601066D3340A901C7832674D9BAAE45A_04_44",
+  "trps": "Fetch the computer mouse.",
+  "table": "C0: \"the whole computer mouse (another region)\". Whole object (covers 97% of the object). Found by 2 methods.\nC1: \"the lid of the computer mouse\". Object part (covers 63% of the object). Found by 2 methods.\nC2: \"the right button of the computer mouse\". Object part (covers 75% of the object). Found by 1 method.\nC3: \"the scroll wheel of the computer mouse\". Object part (covers 77% of the object). Found by 2 methods.\nC4: \"the whole computer mouse\". Whole object (covers 97% of the object). Found by 8 methods.",
+  "choice": "C4",
+  "reason": "C4 is the region that answers the instruction because it represents the whole computer mouse, which is the object to be fetched."
+ },
+ "ego_02429_6F7B505905C840178821B0C0B6E43867_02_20": {
+  "id": "ego_02429_6F7B505905C840178821B0C0B6E43867_02_20",
+  "trps": "Can you find a teddy bear?",
+  "table": "C0 (default candidate): \"the head of the teddy bear\". Object part (covers 31% of the object). Found by 4 methods.\nC1: \"the legs of the teddy bear\". Object part (covers 64% of the object). Found by 2 methods.\nC2: \"an unnamed region\". Object part (covers 31% of the object). Found by 4 methods.\nC3: \"the ears of the teddy bear\". Object part (covers 5% of the object). Found by 3 methods.\nC4: \"the stuffed dog of the basket\". Whole object (covers 86% of the object). Found by 7 methods.",
+  "choice": "C4",
+  "reason": "C4 is the region that answers the instruction because it represents the whole stuffed dog, which is the closest match to a teddy bear in the image."
+ },
+ "ego_00432_6ADCEB30C904A80F93E95B3910E8810D_02_59": {
+  "id": "ego_00432_6ADCEB30C904A80F93E95B3910E8810D_02_59",
+  "trps": "Please hand me the book.",
+  "table": "C0: \"the handle of the kettle\". No object mask. Found by 1 method.\nC1: \"the text of the book\". No object mask. Found by 1 method.\nC2: \"the spine of the book\". No object mask. Found by 2 methods.\nC3: \"the illustration of the book\". No object mask. Found by 1 method.\nC4: \"the title of the book\". No object mask. Found by 1 method.",
+  "choice": "C2",
+  "reason": "The spine of the book is visible on the table, making it the region that answers the instruction to hand over the book."
+ },
+ "ego_00623_C37723C8D23A87481225EDF67232B622_02_18": {
+  "id": "ego_00623_C37723C8D23A87481225EDF67232B622_02_18",
+  "trps": "Can you hand me a blanket?",
+  "table": "C0 (default candidate): \"the blanket of the bed\". Outside the object. Found by 10 methods.\nC1: \"an unnamed region\". Outside the object. Found by 3 methods.\nC2: \"the pillows of the bed\". Outside the object. Found by 2 methods.\nC3: \"the body of the bed\". Whole object (covers 99% of the object). Found by 5 methods.\nC4: \"the stuffed unicorn of the bed\". Outside the object. Found by 2 methods.",
+  "choice": "C0",
+  "reason": "C0 is the white quilted blanket on the right side of the bed, matching the request for a blanket."
+ },
+ "ego_01964_3C08B6D06EAC7CE024C86A7C7CE7C66E_07_4": {
+  "id": "ego_01964_3C08B6D06EAC7CE024C86A7C7CE7C66E_07_4",
+  "trps": "Can you bring me a box, please?",
+  "table": "C0 (default candidate): \"the whole sunglasses case\". Object part (covers 78% of the object). Found by 8 methods.\nC1: \"the handle of the sunglasses case\". Object part (covers 5% of the object). Found by 3 methods.\nC2: \"the frame of the sunglasses case\". Whole object (covers 98% of the object). Found by 7 methods.\nC3: \"the lid of the sunglasses case (another region)\". Object part (covers 47% of the object). Found by 3 methods.\nC4: \"the lid of the sunglasses case\". Object part (covers 10% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the sunglasses case, which is a box-like object on the floor."
+ },
+ "ego_01201_BDE4D56EC83D464731863813403F0F17_05_39": {
+  "id": "ego_01201_BDE4D56EC83D464731863813403F0F17_05_39",
+  "trps": "I need the remote control. Can you find it for me?",
+  "table": "C0: \"an unnamed region\". Object part (covers 21% of the object). Found by 3 methods.\nC1 (default candidate): \"the whole remote control\". Whole object (covers 99% of the object). Found by 11 methods.\nC2: \"the whole remote control (another region)\". Whole object (covers 97% of the object). Found by 1 method.\nC3: \"the white body of the remote control\". Object part (covers 75% of the object). Found by 3 methods.\nC4: \"the whole remote control (another region 2)\". Whole object (covers 87% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "C1 is the correct region because it encompasses the entire remote control, which is the object you are looking for."
+ },
+ "ego_05402_BBE91BEC9D639BDF47A17C352C678A4E_04_63": {
+  "id": "ego_05402_BBE91BEC9D639BDF47A17C352C678A4E_04_63",
+  "trps": "I need a sun hat for the beach.",
+  "table": "C0: \"the band of the sun hat\". Object part (covers 2% of the object). Found by 4 methods.\nC1: \"the whole sun hat\". Object part (covers 52% of the object). Found by 8 methods.\nC2: \"the crown of the sun hat\". Object part (covers 26% of the object). Found by 3 methods.\nC3: \"the mouth of the sun hat\". Object part (covers 22% of the object). Found by 5 methods.\nC4 (default candidate): \"the brim of the sun hat\". Object part (covers 27% of the object). Found by 7 methods.",
+  "choice": "C1",
+  "reason": "C1 is the whole sun hat, which is the complete object needed for beach use."
+ },
+ "ego_01475_170AB9AA648A92B923FF4A2CF6B4102C_02_9": {
+  "id": "ego_01475_170AB9AA648A92B923FF4A2CF6B4102C_02_9",
+  "trps": "I require some paper.",
+  "table": "C0: \"the base of the kettle\". Object part (covers 7% of the object). Found by 4 methods.\nC1 (default candidate): \"the label of the kettle\". Object part (covers 2% of the object). Found by 8 methods.\nC2: \"the label of the kettle (another region)\". Object part (covers 0% of the object). Found by 1 method.\nC3: \"the lid of the kettle\". Whole object (covers 100% of the object). Found by 3 methods.\nC4: \"an unnamed region\". Outside the object. Found by 4 methods.",
+  "choice": "C4",
+  "reason": "C4 is the region that answers the instruction because it includes the pink sticky note on the table, which is a type of paper."
+ },
+ "ego_01206_6F6725355E85B980B1A1F166F61D4399_05_93": {
+  "id": "ego_01206_6F6725355E85B980B1A1F166F61D4399_05_93",
+  "trps": "Find the remote control for me, please.",
+  "table": "C0: \"the remote control of the remote\". Object part (covers 69% of the object). Found by 9 methods.\nC1: \"the volume up button of the remote control\". Object part (covers 5% of the object). Found by 5 methods.\nC2: \"an unnamed region\". Object part (covers 0% of the object). Found by 2 methods.\nC3: \"the microphone button of the remote control\". Object part (covers 2% of the object). Found by 4 methods.\nC4 (default candidate): \"the button of the remote control\". Object part (covers 11% of the object). Found by 8 methods.",
+  "choice": "C0",
+  "reason": "C0 is the remote control, as it is the main object with buttons and a microphone, matching the instruction."
+ },
+ "ego_06901_844F9F6E20362BAA8EA968EF5450E837_01_88": {
+  "id": "ego_06901_844F9F6E20362BAA8EA968EF5450E837_01_88",
+  "trps": "Can you show me the necklace, please?",
+  "table": "C0 (default candidate): \"the whole necklace\". Whole object (covers 82% of the object). Found by 9 methods.\nC1: \"an unnamed region\". Object part (covers 3% of the object). Found by 5 methods.\nC2: \"the clasp of the necklace\". Object part (covers 2% of the object). Found by 3 methods.\nC3: \"the rope chain of the necklace\". Outside the object. Found by 3 methods.\nC4: \"the blade of the necklace\". Object part (covers 5% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the region that answers the instruction because it encompasses the entire necklace, including the chain and all the pendant stones."
+ },
+ "ego_00356_79F3D944AA0EF521AE082DF5414105B7_09_64": {
+  "id": "ego_00356_79F3D944AA0EF521AE082DF5414105B7_09_64",
+  "trps": "Could you pass me a book from the shelf?",
+  "table": "C0: \"the title of the book\". Object part (covers 12% of the object). Found by 4 methods.\nC1 (default candidate): \"the cover of the book\". Whole object (covers 99% of the object). Found by 14 methods.\nC2: \"the edges of the book\". Object part (covers 14% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Object part (covers 2% of the object). Found by 2 methods.\nC4: \"the lid of the book (another region)\". Object part (covers 20% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "C1 is the whole book on the floor, which is the object to be passed."
+ },
+ "ego_01247_FD7AF4F0A015C78F2623E06331B9A0EA_02_51": {
+  "id": "ego_01247_FD7AF4F0A015C78F2623E06331B9A0EA_02_51",
+  "trps": "Can you grab the remote control for me?",
+  "table": "C0: \"an unnamed region\". Object part (covers 0% of the object). Found by 4 methods.\nC1 (default candidate): \"the buttons of the remote control\". Object part (covers 8% of the object). Found by 3 methods.\nC2: \"the ok button of the remote control\". Object part (covers 6% of the object). Found by 4 methods.\nC3: \"the channel keys of the remote control\". Object part (covers 58% of the object). Found by 9 methods.\nC4: \"the buttons of the remote control (another region)\". Object part (covers 23% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "C3 is the region that answers the instruction because it covers the channel keys, which are part of the remote control."
+ },
+ "ego_00451_452009E293DB42A07B8FDD90D80B07A0_06_77": {
+  "id": "ego_00451_452009E293DB42A07B8FDD90D80B07A0_06_77",
+  "trps": "Can you hand me a pen?",
+  "table": "C0: \"an unnamed region\". Object part (covers 3% of the object). Found by 2 methods.\nC1: \"the cap of the pen\". Object part (covers 8% of the object). Found by 3 methods.\nC2: \"the clip of the pen\". Object part (covers 12% of the object). Found by 3 methods.\nC3: \"the refill of the pen\". Object part (covers 79% of the object). Found by 6 methods.\nC4 (default candidate): \"the whole pen\". Whole object (covers 95% of the object). Found by 11 methods.",
+  "choice": "C4",
+  "reason": "C4 is the whole pen, which is the object requested in the instruction."
+ },
+ "ego_01231_BFB4250A53B319EE6D31E3B81DDEE67D_01_107": {
+  "id": "ego_01231_BFB4250A53B319EE6D31E3B81DDEE67D_01_107",
+  "trps": "Fetch the remote control for me, please.",
+  "table": "C0: \"the logo of the remote control\". Object part (covers 0% of the object). Found by 2 methods.\nC1: \"the directional pad of the remote control\". Object part (covers 9% of the object). Found by 3 methods.\nC2: \"the power button of the remote control\". Object part (covers 0% of the object). Found by 2 methods.\nC3: \"an unnamed region\". Object part (covers 0% of the object). Found by 4 methods.\nC4 (default candidate): \"the whole remote control\". Object part (covers 19% of the object). Found by 11 methods.",
+  "choice": "C4",
+  "reason": "C4 is the whole remote control, which is the object requested to be fetched."
+ },
+ "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53": {
+  "id": "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+  "trps": "Can you grab a plate for me?",
+  "table": "C0 (default candidate): \"the plate of the stove\". Object part (covers 29% of the object). Found by 6 methods.\nC1: \"the gas pot of the stove\". Object part (covers 11% of the object). Found by 3 methods.\nC2: \"the frying pan of the stove\". Object part (covers 8% of the object). Found by 7 methods.\nC3: \"the body of the stove\". Object part (covers 65% of the object). Found by 4 methods.\nC4: \"the lid of the stove\". Object part (covers 4% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the frying pan on the stove, which is a type of plate used for cooking."
+ },
+ "ego_00637_596A1280E4829380214B5F1ED1AA70E4_10_73": {
+  "id": "ego_00637_596A1280E4829380214B5F1ED1AA70E4_10_73",
+  "trps": "Can you hand me the blanket?",
+  "table": "C0: \"the top of the table\". Object part (covers 72% of the object). Found by 2 methods.\nC1: \"the whole table\". Whole object (covers 82% of the object). Found by 2 methods.\nC2: \"the blanket of the table\". Outside the object. Found by 3 methods.\nC3: \"the table frame of the table\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"an unnamed region\". Outside the object. Found by 2 methods.",
+  "choice": "C2",
+  "reason": "C2 is the blanket on the table, which is the object requested in the instruction."
+ },
+ "ego_01640_2C8F34049332DE2E938CF78360FA5139_09_86": {
+  "id": "ego_01640_2C8F34049332DE2E938CF78360FA5139_09_86",
+  "trps": "Can you hand me a bottle, please?",
+  "table": "C0: \"the label of the bottle\". Object part (covers 22% of the object). Found by 7 methods.\nC1: \"an unnamed region\". Object part (covers 2% of the object). Found by 4 methods.\nC2: \"the cap of the bottle\". Object part (covers 3% of the object). Found by 6 methods.\nC3: \"the heel of the bottle\". Object part (covers 8% of the object). Found by 5 methods.\nC4 (default candidate): \"the whole bottle\". Object part (covers 46% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "C4 is the whole bottle, which is the complete object requested in the instruction."
+ },
+ "ego_03775_62BF4D298BB45A96CEE8C1592386A4A3_09_86": {
+  "id": "ego_03775_62BF4D298BB45A96CEE8C1592386A4A3_09_86",
+  "trps": "Could you hand me the wallet, please?",
+  "table": "C0: \"the mattress of the bed\". Object part (covers 65% of the object). Found by 5 methods.\nC1: \"the whole bed\". Whole object (covers 99% of the object). Found by 5 methods.\nC2: \"an unnamed region\". Object part (covers 1% of the object). Found by 4 methods.\nC3: \"the wallet of the bed\". Object part (covers 0% of the object). Found by 1 method.\nC4: \"the bed frame of the bed\". Outside the object. Found by 1 method.",
+  "choice": "C3",
+  "reason": "C3 is the region that answers the instruction because it specifically refers to the wallet, which is the object requested."
+ },
+ "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11": {
+  "id": "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+  "trps": "Can you hand me a book from the shelf?",
+  "table": "C0: \"an unnamed region\". Outside the object. Found by 4 methods.\nC1: \"the wall art of the bookshelf\". Outside the object. Found by 2 methods.\nC2 (default candidate): \"the whole bookshelf\". Outside the object. Found by 3 methods.\nC3: \"the wall art of the bookshelf (another region)\". Outside the object. Found by 2 methods.\nC4: \"the body of the bookshelf (another region)\". Whole object (covers 95% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "C2 is the whole bookshelf, which contains the books that can be handed over."
+ },
+ "ego_00900_50A946CDA24F5BA4057E5590DE0772D7_01_0": {
+  "id": "ego_00900_50A946CDA24F5BA4057E5590DE0772D7_01_0",
+  "trps": "Can you find a poster for the wall?",
+  "table": "C0: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC1: \"the whole framed map\". Whole object (covers 97% of the object). Found by 8 methods.\nC2: \"the map of the frame\". Object part (covers 64% of the object). Found by 2 methods.\nC3: \"the whole frame\". Whole object (covers 96% of the object). Found by 1 method.\nC4: \"the map of the poster\". Whole object (covers 83% of the object). Found by 2 methods.",
+  "choice": "C4",
+  "reason": "C4 is the map content within the frame, which functions as the poster on the wall."
+ },
+ "ego_01551_392AA0223BD6D5987646221F7283D75E_01_108": {
+  "id": "ego_01551_392AA0223BD6D5987646221F7283D75E_01_108",
+  "trps": "Bring me a bottle.",
+  "table": "C0: \"the top of the bottle\". Object part (covers 3% of the object). Found by 3 methods.\nC1: \"an unnamed region\". Object part (covers 0% of the object). Found by 4 methods.\nC2: \"the whole bottle\". Object part (covers 51% of the object). Found by 8 methods.\nC3 (default candidate): \"the cap of the bottle\". Object part (covers 7% of the object). Found by 10 methods.\nC4: \"the body of the bottle\". Object part (covers 45% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the whole bottle, which is the complete object requested by the instruction."
+ },
+ "ego_00757_00B3E0EADC405AF880479D0DBE7BD981_04_48": {
+  "id": "ego_00757_00B3E0EADC405AF880479D0DBE7BD981_04_48",
+  "trps": "I need a pillow, could you bring one for me?",
+  "table": "C0: \"the back cushion of the sofa\". Object part (covers 23% of the object). Found by 8 methods.\nC1: \"the fabric of the sofa\". Whole object (covers 98% of the object). Found by 3 methods.\nC2: \"the fabric of the sofa (another region)\". Object part (covers 8% of the object). Found by 1 method.\nC3 (default candidate): \"the backrest of the sofa\". Object part (covers 14% of the object). Found by 9 methods.\nC4: \"the seat cushion of the sofa\". Object part (covers 50% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "C0 is the back cushion of the sofa, which is a type of pillow."
+ },
+ "ego_00300_696851DDE77934B3FFA4B9E1A318D5BD_08_64": {
+  "id": "ego_00300_696851DDE77934B3FFA4B9E1A318D5BD_08_64",
+  "trps": "Pick up the book from the table.",
+  "table": "C0: \"the edges of the book\". Outside the object. Found by 1 method.\nC1: \"an unnamed region\". Object part (covers 63% of the object). Found by 3 methods.\nC2: \"the text of the book\". Outside the object. Found by 2 methods.\nC3: \"the whole book (another region)\". Whole object (covers 98% of the object). Found by 1 method.\nC4: \"the whole book\". Whole object (covers 95% of the object). Found by 4 methods.",
+  "choice": "C4",
+  "reason": "C4 is the whole book on the table, making it the correct region to pick up."
+ },
+ "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80": {
+  "id": "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+  "trps": "Could you bring a plate for me, please?",
+  "table": "C0 (default candidate): \"the plate of the kitchen counter\". Outside the object. Found by 3 methods.\nC1: \"the plate of the countertop\". Outside the object. Found by 3 methods.\nC2: \"the body of the kitchen counter\". Whole object (covers 100% of the object). Found by 4 methods.\nC3: \"the plate of the kitchen counter (another region 2)\". Outside the object. Found by 2 methods.\nC4: \"the plate of the kitchen counter (another region)\". Outside the object. Found by 5 methods.",
+  "choice": "C4",
+  "reason": "C4 is the small white plate with a knife on it, located on the kitchen counter, which is the object requested."
+ },
+ "ego_06625_486F6C2967C1385734B029C34FFA000E_08_12": {
+  "id": "ego_06625_486F6C2967C1385734B029C34FFA000E_08_12",
+  "trps": "Pass me the glove, please.",
+  "table": "C0 (default candidate): \"the glove of the dish rack\". Outside the object. Found by 4 methods.\nC1: \"the utensil holder of the dish rack (another region)\". Object part (covers 23% of the object). Found by 2 methods.\nC2: \"an unnamed region\". Outside the object. Found by 4 methods.\nC3: \"the utensil holder of the dish rack\". Whole object (covers 99% of the object). Found by 3 methods.\nC4: \"the glove of the sink\". Outside the object. Found by 4 methods.",
+  "choice": "C0",
+  "reason": "C0 is the pink glove hanging on the dish rack, which is the object requested in the instruction."
+ },
+ "ego_00493_931C2BEC9890BD3F79A261B4AAA95829_08_18": {
+  "id": "ego_00493_931C2BEC9890BD3F79A261B4AAA95829_08_18",
+  "trps": "Find a pen for me, please.",
+  "table": "C0: \"the body of the nightstand\". Whole object (covers 89% of the object). Found by 3 methods.\nC1: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC2 (default candidate): \"the pen of the nightstand\". Object part (covers 1% of the object). Found by 8 methods.\nC3: \"the top surface of the nightstand\". Whole object (covers 98% of the object). Found by 3 methods.\nC4: \"the whole nightstand\". Whole object (covers 99% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the pen on the nightstand, as it is the only writing tool visible in the image."
+ },
+ "ego_02858_F28634B38566D442ED89BF890EEEA4AD_01_5": {
+  "id": "ego_02858_F28634B38566D442ED89BF890EEEA4AD_01_5",
+  "trps": "Please hand me a sock.",
+  "table": "C0: \"the blade of the socks\". Object part (covers 13% of the object). Found by 3 methods.\nC1: \"the handle of the socks\". Object part (covers 22% of the object). Found by 7 methods.\nC2: \"the toe of the sock\". Object part (covers 5% of the object). Found by 4 methods.\nC3 (default candidate): \"the whole socks\". Object part (covers 54% of the object). Found by 12 methods.\nC4: \"the heel of the socks\". Object part (covers 14% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "C3 is the whole socks, which is the complete object needed to fulfill the request of handing over a sock."
+ },
+ "ego_05257_22277028AA7ACCC3D10FD47704B1A387_09_122": {
+  "id": "ego_05257_22277028AA7ACCC3D10FD47704B1A387_09_122",
+  "trps": "Can you find the sunglasses?",
+  "table": "C0: \"the base of the table\". Object part (covers 9% of the object). Found by 3 methods.\nC1: \"the whole table\". Whole object (covers 96% of the object). Found by 1 method.\nC2: \"the table top of the table\". Whole object (covers 93% of the object). Found by 6 methods.\nC3: \"an unnamed region\". Object part (covers 3% of the object). Found by 3 methods.\nC4: \"the top of the table\". Object part (covers 74% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "C3 is the small dark object on the table top that resembles sunglasses."
+ },
+ "ego_00169_9D4B38DD0FF52C0CD4AEE7346544D925_08_18": {
+  "id": "ego_00169_9D4B38DD0FF52C0CD4AEE7346544D925_08_18",
+  "trps": "Please hand me a bowl.",
+  "table": "C0 (default candidate): \"the bowl of the table\". Object part (covers 4% of the object). Found by 13 methods.\nC1: \"an unnamed region\". Object part (covers 0% of the object). Found by 3 methods.\nC2: \"the plate of the table\". Object part (covers 4% of the object). Found by 3 methods.\nC3: \"the handle of the bowl\". Object part (covers 0% of the object). Found by 2 methods.\nC4: \"the top of the table\". Object part (covers 72% of the object). Found by 6 methods.",
+  "choice": "C0",
+  "reason": "C0 is the bowl on the table, containing dark berries, making it the correct region to hand over."
+ },
+ "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1": {
+  "id": "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+  "trps": "Can you heat up some food in the microwave oven?",
+  "table": "C0: \"the cavity of the microwave oven\". Object part (covers 25% of the object). Found by 5 methods.\nC1: \"the buttons of the microwave oven\". Whole object (covers 98% of the object). Found by 3 methods.\nC2: \"the handle of the microwave oven\". Object part (covers 4% of the object). Found by 4 methods.\nC3: \"the whole microwave oven\". Whole object (covers 82% of the object). Found by 4 methods.\nC4 (default candidate): \"the door of the microwave oven\". Object part (covers 56% of the object). Found by 9 methods.",
+  "choice": "C2",
+  "reason": "The handle of the microwave oven is the part you would use to open the door and place food inside for heating."
+ },
+ "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36": {
+  "id": "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+  "trps": "Can you hand me a mug?",
+  "table": "C0: \"the mouth of the mug\". Object part (covers 56% of the object). Found by 4 methods.\nC1 (default candidate): \"the handle of the mug\". Object part (covers 10% of the object). Found by 7 methods.\nC2: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC3: \"the inner body of the mug\". Object part (covers 15% of the object). Found by 3 methods.\nC4: \"the pattern of the mug\". Whole object (covers 99% of the object). Found by 5 methods.",
+  "choice": "C1",
+  "reason": "The handle of the mug (C1) is the part you would grasp to pick up the mug."
+ },
+ "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26": {
+  "id": "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+  "trps": "Can you turn on the tap for me?",
+  "table": "C0: \"the handle of the faucet\". Object part (covers 28% of the object). Found by 1 method.\nC1: \"an unnamed region\". Object part (covers 68% of the object). Found by 3 methods.\nC2: \"the handle of the tap\". Object part (covers 7% of the object). Found by 1 method.\nC3: \"the whole tap\". Whole object (covers 92% of the object). Found by 1 method.\nC4: \"the tap of the sink\". Whole object (covers 93% of the object). Found by 7 methods.",
+  "choice": "C0",
+  "reason": "C0 is the faucet handle, which is the part you turn to control the water flow."
+ },
+ "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48": {
+  "id": "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+  "trps": "Preheat the oven to 350°F.",
+  "table": "C0: \"the control panel of the oven\". No object mask. Found by 2 methods.\nC1: \"the door of the oven\". No object mask. Found by 2 methods.\nC2: \"the handle of the oven\". No object mask. Found by 2 methods.\nC3: \"the vent of the oven (another region)\". No object mask. Found by 1 method.\nC4: \"the vent of the oven\". No object mask. Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the oven (C2) is the part you would typically interact with to open the oven door and access the interior for preheating."
+ },
+ "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34": {
+  "id": "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34",
+  "trps": "Help me get the teapot.",
+  "table": "C0: \"an unnamed region\". Object part (covers 0% of the object). Found by 2 methods.\nC1 (default candidate): \"the handle of the teapot\". Object part (covers 3% of the object). Found by 10 methods.\nC2: \"the whole teapot\". Whole object (covers 95% of the object). Found by 3 methods.\nC3: \"the body of the teapot\". Object part (covers 63% of the object). Found by 8 methods.\nC4: \"the lid of the teapot\". Object part (covers 11% of the object). Found by 5 methods.",
+  "choice": "C1",
+  "reason": "The handle of the teapot (C1) is the part you would grasp to pick up the teapot."
+ },
+ "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60": {
+  "id": "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+  "trps": "Please hand me a fork.",
+  "table": "C0 (default candidate): \"the handle of the fork\". Object part (covers 26% of the object). Found by 9 methods.\nC1: \"the tines of the fork\". Object part (covers 7% of the object). Found by 3 methods.\nC2: \"the wooden fork of the fork (another region)\". Outside the object. Found by 1 method.\nC3: \"the wooden fork of the fork\". Object part (covers 57% of the object). Found by 7 methods.\nC4: \"the handle of the fork (another region)\". Object part (covers 7% of the object). Found by 1 method.",
+  "choice": "C0",
+  "reason": "C0 is the handle of the fork, which is the part you would hold to use the fork."
+ },
+ "ego_12211_5B0CAB1315B815B9225F760076E9DCE9_05_50": {
+  "id": "ego_12211_5B0CAB1315B815B9225F760076E9DCE9_05_50",
+  "trps": "I would like to prepare some food. Please bring me a frying pan.",
+  "table": "C0: \"the bottom of the frying pan\". Object part (covers 8% of the object). Found by 3 methods.\nC1: \"the body of the frying pan\". Whole object (covers 99% of the object). Found by 7 methods.\nC2 (default candidate): \"the handle of the frying pan\". Object part (covers 16% of the object). Found by 10 methods.\nC3: \"the lid of the frying pan\". Object part (covers 59% of the object). Found by 4 methods.\nC4: \"the handle of the frying pan (another region)\". Object part (covers 7% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the handle of the frying pan, which is the part you would hold to bring the pan."
+ },
+ "ego_07728_B6B9D92AD486265313AFFE6CE6B321E1_10_37": {
+  "id": "ego_07728_B6B9D92AD486265313AFFE6CE6B321E1_10_37",
+  "trps": "Grab the mug from the shelf.",
+  "table": "C0: \"an unnamed region\". Object part (covers 0% of the object). Found by 3 methods.\nC1: \"the liquid of the mug\". Whole object (covers 88% of the object). Found by 4 methods.\nC2: \"the pattern of the mug\". Whole object (covers 98% of the object). Found by 4 methods.\nC3: \"the inner body of the mug\". Object part (covers 25% of the object). Found by 4 methods.\nC4 (default candidate): \"the handle of the mug\". Object part (covers 8% of the object). Found by 9 methods.",
+  "choice": "C4",
+  "reason": "The handle of the mug (C4) is the part you would grab to pick up the mug from the table."
+ },
+ "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46": {
+  "id": "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+  "trps": "Do you have a pen available?",
+  "table": "C0 (default candidate): \"the pen of the notebook\". Object part (covers 5% of the object). Found by 3 methods.\nC1: \"an unnamed region\". Object part (covers 3% of the object). Found by 4 methods.\nC2: \"the whole notebook\". Object part (covers 75% of the object). Found by 3 methods.\nC3: \"the screen of the notebook\". Whole object (covers 84% of the object). Found by 3 methods.\nC4: \"the pen of the notebook (another region)\". Object part (covers 3% of the object). Found by 3 methods.",
+  "choice": "C4",
+  "reason": "C4 is the pen on the notebook, which is the object that answers the instruction about having a pen available."
+ },
+ "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2": {
+  "id": "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+  "trps": "Can you pass me a plate?",
+  "table": "C0: \"the button of the sink\". Object part (covers 45% of the object). Found by 4 methods.\nC1: \"the plate of the sink (another region)\". Outside the object. Found by 3 methods.\nC2: \"the overflow of the sink\". Object part (covers 7% of the object). Found by 4 methods.\nC3 (default candidate): \"the plate of the sink\". Whole object (covers 95% of the object). Found by 6 methods.\nC4: \"the whole sink\". Object part (covers 25% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "C1 is the region that answers the instruction because it is the plate located on the sink, which is the object being requested."
+ },
+ "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82": {
+  "id": "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+  "trps": "I need to find a lipstick.",
+  "table": "C0 (default candidate): \"the cap of the lipstick\". Object part (covers 59% of the object). Found by 5 methods.\nC1: \"the button of the lipstick\". Object part (covers 21% of the object). Found by 8 methods.\nC2: \"the button of the lipstick (another region)\". Object part (covers 10% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Object part (covers 3% of the object). Found by 3 methods.\nC4: \"the whole lipstick\". Object part (covers 37% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "C1 is the button of the lipstick, which is a part of the lipstick object."
+ },
+ "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4": {
+  "id": "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4",
+  "trps": "Locate a book on the bookshelf.",
+  "table": "C0: \"the whole bookshelf\". Outside the object. Found by 1 method.\nC1: \"an unnamed region\". Object part (covers 32% of the object). Found by 3 methods.\nC2: \"the spine of the book\". Object part (covers 39% of the object). Found by 2 methods.\nC3: \"the isbn of the book\". Object part (covers 66% of the object). Found by 5 methods.\nC4: \"the whole book\". Object part (covers 19% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The region C3, which covers the ISBN of the book, is the most specific part that identifies the book on the bookshelf."
+ },
+ "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75": {
+  "id": "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+  "trps": "Can you bring me a blanket?",
+  "table": "C0: \"the bedspread of the bed\". Object part (covers 73% of the object). Found by 5 methods.\nC1: \"the quilted section of the blanket\". Object part (covers 15% of the object). Found by 8 methods.\nC2: \"the quilt of the bed\". Object part (covers 25% of the object). Found by 2 methods.\nC3 (default candidate): \"the blanket of the bed\". Whole object (covers 88% of the object). Found by 4 methods.\nC4: \"the whole bed\". Whole object (covers 94% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "C1 is the quilted section of the blanket, which is a distinct part of the blanket on the bed."
+ },
+ "ego_09871_35030DB2433659266A32718471121F41_01_45": {
+  "id": "ego_09871_35030DB2433659266A32718471121F41_01_45",
+  "trps": "Bring me the jug.",
+  "table": "C0 (default candidate): \"the handle of the jug\". Object part (covers 9% of the object). Found by 8 methods.\nC1: \"the base of the jug\". Object part (covers 4% of the object). Found by 4 methods.\nC2: \"the spout of the jug\". Object part (covers 7% of the object). Found by 6 methods.\nC3: \"the lid of the jug\". Object part (covers 10% of the object). Found by 4 methods.\nC4: \"the body of the jug\". Whole object (covers 92% of the object). Found by 7 methods.",
+  "choice": "C0",
+  "reason": "The handle of the jug (C0) is the part you would grasp to pick up and bring the jug."
+ },
+ "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51": {
+  "id": "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+  "trps": "Can you heat up the food in the microwave oven?",
+  "table": "C0: \"the door of the microwave oven\". Object part (covers 12% of the object). Found by 3 methods.\nC1: \"the door of the microwave oven (another region)\". Object part (covers 51% of the object). Found by 4 methods.\nC2: \"the control panel of the microwave\". Object part (covers 21% of the object). Found by 3 methods.\nC3: \"the body of the microwave oven\". Whole object (covers 98% of the object). Found by 5 methods.\nC4: \"the handle of the microwave oven\". Object part (covers 6% of the object). Found by 3 methods.",
+  "choice": "C4",
+  "reason": "The handle of the microwave oven (C4) is used to open the door, allowing access to place food inside for heating."
+ },
+ "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66": {
+  "id": "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+  "trps": "Can you bring me a knife?",
+  "table": "C0 (default candidate): \"the blade of the knife\". Object part (covers 58% of the object). Found by 10 methods.\nC1: \"the body of the knife\". Whole object (covers 82% of the object). Found by 5 methods.\nC2: \"the handle of the knife\". Object part (covers 41% of the object). Found by 7 methods.\nC3: \"the tang of the knife\". Object part (covers 41% of the object). Found by 2 methods.\nC4: \"an unnamed region\". Object part (covers 5% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "The handle of the knife (C2) is the part you would grasp to bring the knife, making it the relevant region for the instruction."
+ },
+ "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26": {
+  "id": "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+  "trps": "Let's preheat the oven.",
+  "table": "C0: \"the handle of the oven\". Object part (covers 21% of the object). Found by 4 methods.\nC1: \"the display screen of the oven\". Object part (covers 1% of the object). Found by 4 methods.\nC2: \"the oven door of the oven\". Object part (covers 46% of the object). Found by 4 methods.\nC3 (default candidate): \"the control panel of the oven\". Object part (covers 8% of the object). Found by 3 methods.\nC4: \"the oven cavity of the oven\". Whole object (covers 95% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The handle of the oven (C0) is the part you would typically interact with to open the oven door and preheat it."
+ },
+ "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12": {
+  "id": "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+  "trps": "Can you please use the microwave oven to heat the food?",
+  "table": "C0: \"the door of the microwave oven\". Object part (covers 43% of the object). Found by 4 methods.\nC1: \"the buttons of the microwave oven\". Whole object (covers 84% of the object). Found by 3 methods.\nC2: \"an unnamed region\". Object part (covers 0% of the object). Found by 3 methods.\nC3: \"the handle of the microwave oven\". Object part (covers 7% of the object). Found by 3 methods.\nC4 (default candidate): \"the control panel of the microwave oven\". Object part (covers 8% of the object). Found by 10 methods.",
+  "choice": "C3",
+  "reason": "The handle of the microwave oven (C3) is the part you would use to open the door and place food inside for heating."
+ }
+}

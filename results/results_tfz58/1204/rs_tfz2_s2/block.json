@@ -1,0 +1,44 @@
+{
+ "H1": {
+  "tested_on": "H2",
+  "n": 4,
+  "pass_": true,
+  "all": 86.144,
+  "part": 55.299,
+  "whole": 30.845,
+  "d": {
+   "all": 2.205,
+   "part": 2.221,
+   "whole": -0.015
+  },
+  "new_lost": 1,
+  "new_rec": 4,
+  "flips": 11,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 0,
+   "n": 11
+  }
+ },
+ "H2": {
+  "tested_on": "H1",
+  "n": 2,
+  "pass_": true,
+  "all": 70.42,
+  "part": 33.104,
+  "whole": 37.315,
+  "d": {
+   "all": 4.587,
+   "part": 5.391,
+   "whole": -0.805
+  },
+  "new_lost": 3,
+  "new_rec": 7,
+  "flips": 20,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 0,
+   "n": 7
+  }
+ }
+}

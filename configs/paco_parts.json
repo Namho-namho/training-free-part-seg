@@ -1,0 +1,661 @@
+{
+"ball": [],
+"basket": [
+"base",
+"bottom",
+"cover",
+"handle",
+"inner side",
+"rim",
+"side"
+],
+"belt": [
+"bar",
+"buckle",
+"end tip",
+"frame",
+"hole",
+"loop",
+"prong",
+"strap"
+],
+"bench": [
+"arm",
+"back",
+"leg",
+"seat",
+"stretcher",
+"table top"
+],
+"bicycle": [
+"basket",
+"down tube",
+"fork",
+"gear",
+"handlebar",
+"head tube",
+"pedal",
+"saddle",
+"seat stay",
+"seat tube",
+"stem",
+"top tube",
+"wheel",
+"head",
+"body",
+"seat",
+"tire"
+],
+"blender": [
+"base",
+"blade",
+"cable",
+"cover",
+"cup",
+"food cup",
+"handle",
+"inner body",
+"seal ring",
+"spout",
+"switch",
+"vapour cover"
+],
+"book": [
+"cover",
+"page"
+],
+"bottle": [
+"base",
+"body",
+"bottom",
+"cap",
+"capsule",
+"closure",
+"handle",
+"heel",
+"inner body",
+"label",
+"neck",
+"punt",
+"ring",
+"shoulder",
+"sipper",
+"spout",
+"top",
+"mouth"
+],
+"bowl": [
+"base",
+"body",
+"bottom",
+"inner body",
+"rim"
+],
+"box": [
+"bottom",
+"inner side",
+"lid",
+"side"
+],
+"broom": [
+"brush",
+"brush cap",
+"handle",
+"lower bristles",
+"ring",
+"shaft"
+],
+"bucket": [
+"base",
+"body",
+"bottom",
+"cover",
+"handle",
+"inner body",
+"loop",
+"rim"
+],
+"calculator": [
+"body",
+"key"
+],
+"can": [
+"base",
+"body",
+"bottom",
+"inner body",
+"lid",
+"pull tab",
+"rim",
+"text"
+],
+"car": [
+"antenna",
+"bumper",
+"fender",
+"grille",
+"handle",
+"headlight",
+"hood",
+"logo",
+"mirror",
+"rim",
+"roof",
+"runningboard",
+"seat",
+"sign",
+"splashboard",
+"steeringwheel",
+"taillight",
+"tank",
+"trunk",
+"turnsignal",
+"wheel",
+"window",
+"windowpane",
+"windshield",
+"wiper",
+"body",
+"tire",
+"side mirror"
+],
+"carton": [
+"bottom",
+"cap",
+"inner side",
+"lid",
+"side",
+"tapering top",
+"text",
+"top"
+],
+"cellular telephone": [
+"back cover",
+"bezel",
+"button",
+"screen"
+],
+"chair": [
+"apron",
+"arm",
+"back",
+"base",
+"leg",
+"rail",
+"seat",
+"skirt",
+"spindle",
+"stile",
+"stretcher",
+"swivel",
+"wheel"
+],
+"clock": [
+"base",
+"cable",
+"case",
+"decoration",
+"finial",
+"hand",
+"pediment"
+],
+"crate": [
+"bottom",
+"handle",
+"inner side",
+"lid",
+"side"
+],
+"cup": [
+"base",
+"handle",
+"inner body",
+"rim"
+],
+"dog": [
+"body",
+"ear",
+"eye",
+"foot",
+"head",
+"leg",
+"neck",
+"nose",
+"tail",
+"teeth"
+],
+"drill": [
+"body",
+"handle"
+],
+"drum": [
+"base",
+"body",
+"cover",
+"head",
+"inner body",
+"loop",
+"lug",
+"rim"
+],
+"earphone": [
+"cable",
+"ear pads",
+"headband",
+"housing",
+"slider"
+],
+"fan": [
+"base",
+"blade",
+"bracket",
+"canopy",
+"fan box",
+"light",
+"logo",
+"motor",
+"pedestal column",
+"rod",
+"string"
+],
+"glass": [
+"base",
+"body",
+"bottom",
+"inner body",
+"rim"
+],
+"guitar": [
+"back",
+"body",
+"bridge",
+"fingerboard",
+"headstock",
+"hole",
+"key",
+"pickguard",
+"side",
+"string"
+],
+"hammer": [
+"face",
+"grip",
+"handle",
+"head"
+],
+"handbag": [
+"base",
+"body",
+"bottom",
+"handle",
+"inner body",
+"rim",
+"zip"
+],
+"hat": [
+"inner side",
+"logo",
+"pom pom",
+"rim",
+"strap",
+"visor"
+],
+"helmet": [
+"face shield",
+"inner side",
+"logo",
+"rim",
+"strap",
+"visor"
+],
+"jar": [
+"base",
+"body",
+"bottom",
+"cover",
+"handle",
+"inner body",
+"lid",
+"rim",
+"sticker",
+"text"
+],
+"kettle": [
+"base",
+"body",
+"cable",
+"handle",
+"inner body",
+"lid",
+"spout",
+"switch"
+],
+"knife": [
+"blade",
+"handle"
+],
+"ladder": [
+"foot",
+"rail",
+"step",
+"top cap"
+],
+"lamp": [
+"base",
+"bulb",
+"cable",
+"finial",
+"pipe",
+"shade",
+"shade cap",
+"shade inner side",
+"switch"
+],
+"laptop computer": [
+"back",
+"base panel",
+"cable",
+"camera",
+"keyboard",
+"logo",
+"screen",
+"touchpad"
+],
+"microwave oven": [
+"control panel",
+"dial",
+"door handle",
+"inner side",
+"side",
+"time display",
+"top",
+"turntable"
+],
+"mirror": [
+"frame"
+],
+"mouse": [
+"body",
+"left button",
+"logo",
+"right button",
+"scroll wheel",
+"side button",
+"wire"
+],
+"mug": [
+"base",
+"body",
+"bottom",
+"drawing",
+"handle",
+"inner body",
+"rim",
+"text"
+],
+"napkin": [],
+"newspaper": [
+"text"
+],
+"pan": [
+"base",
+"bottom",
+"handle",
+"inner side",
+"lid",
+"rim",
+"side"
+],
+"pen": [
+"barrel",
+"cap",
+"clip",
+"grip",
+"tip"
+],
+"pencil": [
+"body",
+"eraser",
+"ferrule",
+"lead"
+],
+"pillow": [
+"embroidery"
+],
+"pipe": [
+"colied tube",
+"nozzle",
+"nozzle stem"
+],
+"plastic bag": [
+"body",
+"handle",
+"hem",
+"inner body",
+"text"
+],
+"plate": [
+"base",
+"body",
+"bottom",
+"inner wall",
+"rim"
+],
+"pliers": [
+"blade",
+"handle",
+"jaw",
+"joint"
+],
+"remote control": [
+"back",
+"button",
+"logo"
+],
+"scarf": [
+"body",
+"fringes"
+],
+"scissors": [
+"blade",
+"finger hole",
+"handle",
+"screw"
+],
+"screwdriver": [
+"handle",
+"shank",
+"tip"
+],
+"shoe": [
+"backstay",
+"eyelet",
+"heel",
+"insole",
+"lace",
+"lining",
+"outsole",
+"quarter",
+"throat",
+"toe box",
+"tongue",
+"vamp",
+"welt"
+],
+"slipper": [
+"insole",
+"lining",
+"outsole",
+"strap",
+"toe box",
+"vamp"
+],
+"soap": [
+"base",
+"body",
+"bottom",
+"cap",
+"capsule",
+"closure",
+"handle",
+"label",
+"neck",
+"punt",
+"push pull cap",
+"ring",
+"shoulder",
+"sipper",
+"spout",
+"top"
+],
+"sponge": [
+"rough surface"
+],
+"spoon": [
+"bowl",
+"handle",
+"neck",
+"tip"
+],
+"stool": [
+"footrest",
+"leg",
+"seat",
+"step"
+],
+"sweater": [
+"body",
+"cuff",
+"hem",
+"neckband",
+"shoulder",
+"sleeve",
+"yoke"
+],
+"table": [
+"apron",
+"drawer",
+"inner body",
+"leg",
+"rim",
+"shelf",
+"stretcher",
+"top",
+"wheel"
+],
+"tape": [
+"roll"
+],
+"telephone": [
+"back cover",
+"bezel",
+"button",
+"screen"
+],
+"television set": [
+"base",
+"bottom",
+"button",
+"side",
+"top"
+],
+"tissue paper": [
+"roll"
+],
+"towel": [
+"body",
+"border",
+"hem",
+"terry bar"
+],
+"trash can": [
+"body",
+"bottom",
+"hole",
+"inner body",
+"label",
+"lid",
+"pedal",
+"rim",
+"wheel"
+],
+"tray": [
+"base",
+"bottom",
+"inner side",
+"inner wall",
+"outer side",
+"rim"
+],
+"vase": [
+"body",
+"foot",
+"handle",
+"mouth",
+"neck"
+],
+"wallet": [
+"flap",
+"inner body"
+],
+"watch": [
+"buckle",
+"case",
+"dial",
+"hand",
+"lug",
+"strap",
+"window"
+],
+"wrench": [
+"handle",
+"head"
+],
+"quadruped": [
+"head",
+"body",
+"foot",
+"tail"
+],
+"biped": [
+"head",
+"body",
+"hand",
+"foot",
+"tail"
+],
+"fish": [
+"head",
+"body",
+"fin",
+"tail"
+],
+"bird": [
+"head",
+"body",
+"wing",
+"foot",
+"tail"
+],
+"snake": [
+"head",
+"body"
+],
+"reptile": [
+"head",
+"body",
+"foot",
+"tail"
+],
+"boat": [
+"body",
+"sail"
+],
+"aeroplane": [
+"head",
+"body",
+"wing",
+"engine",
+"tail"
+]
+}

@@ -1,0 +1,17 @@
+{
+ "L": [
+  "When the instruction asks to grasp a tool like a knife, fork, or spoon, prefer the region highlighting the handle over the blade or working end, as handles are designed for safe gripping.",
+  "When the instruction is to bring or pass an object, prefer the region highlighting a dedicated handle over the main body, as handles are specifically designed for secure gripping.",
+  "For objects like scissors or tools, select the region highlighting the handle or grip area instead of the working end or the entire object, as the handle is the only safe and effective point to grasp.",
+  "When regions partly overlap, avoid switching to a larger region that includes non-graspable parts like lenses or blades, and instead keep the region that focuses on the structural frame or handle.",
+  "When the default region highlights a functional part like a handle for a graspable object, do not switch to a larger region that includes the entire object unless the instruction explicitly requires moving the whole assembly."
+ ],
+ "from_": [
+  "H1",
+  "H2",
+  "H2",
+  "H2",
+  "H1"
+ ],
+ "seed": 1
+}

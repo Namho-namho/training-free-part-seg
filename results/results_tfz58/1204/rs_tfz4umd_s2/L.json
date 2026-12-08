@@ -1,0 +1,13 @@
+{
+ "L": [
+  "When the alternative region is a smaller, more precise subset of the default region that specifically targets the functional area described in the instruction, switch to the alternative.",
+  "If the two regions partly overlap and the alternative region more tightly isolates the specific functional surface required by the instruction, choose the alternative over the broader default.",
+  "When the instruction asks for a specific functional part like a blade or tines, keep the smaller region that isolates that part rather than switching to a larger region that includes non-functional areas like handles."
+ ],
+ "from_": [
+  "H1",
+  "H1",
+  "H2"
+ ],
+ "seed": 2
+}

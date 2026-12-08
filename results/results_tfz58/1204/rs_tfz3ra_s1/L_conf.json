@@ -1,0 +1,10 @@
+{
+ "L": [
+  "If the instruction asks where to sit, lie, or rest a body part, choose the region representing the actual support surface like a seat or mattress instead of structural supports like backrests or footboards.",
+  "When the instruction implies contact with the primary surface for an action like sitting or leaning, select the region covering that surface even if the default highlights a separate structural part like a backrest."
+ ],
+ "from_": [
+  "H1",
+  "H2"
+ ]
+}

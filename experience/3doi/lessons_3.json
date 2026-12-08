@@ -1,0 +1,2197 @@
+[
+ {
+  "no": 1,
+  "cat": "operate",
+  "text": "For actions involving operating controls, prefer candidates named as specific controls (like knobs or handles) over those with higher method counts if the name implies the correct function.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 2,
+  "cat": "need",
+  "text": "If the default candidate is a specific part of the object, do not switch to a 'whole object' candidate unless the part is clearly missing or misaligned in the photo.",
+  "score": 4,
+  "hist": [
+   [
+    1,
+    "ego_10551_8E7BF2C0D52DCCF640A1676949B612AF_01_0",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+    "UP"
+   ],
+   [
+    3,
+    "ego_10551_8E7BF2C0D52DCCF640A1676949B612AF_01_0",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+    "UP"
+   ],
+   [
+    3,
+    "ego_01475_170AB9AA648A92B923FF4A2CF6B4102C_02_9",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 3,
+  "cat": "give",
+  "text": "If the instruction requests a specific object, prefer candidates explicitly named as that object over candidates named as a part of it, even if the part name seems more specific.",
+  "score": -5,
+  "hist": [
+   [
+    1,
+    "ego_07558_CE4796AE5333F8B731858A173FC07497_02_11",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_07558_CE4796AE5333F8B731858A173FC07497_02_11",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "UP"
+   ],
+   [
+    2,
+    "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "UP"
+   ],
+   [
+    2,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 4,
+  "cat": "operate",
+  "text": "If the instruction targets a specific functional component, prefer candidates labeled as 'object part' over 'whole object', even if the whole object has more detection methods.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 5,
+  "cat": "need",
+  "text": "If the default candidate is described as 'outside the object' or a 'part', prefer a candidate described as 'the whole object' even if it has fewer method detections.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 1
+ },
+ {
+  "no": 6,
+  "cat": "give",
+  "text": "If the instruction implies holding or grasping, prefer a candidate explicitly named as a handle over any candidate labeled as a whole object, even if the whole object has high method support.",
+  "score": 16,
+  "hist": [
+   [
+    1,
+    "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49",
+    "UP"
+   ],
+   [
+    2,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "UP"
+   ],
+   [
+    2,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "UP"
+   ],
+   [
+    2,
+    "ego_09871_35030DB2433659266A32718471121F41_01_45",
+    "UP"
+   ],
+   [
+    2,
+    "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_07558_CE4796AE5333F8B731858A173FC07497_02_11",
+    "UP"
+   ],
+   [
+    3,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "UP"
+   ],
+   [
+    3,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00432_6ADCEB30C904A80F93E95B3910E8810D_02_59",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 7,
+  "cat": "give",
+  "text": "If the default candidate is a specific object part and the instruction requests that part, keep the default candidate even if a whole object candidate has more methods.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 8,
+  "cat": "operate",
+  "text": "For actions requiring a specific part, keep the default candidate if it is a part with a precise name, even if other candidates have more methods or cover more area.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 9,
+  "cat": "operate",
+  "text": "For actions involving operating a specific part of an object, prefer candidates labeled as 'object part' over 'whole object', even if the whole object has more method detections.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 10,
+  "cat": "give",
+  "text": "If the default candidate is the whole object and has the most method support, keep it even if other candidates name specific parts of the same object.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 2
+ },
+ {
+  "no": 11,
+  "cat": "give",
+  "text": "If the instruction implies interacting with a specific part of an object, prefer candidates labeled as 'object part' over those labeled as 'whole object', even if the latter are found by more methods.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "UP"
+   ],
+   [
+    3,
+    "ego_02858_F28634B38566D442ED89BF890EEEA4AD_01_5",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 12,
+  "cat": "give",
+  "text": "If the instruction implies interacting with a specific part of an object, prefer candidates labeled as 'object part' over those labeled as 'whole object', even if the whole object has more method votes.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_02858_F28634B38566D442ED89BF890EEEA4AD_01_5",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 13,
+  "cat": "need",
+  "text": "If the default candidate is an object part found by many methods and fully contained in the target, keep it even if 'whole object' candidates exist.",
+  "score": 5,
+  "hist": [
+   [
+    1,
+    "ego_08146_9C4FC0810461C2D6467ECAAEE13D0025_01_22",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_10551_8E7BF2C0D52DCCF640A1676949B612AF_01_0",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+    "UP"
+   ],
+   [
+    3,
+    "ego_10551_8E7BF2C0D52DCCF640A1676949B612AF_01_0",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+    "UP"
+   ],
+   [
+    3,
+    "ego_01475_170AB9AA648A92B923FF4A2CF6B4102C_02_9",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 14,
+  "cat": "give",
+  "text": "If the instruction requests a specific part, prefer a candidate with higher method support that visually matches the target, even if the default candidate has a matching name but lower support.",
+  "score": 23,
+  "hist": [
+   [
+    1,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_07558_CE4796AE5333F8B731858A173FC07497_02_11",
+    "UP"
+   ],
+   [
+    2,
+    "ego_12210_5B0CAB1315B815B9225F760076E9DCE9_05_49",
+    "UP"
+   ],
+   [
+    2,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "UP"
+   ],
+   [
+    2,
+    "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "UP"
+   ],
+   [
+    2,
+    "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "UP"
+   ],
+   [
+    3,
+    "ego_07558_CE4796AE5333F8B731858A173FC07497_02_11",
+    "UP"
+   ],
+   [
+    3,
+    "ego_07727_B6B9D92AD486265313AFFE6CE6B321E1_10_36",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "UP"
+   ],
+   [
+    3,
+    "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_00623_C37723C8D23A87481225EDF67232B622_02_18",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 15,
+  "cat": "give",
+  "text": "If the default candidate is a specific part of the object, keep it unless a whole object candidate is clearly the only option; do not switch to a whole object just because it covers more area.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_09871_35030DB2433659266A32718471121F41_01_45",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 16,
+  "cat": "give",
+  "text": "If a named candidate is outside the object but an unnamed part is inside, choose the unnamed part.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 17,
+  "cat": "give",
+  "text": "If the instruction requests a specific part of an object, prefer a candidate explicitly labeled as that 'object part' over one labeled 'whole object', even if the whole object has more methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 18,
+  "cat": "operate",
+  "text": "If the instruction implies interacting with a specific part of an object, prefer a candidate labeled as an 'object part' over one labeled as the 'whole object', even if the whole object has more detection methods.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 19,
+  "cat": "operate",
+  "text": "If the instruction implies opening or accessing the interior, prefer the handle over the control panel, even if the panel seems more relevant for settings.",
+  "score": 11,
+  "hist": [
+   [
+    1,
+    "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 20,
+  "cat": "give",
+  "text": "If the default candidate is a named part of a large object but an unnamed region is present, check the photo to see if the unnamed region matches the target object's location better than the named part.",
+  "score": 5,
+  "hist": [
+   [
+    1,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_05257_22277028AA7ACCC3D10FD47704B1A387_09_122",
+    "EDIT"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 21,
+  "cat": "find",
+  "text": "If the default candidate is a named part found by the most methods, keep it only if no other named part with equal method counts offers a more complete view of the target in the photo.",
+  "score": -4,
+  "hist": [
+   [
+    1,
+    "ego_10623_AD3FCF533DD5FCD1EC51D795E5353E11_01_114",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_10551_8E7BF2C0D52DCCF640A1676949B612AF_01_0",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_08292_FA1433C04E5E91C702D392663DEA6BC9_01_25",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_09871_35030DB2433659266A32718471121F41_01_45",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_10623_AD3FCF533DD5FCD1EC51D795E5353E11_01_114",
+    "UP"
+   ],
+   [
+    2,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_10552_8E7BF2C0D52DCCF640A1676949B612AF_01_1",
+    "UP"
+   ],
+   [
+    2,
+    "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00377_859F287BD1C1AE088F436C64529ED4D4_02_116",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00757_00B3E0EADC405AF880479D0DBE7BD981_04_48",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+    "DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 1
+ },
+ {
+  "no": 22,
+  "cat": "other",
+  "text": "If the instruction targets a specific part, prefer candidates explicitly named as that part and labeled as 'part' over 'whole object' or 'outside' regions, even if the latter have more method detections.",
+  "score": 5,
+  "hist": [
+   [
+    1,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "UP"
+   ],
+   [
+    2,
+    "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "UP"
+   ],
+   [
+    3,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 23,
+  "cat": "give",
+  "text": "If the default candidate has high method consensus and a generic description, keep it unless a specific descriptor in another candidate is clearly visible and matches the object.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_07591_D3CEC2D6FFE7F40397E8BCD07A22875F_01_35",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 1
+ },
+ {
+  "no": 24,
+  "cat": "give",
+  "text": "If the default candidate is a specific object part found by many methods, keep it even if a whole object candidate exists, as the part may be the intended target.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 25,
+  "cat": "need",
+  "text": "If the default candidate is an object part with high method consensus, do not switch to a whole object candidate unless the part is clearly insufficient.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_11752_65611499F8D7B936DE069C682DECEAE7_01_70",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 26,
+  "cat": "give",
+  "text": "If the default candidate has the highest number of detection methods and describes a specific object part matching the request, keep it even if other candidates claim to be the whole object.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_11556_3745BFBA2FDFA802FEFF14D6A01CD613_04_60",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 27,
+  "cat": "give",
+  "text": "If the instruction requests a specific functional part of an object, prefer a candidate described as an 'object part' over one described as the 'whole object', even if the whole object has high method consensus.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 28,
+  "cat": "operate",
+  "text": "If the instruction implies opening the object to access the interior, do not keep the default candidate if it is a control panel; instead, select the handle or door.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 29,
+  "cat": "find",
+  "text": "If the default candidate is found by significantly more methods than other candidates, keep it even if other candidates are labeled as the whole object.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ego_10552_8E7BF2C0D52DCCF640A1676949B612AF_01_1",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 1
+ },
+ {
+  "no": 30,
+  "cat": "other",
+  "text": "If the default candidate is an object part found by many methods, keep it even if a whole object candidate exists, as instructions often target specific parts.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 31,
+  "cat": "operate",
+  "text": "If the instruction implies opening an appliance to access contents, prefer the handle over the control panel, even if the panel has more detection methods.",
+  "score": 10,
+  "hist": [
+   [
+    1,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+    "UP"
+   ],
+   [
+    2,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08795_A4719B75E10F0A6C32B368D9C4B825E0_05_25",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08761_33C97A605A63288EEDE5FCEDB4AF4F91_05_48",
+    "UP"
+   ],
+   [
+    3,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 32,
+  "cat": "give",
+  "text": "If the default candidate is a specific object part found by many methods, keep it even if a whole object candidate exists, unless the instruction explicitly requires the entire object.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ego_12211_5B0CAB1315B815B9225F760076E9DCE9_05_50",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 33,
+  "cat": "give",
+  "text": "For 'grab' actions, if the default candidate is a functional part like a handle, keep it even if other candidates are labeled as the whole object.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_07728_B6B9D92AD486265313AFFE6CE6B321E1_10_37",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 34,
+  "cat": "operate",
+  "text": "For actions requiring a specific small part, prefer the default candidate if it is a precise object part, even if other candidates with similar names are found by more methods.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08796_A4719B75E10F0A6C32B368D9C4B825E0_05_26",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_08347_1F32CE85B69EFE97DE2E14A3CF530403_01_51",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 35,
+  "cat": "find",
+  "text": "If the default candidate has a specific descriptive name and the highest method count, keep it even if other candidates are labeled 'whole object' with larger area coverage.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00609_6DB4BC4B04465928B8551EB7A7D980C6_03_35",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_10623_AD3FCF533DD5FCD1EC51D795E5353E11_01_114",
+    "UP"
+   ],
+   [
+    2,
+    "ego_10552_8E7BF2C0D52DCCF640A1676949B612AF_01_1",
+    "UP"
+   ],
+   [
+    2,
+    "ego_00377_859F287BD1C1AE088F436C64529ED4D4_02_116",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_10623_AD3FCF533DD5FCD1EC51D795E5353E11_01_114",
+    "UP"
+   ],
+   [
+    3,
+    "ego_10552_8E7BF2C0D52DCCF640A1676949B612AF_01_1",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00377_859F287BD1C1AE088F436C64529ED4D4_02_116",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 36,
+  "cat": "other",
+  "text": "If the default candidate is a small part, prefer a 'whole object' candidate only if it is a specific functional part matching the action; avoid candidates that are excessively large or vague.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "EDIT"
+   ],
+   [
+    2,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 37,
+  "cat": "give",
+  "text": "If the instruction implies handling the main content of an object, prefer the candidate covering the largest area of the object over the default or smaller parts like covers or spines.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08108_8779BDA16F7E944DE92D07AD9FD1AC73_04_66",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_11520_3527AF95EF64A67B57DEA0F9BC463AAC_04_73",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 38,
+  "cat": "other",
+  "text": "If the instruction implies inspecting the whole object, prefer a candidate labeled 'whole object' over a 'part' candidate, even if the part has more method detections.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_01814_73E8063C78151EB70FD7D0FEF53F8AD9_03_59",
+    "UP"
+   ],
+   [
+    2,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 39,
+  "cat": "find",
+  "text": "If the default candidate is a named whole object found by many methods, keep it even if an unnamed part is available.",
+  "score": -2,
+  "hist": [
+   [
+    1,
+    "ego_01201_BDE4D56EC83D464731863813403F0F17_05_39",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+    "DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 1
+ },
+ {
+  "no": 40,
+  "cat": "other",
+  "text": "If multiple candidates share the same region name and type, prefer the one found by more methods over the default candidate.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 41,
+  "cat": "need",
+  "text": "If the default candidate is a small part of an object with a specific name (e.g., 'label', 'base'), and another candidate is an unnamed region outside the object, change to the unnamed region if the instruction requests a generic item.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_01475_170AB9AA648A92B923FF4A2CF6B4102C_02_9",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 42,
+  "cat": "give",
+  "text": "If a candidate is described as 'outside the object' while the default is 'whole object', prefer the 'outside' candidate if the instruction implies a distinct item.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 43,
+  "cat": "give",
+  "text": "If the default candidate's name matches the instruction but the region is a stove part, check if another candidate with a similar name (like 'frying pan') has more methods or better visual fit.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 44,
+  "cat": "find",
+  "text": "If the instruction implies a specific component, prefer the candidate with the most specific descriptive name and highest method count, even if other candidates are labeled 'whole object' or have higher coverage.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00377_859F287BD1C1AE088F436C64529ED4D4_02_116",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_00609_6DB4BC4B04465928B8551EB7A7D980C6_03_35",
+    "DOWN"
+   ],
+   [
+    2,
+    "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4",
+    "EDIT"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 45,
+  "cat": "find",
+  "text": "If a candidate is a part of the object and found by many methods, check if another part with even more methods is smaller and more specific; if so, choose the smaller one.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 46,
+  "cat": "give",
+  "text": "If a candidate has a specific descriptive name matching the requested object, prefer it over an 'unnamed region' even if the unnamed region was found by more methods.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_03775_62BF4D298BB45A96CEE8C1592386A4A3_09_86",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_09943_97085C4CDA61BB19E6ADD89753AB58E3_02_15",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 47,
+  "cat": "give",
+  "text": "If the instruction requires the whole object, prefer the candidate explicitly labeled as 'whole object' over any candidate labeled as a 'part', even if the part has more method votes.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_08215_C0ED2857F2B1C55491C14F2151F86B1D_01_31",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_09099_7B030EFDA9234B84C8852D601707A10F_01_34",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 48,
+  "cat": "find",
+  "text": "Prefer candidates with specific descriptive names over generic 'whole object' labels, even if the generic label has more method votes.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4",
+    "ADD"
+   ],
+   [
+    1,
+    "ego_00365_043CFF0CB8026649C6F3B54C86CE2ACF_06_4",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 49,
+  "cat": "give",
+  "text": "When the instruction requests a specific part, choose the candidate whose name matches that part, even if another candidate covers a larger area of the object.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00757_00B3E0EADC405AF880479D0DBE7BD981_04_48",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 50,
+  "cat": "give",
+  "text": "If a non-default candidate has more methods but covers a significantly larger area than the default, prefer the default if it is a specific part matching the request.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_00623_C37723C8D23A87481225EDF67232B622_02_18",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 51,
+  "cat": "give",
+  "text": "If the instruction implies a specific part of an object, prefer a candidate labeled as an 'object part' over the 'whole object' default, even if the default has more method votes.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 52,
+  "cat": "need",
+  "text": "If a non-default candidate shares the same region name and type as the default but is found by fewer methods, switch to it if the default appears misaligned or outside the target object in the photo.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 53,
+  "cat": "give",
+  "text": "If multiple candidates are labeled 'Outside the object' but share the requested part name, prefer the one found by more methods over the default.",
+  "score": 7,
+  "hist": [
+   [
+    2,
+    "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_11774_7B342328FA30EDDC22A20735F3F1C511_04_72",
+    "UP"
+   ],
+   [
+    3,
+    "ego_09016_7445FB271EB1D5DF8DFA816CBDFF78CF_03_32",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_07504_CB801FDBD6D3C5E96A73BC807F98F88F_07_12",
+    "UP"
+   ],
+   [
+    3,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_07591_D3CEC2D6FFE7F40397E8BCD07A22875F_01_35",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_00055_5D32CF77F0048BE3F803A82F53243AF0_04_2",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+    "EDIT"
+   ],
+   [
+    3,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 54,
+  "cat": "other",
+  "text": "If the instruction targets a specific part, prefer a candidate that visually matches the target location over a default candidate with a matching name but poor coverage, even if the default has more detections.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_11319_002A3C7C0EBB7191A7B312712D3FD527_05_101",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+    "EDIT"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 55,
+  "cat": "find",
+  "text": "If the default candidate is a specific named part found by the most methods, keep it even if another candidate is labeled 'whole object' with larger area coverage.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_00609_6DB4BC4B04465928B8551EB7A7D980C6_03_35",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_10623_AD3FCF533DD5FCD1EC51D795E5353E11_01_114",
+    "UP"
+   ],
+   [
+    3,
+    "ego_10552_8E7BF2C0D52DCCF640A1676949B612AF_01_1",
+    "UP"
+   ],
+   [
+    3,
+    "ego_00377_859F287BD1C1AE088F436C64529ED4D4_02_116",
+    "DOWN"
+   ],
+   [
+    3,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 56,
+  "cat": "other",
+  "text": "If the instruction implies interacting with a specific part, reject 'whole object' candidates that are significantly larger than the target part, even if they are found by fewer methods.",
+  "score": 4,
+  "hist": [
+   [
+    2,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_07559_CE4796AE5333F8B731858A173FC07497_02_12",
+    "UP"
+   ],
+   [
+    3,
+    "ego_01609_5F3192B09E9A20459F9E90558FCD3478_06_30",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 57,
+  "cat": "other",
+  "text": "If multiple candidates share the same region name and method count, prefer the one that visually covers the target object more completely over the default.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_00507_E408358C52FDB70EBB112A7F22150868_02_46",
+    "ADD"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 58,
+  "cat": "find",
+  "text": "If a candidate labeled 'whole object' has high method count but the instruction targets a specific part, prefer a candidate explicitly named as that part over the whole object.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_01650_A5CD18411051665C8B13652DCA03D45B_07_82",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 59,
+  "cat": "give",
+  "text": "If the instruction requests a specific named part, prefer the candidate explicitly named as that part over other object parts with higher coverage or method counts.",
+  "score": 0,
+  "hist": [
+   [
+    2,
+    "ego_00757_00B3E0EADC405AF880479D0DBE7BD981_04_48",
+    "ADD"
+   ],
+   [
+    2,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_00675_98B148E929FA0F77DBED00361E8DB8CC_04_75",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 60,
+  "cat": "give",
+  "text": "If a non-default candidate is a named part found by more methods than the default named part, prefer the non-default candidate over the default.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ego_00130_4A6594297651B6410940C21B98AFDFD5_10_80",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 61,
+  "cat": "need",
+  "text": "If the default candidate has partial overlap and a non-default candidate is labeled 'Outside the object' but visually matches the target better, switch to the non-default candidate.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_09227_0C9683E73388D6F514BF2F81C75785AD_04_12",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 62,
+  "cat": "operate",
+  "text": "If the default candidate is a specific part found by the most methods, keep it even if another candidate covers a larger area of the object.",
+  "score": 0,
+  "hist": [
+   [
+    3,
+    "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08433_3DAB215803C21DFF410278DEEAC3AFD0_02_1",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 63,
+  "cat": "operate",
+  "text": "If multiple candidates are named parts of the same object, prefer the one that visually covers a larger portion of the object over a smaller one, even if the smaller one has fewer detection methods.",
+  "score": -2,
+  "hist": [
+   [
+    3,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_08436_3DAB215803C21DFF410278DEEAC3AFD0_02_12",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_09559_16B58A9663CC093318EEC3B5AE67DEAE_01_37",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 64,
+  "cat": "operate",
+  "text": "For opening actions, prefer candidates named 'handle' or 'knob' labeled 'Outside the object' over 'Object part' candidates, even if the latter have more detection methods.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_09016_7445FB271EB1D5DF8DFA816CBDFF78CF_03_32",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 65,
+  "cat": "give",
+  "text": "If a named candidate has high method support but is visually outside the target object, prefer an unnamed candidate that is clearly inside the object, even if it has fewer method votes.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_11481_20BACBEBAEFEBD8BF7661A9A39F8DF22_04_14",
+    "ADD"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 66,
+  "cat": "give",
+  "text": "If a candidate name matches the requested part but is labeled as a wrong location or outside the object, reject it in favor of a candidate inside the object, even if the latter has a less specific name.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_07591_D3CEC2D6FFE7F40397E8BCD07A22875F_01_35",
+    "ADD"
+   ]
+  ],
+  "scope": "all_actions",
+  "judged_it": 3
+ },
+ {
+  "no": 67,
+  "cat": "operate",
+  "text": "If multiple candidates describe the same part, prefer the one that is a smaller, more specific object part over a larger region, even if the larger one has more methods.",
+  "score": 1,
+  "hist": [
+   [
+    3,
+    "ego_09563_16B58A9663CC093318EEC3B5AE67DEAE_01_41",
+    "ADD"
+   ],
+   [
+    3,
+    "ego_10181_20E413C329ABA907E52BFA72B5989079_02_26",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 68,
+  "cat": "give",
+  "text": "If the default candidate is a named part with low coverage, prefer a different named part that covers a significantly larger portion of the object.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_00369_A88DB1DC9F6254FCA452B70F4BACA69B_05_102",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 69,
+  "cat": "give",
+  "text": "If a candidate name matches a requested part but refers to a different object visible in the photo, reject it in favor of candidates belonging to the correct object.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_00432_6ADCEB30C904A80F93E95B3910E8810D_02_59",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 70,
+  "cat": "give",
+  "text": "If the default candidate is a named part but another candidate has more method votes and a name describing a distinct part, switch to the candidate with more votes.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_00024_1B3F41B114D2F39E46AB98B780FB059F_05_53",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 71,
+  "cat": "give",
+  "text": "If the default candidate is labeled as the whole object and matches the requested item, keep it even if other candidates have more method votes or are labeled as parts.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_00307_0C47956B07431B6691103F1F8A40E633_02_11",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 72,
+  "cat": "find",
+  "text": "If the instruction targets a small object distinct from a large background object, prefer a small unnamed region over candidates labeled as parts or the whole of the background object.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ego_05257_22277028AA7ACCC3D10FD47704B1A387_09_122",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ }
+]

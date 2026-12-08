@@ -1,0 +1,14 @@
+{
+ "L": [
+  "When the instruction requires containing, cutting, or supporting, prefer the region that specifically highlights the functional opening, edge, or surface rather than the entire object or a non-functional part.",
+  "If the two regions are separate parts of the same object, ignore the default handle selection when the instruction requires the tool's working surface to perform the action.",
+  "When regions partly overlap, switch to the alternative only if it isolates the precise functional area (like a cup's opening or a blade's edge) while the default includes unnecessary surrounding parts.",
+  "If the regions are separate and the default highlights a handle or grip, switch to the alternative if the instruction asks for a function like supporting or scooping that requires the tool's head."
+ ],
+ "from_": [
+  "H1",
+  "H2",
+  "H1",
+  "H1"
+ ]
+}

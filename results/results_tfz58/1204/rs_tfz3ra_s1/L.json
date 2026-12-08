@@ -1,0 +1,15 @@
+{
+ "L": [
+  "If the instruction asks to press, switch, or activate a control, choose the smaller region that precisely targets the button or switch over a larger region encompassing the entire device.",
+  "When the instruction asks where to place a body part (like a back, head, or feet) on furniture, choose the region covering the actual surface for contact (like a seat or mattress) rather than a structural frame or backrest.",
+  "When the instruction implies interacting with the interior or contents of an object, select the larger region representing the main body or container over a small region like a lid or rim.",
+  "If the instruction asks for a surface to place an object on, select the region highlighting the tool's contact point (like a blade) rather than the external surface (like a cutting board) unless the instruction explicitly asks for the board itself."
+ ],
+ "from_": [
+  "H2",
+  "H1",
+  "H2",
+  "H1"
+ ],
+ "seed": 1
+}

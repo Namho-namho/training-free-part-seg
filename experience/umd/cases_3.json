@@ -1,0 +1,583 @@
+{
+ "shears_02_00000286_cut": {
+  "id": "shears_02_00000286_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the handles of the pliers (another region)\". Object part (covers 31% of the object). Found by 3 methods.\nC1 (default candidate): \"the blade of the pliers\". Object part (covers 20% of the object). Found by 9 methods.\nC2: \"the jaw of the pliers\". Object part (covers 62% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Object part (covers 1% of the object). Found by 2 methods.\nC4: \"the body of the pliers\". Whole object (covers 97% of the object). Found by 6 methods.",
+  "choice": "C1",
+  "reason": "The blade of the pliers (C1) is the cutting part, located at the front of the tool on the blue board."
+ },
+ "shears_02_00000286_grasp": {
+  "id": "shears_02_00000286_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the body of the pliers\". Whole object (covers 93% of the object). Found by 5 methods.\nC1 (default candidate): \"the handle of the pliers\". Object part (covers 36% of the object). Found by 6 methods.\nC2: \"the mouth of the pliers\". Object part (covers 10% of the object). Found by 4 methods.\nC3: \"the jaw of the pliers\". Object part (covers 61% of the object). Found by 6 methods.\nC4: \"the handles of the pliers\". Object part (covers 16% of the object). Found by 3 methods.",
+  "choice": "C1",
+  "reason": "The black handles of the pliers, located at the top of the tool, are the part designed for grasping."
+ },
+ "knife_04_00000256_cut": {
+  "id": "knife_04_00000256_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.\nC1 (default candidate): \"the blade of the knife\". Object part (covers 54% of the object). Found by 13 methods.\nC2: \"the handle of the knife\". Object part (covers 41% of the object). Found by 4 methods.\nC3: \"the tang of the knife\". Object part (covers 65% of the object). Found by 2 methods.\nC4: \"the body of the knife\". Whole object (covers 97% of the object). Found by 5 methods.",
+  "choice": "C1",
+  "reason": "The blade of the knife is the part designed for cutting, making it the correct region."
+ },
+ "knife_04_00000256_grasp": {
+  "id": "knife_04_00000256_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the tang of the knife\". Object part (covers 55% of the object). Found by 4 methods.\nC1 (default candidate): \"the handle of the knife\". Object part (covers 41% of the object). Found by 13 methods.\nC2: \"the body of the knife\". Whole object (covers 99% of the object). Found by 5 methods.\nC3: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC4: \"the whole knife\". Whole object (covers 100% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "The handle of the knife (C1) is the part designed for grasping, located at the end opposite the blade."
+ },
+ "cup_02_00000166_contain": {
+  "id": "cup_02_00000166_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0 (default candidate): \"the cup of the table\". Outside the object. Found by 11 methods.\nC1: \"the wooden edge of the table\". Object part (covers 6% of the object). Found by 3 methods.\nC2: \"the top of the table\". Whole object (covers 93% of the object). Found by 6 methods.\nC3: \"the blue board of the table\". Outside the object. Found by 4 methods.\nC4: \"the opening of the cup\". Outside the object. Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The white cup placed centrally on the blue board is the part that can contain items."
+ },
+ "knife_02_00000166_cut": {
+  "id": "knife_02_00000166_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the handle of the knife\". Object part (covers 27% of the object). Found by 2 methods.\nC1 (default candidate): \"the blade of the knife\". Object part (covers 41% of the object). Found by 12 methods.\nC2: \"the lid of the knife\". Object part (covers 68% of the object). Found by 5 methods.\nC3: \"an unnamed region\". Outside the object. Found by 2 methods.\nC4: \"the tip of the knife\". Object part (covers 4% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The blade of the knife, located in the center of the image, is the part designed for cutting."
+ },
+ "knife_02_00000166_grasp": {
+  "id": "knife_02_00000166_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"an unnamed region\". Outside the object. Found by 2 methods.\nC1: \"the tip of the knife\". Object part (covers 4% of the object). Found by 2 methods.\nC2: \"the tang of the knife\". Object part (covers 44% of the object). Found by 3 methods.\nC3: \"the lid of the knife\". Object part (covers 74% of the object). Found by 5 methods.\nC4 (default candidate): \"the handle of the knife\". Object part (covers 29% of the object). Found by 10 methods.",
+  "choice": "C4",
+  "reason": "The handle of the knife (C4) is the part designed for grasping, located at the end of the knife opposite the blade."
+ },
+ "spoon_09_00000136_scoop": {
+  "id": "spoon_09_00000136_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the whole spoon\". Whole object (covers 99% of the object). Found by 3 methods.\nC1 (default candidate): \"the bowl of the spoon\". Object part (covers 45% of the object). Found by 13 methods.\nC2: \"the handle of the spoon\". Object part (covers 53% of the object). Found by 1 method.\nC3: \"the neck of the spoon\". Object part (covers 51% of the object). Found by 3 methods.\nC4: \"the whole spoon (another region)\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The bowl of the spoon is the part designed to scoop, making it the correct region."
+ },
+ "spoon_09_00000136_grasp": {
+  "id": "spoon_09_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the spoon\". Object part (covers 43% of the object). Found by 13 methods.\nC1: \"the whole spoon (another region)\". Whole object (covers 88% of the object). Found by 2 methods.\nC2: \"the mouth of the spoon\". Object part (covers 38% of the object). Found by 4 methods.\nC3: \"the whole spoon\". Whole object (covers 83% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The handle of the spoon (C0) is the part designed for grasping, as it is long and slender for holding."
+ },
+ "scoop_01_00000226_scoop": {
+  "id": "scoop_01_00000226_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0 (default candidate): \"the bowl of the ladle\". Object part (covers 27% of the object). Found by 9 methods.\nC1: \"the handle of the ladle (another region)\". Object part (covers 10% of the object). Found by 2 methods.\nC2: \"the handle of the ladle\". Object part (covers 37% of the object). Found by 2 methods.\nC3: \"the whole ladle\". Whole object (covers 100% of the object). Found by 1 method.\nC4: \"an unnamed region\". Object part (covers 2% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The bowl of the ladle (C0) is the part designed to scoop, as it is the concave section that holds and lifts substances."
+ },
+ "scoop_01_00000226_grasp": {
+  "id": "scoop_01_00000226_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the handle of the ladle (another region)\". Object part (covers 11% of the object). Found by 1 method.\nC1: \"an unnamed region\". Object part (covers 1% of the object). Found by 1 method.\nC2: \"the whole ladle\". Whole object (covers 100% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the ladle\". Object part (covers 27% of the object). Found by 10 methods.\nC4: \"the whole ladle (another region)\". Whole object (covers 100% of the object). Found by 1 method.",
+  "choice": "C3",
+  "reason": "The handle of the ladle is the part designed for grasping, making it the correct region."
+ },
+ "shovel_02_00000016_support": {
+  "id": "shovel_02_00000016_support",
+  "trps": "Find the part of the object in the center of the image that can support",
+  "table": "C0: \"the blade of the shovel\". Object part (covers 52% of the object). Found by 4 methods.\nC1: \"the body of the shovel\". Whole object (covers 90% of the object). Found by 5 methods.\nC2: \"the whole shovel\". Whole object (covers 91% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the shovel\". Object part (covers 24% of the object). Found by 10 methods.\nC4: \"the neck of the shovel\". Object part (covers 12% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The flat, wide blade of the shovel (C0) is the part designed to support or scoop material."
+ },
+ "shovel_02_00000016_grasp": {
+  "id": "shovel_02_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the neck of the shovel\". Object part (covers 12% of the object). Found by 2 methods.\nC1: \"the body of the shovel\". Whole object (covers 88% of the object). Found by 5 methods.\nC2 (default candidate): \"the handle of the shovel\". Object part (covers 23% of the object). Found by 10 methods.\nC3: \"the whole shovel\". Whole object (covers 90% of the object). Found by 2 methods.\nC4: \"the blade of the shovel\". Object part (covers 62% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "The handle of the shovel is the part designed for grasping, making it the correct region for the instruction."
+ },
+ "tenderizer_01_00000166_pound": {
+  "id": "tenderizer_01_00000166_pound",
+  "trps": "Find the part of the object in the center of the image that can pound",
+  "table": "C0 (default candidate): \"the hammer of the box\". Object part (covers 2% of the object). Found by 8 methods.\nC1: \"the head of the hammer\". Object part (covers 1% of the object). Found by 4 methods.\nC2: \"the blue top of the box\". Whole object (covers 100% of the object). Found by 4 methods.\nC3: \"the side of the box\". Object part (covers 13% of the object). Found by 3 methods.\nC4: \"the lid of the box\". Whole object (covers 83% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "The hammer's head, located at the end of the handle, is the part designed for pounding."
+ },
+ "tenderizer_01_00000166_grasp": {
+  "id": "tenderizer_01_00000166_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the head of the hammer\". Object part (covers 27% of the object). Found by 4 methods.\nC1: \"an unnamed region\". Outside the object. Found by 3 methods.\nC2: \"the handle of the hammer\". Object part (covers 40% of the object). Found by 2 methods.\nC3: \"the hammer of the box\". Object part (covers 62% of the object). Found by 4 methods.\nC4: \"the whole hammer\". Whole object (covers 99% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the hammer is the part designed for grasping, making it the correct region."
+ },
+ "mallet_03_00000106_pound": {
+  "id": "mallet_03_00000106_pound",
+  "trps": "Find the part of the object in the center of the image that can pound",
+  "table": "C0: \"an unnamed region\". Object part (covers 1% of the object). Found by 1 method.\nC1: \"the handle of the hammer\". Object part (covers 37% of the object). Found by 4 methods.\nC2: \"the whole hammer (another region)\". Whole object (covers 99% of the object). Found by 1 method.\nC3: \"the whole hammer\". Whole object (covers 87% of the object). Found by 3 methods.\nC4 (default candidate): \"the head of the hammer\". Object part (covers 50% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The black, heavy head of the hammer is the part designed to strike and pound objects."
+ },
+ "mallet_03_00000106_grasp": {
+  "id": "mallet_03_00000106_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the eye of the hammer\". Object part (covers 2% of the object). Found by 1 method.\nC1: \"the whole hammer\". Whole object (covers 99% of the object). Found by 3 methods.\nC2: \"the head of the hammer\". Object part (covers 56% of the object). Found by 4 methods.\nC3: \"the whole hammer (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC4 (default candidate): \"the handle of the hammer\". Object part (covers 41% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The handle of the hammer is the part designed to be grasped, making it the correct region for the instruction."
+ },
+ "spoon_05_00000016_scoop": {
+  "id": "spoon_05_00000016_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the neck of the spoon\". Object part (covers 37% of the object). Found by 3 methods.\nC1: \"the mouth of the spoon (another region 2)\". Object part (covers 13% of the object). Found by 3 methods.\nC2: \"the whole spoon (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC3 (default candidate): \"the bowl of the spoon\". Object part (covers 55% of the object). Found by 12 methods.\nC4: \"the whole spoon\". Whole object (covers 99% of the object). Found by 5 methods.",
+  "choice": "C3",
+  "reason": "The bowl of the spoon is the part designed to scoop, located at the rounded end of the spoon."
+ },
+ "trowel_02_00000016_scoop": {
+  "id": "trowel_02_00000016_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the whole trowel\". Whole object (covers 99% of the object). Found by 5 methods.\nC1 (default candidate): \"the blade of the trowel\". Object part (covers 63% of the object). Found by 9 methods.\nC2: \"the whole trowel (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the label of the trowel\". Object part (covers 8% of the object). Found by 4 methods.\nC4: \"the grip of the trowel\". Object part (covers 74% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The blade of the trowel is the part designed for scooping, making it the correct region."
+ },
+ "trowel_02_00000016_grasp": {
+  "id": "trowel_02_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the label of the trowel (another region)\". Object part (covers 28% of the object). Found by 2 methods.\nC1: \"an unnamed region\". Object part (covers 4% of the object). Found by 2 methods.\nC2: \"the label of the trowel\". Object part (covers 9% of the object). Found by 7 methods.\nC3 (default candidate): \"the handle of the trowel\". Object part (covers 32% of the object). Found by 7 methods.\nC4: \"the whole trowel\". Whole object (covers 97% of the object). Found by 5 methods.",
+  "choice": "C3",
+  "reason": "The handle of the trowel is the part designed for grasping, making it the correct region."
+ },
+ "bowl_10_00000406_contain": {
+  "id": "bowl_10_00000406_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0 (default candidate): \"the bowl of the table\". Outside the object. Found by 11 methods.\nC1: \"the wooden edge of the table\". Outside the object. Found by 2 methods.\nC2: \"the top of the table\". Whole object (covers 98% of the object). Found by 4 methods.\nC3: \"the blue board of the table\". Outside the object. Found by 3 methods.\nC4: \"an unnamed region\". Outside the object. Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The red bowl in the center of the blue board is the part that can contain items."
+ },
+ "cup_03_00000016_contain": {
+  "id": "cup_03_00000016_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the wooden edge of the blue box\". Object part (covers 12% of the object). Found by 4 methods.\nC1: \"the gray table of the blue box\". Whole object (covers 100% of the object). Found by 5 methods.\nC2: \"the blue cup of the blue box\". Object part (covers 2% of the object). Found by 4 methods.\nC3: \"the blue cup of the blue box (another region)\". Object part (covers 1% of the object). Found by 2 methods.\nC4 (default candidate): \"the cup of the blue box\". Object part (covers 4% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The blue cup in the center of the blue box is the part that can contain something."
+ },
+ "knife_06_00000136_cut": {
+  "id": "knife_06_00000136_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0 (default candidate): \"the blade of the knife\". Object part (covers 66% of the object). Found by 6 methods.\nC1: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.\nC2: \"the whole knife (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the handle of the knife\". Object part (covers 30% of the object). Found by 3 methods.\nC4: \"the tang of the knife\". Whole object (covers 99% of the object). Found by 8 methods.",
+  "choice": "C0",
+  "reason": "The blue blade of the knife, which is the cutting part, is centrally placed on the white surface."
+ },
+ "knife_06_00000136_grasp": {
+  "id": "knife_06_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the knife\". Object part (covers 19% of the object). Found by 9 methods.\nC1: \"the whole knife (another region)\". Whole object (covers 99% of the object). Found by 1 method.\nC2: \"the tang of the knife\". Object part (covers 63% of the object). Found by 8 methods.\nC3: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"an unnamed region\". Outside the object. Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The handle of the knife, located at the top left of the blade, is the part designed for grasping."
+ },
+ "saw_01_00000196_cut": {
+  "id": "saw_01_00000196_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0 (default candidate): \"the blade of the saw\". Object part (covers 73% of the object). Found by 10 methods.\nC1: \"the handle of the saw\". Object part (covers 27% of the object). Found by 4 methods.\nC2: \"the hole of the saw\". Object part (covers 3% of the object). Found by 3 methods.\nC3: \"the teeth of the saw\". Whole object (covers 98% of the object). Found by 7 methods.\nC4: \"the whole saw\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The blade of the saw, which is the long, flat metal part, is designed for cutting."
+ },
+ "knife_11_00000106_cut": {
+  "id": "knife_11_00000106_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the tang of the knife\". Object part (covers 72% of the object). Found by 2 methods.\nC1 (default candidate): \"the blade of the knife\". Object part (covers 65% of the object). Found by 10 methods.\nC2: \"the handle of the knife\". Object part (covers 32% of the object). Found by 3 methods.\nC3: \"the body of the knife\". Whole object (covers 97% of the object). Found by 7 methods.\nC4: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The sharp, metallic blade of the knife is the part designed for cutting, making it the correct region."
+ },
+ "knife_11_00000106_grasp": {
+  "id": "knife_11_00000106_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the tang of the knife\". Object part (covers 65% of the object). Found by 3 methods.\nC1: \"the body of the knife\". Whole object (covers 98% of the object). Found by 7 methods.\nC2 (default candidate): \"the handle of the knife\". Object part (covers 32% of the object). Found by 12 methods.\nC3: \"the rim of the knife\". Outside the object. Found by 1 method.\nC4: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "The white handle of the knife, located at the top, is the part designed for grasping."
+ },
+ "hammer_03_00000016_pound": {
+  "id": "hammer_03_00000016_pound",
+  "trps": "Find the part of the object in the center of the image that can pound",
+  "table": "C0: \"the head of the hammer (another region)\". Object part (covers 6% of the object). Found by 2 methods.\nC1: \"the handle of the hammer\". Object part (covers 61% of the object). Found by 2 methods.\nC2: \"the whole hammer (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC3 (default candidate): \"the head of the hammer\". Object part (covers 30% of the object). Found by 13 methods.\nC4: \"the whole hammer\". Object part (covers 69% of the object). Found by 6 methods.",
+  "choice": "C3",
+  "reason": "The hammer's head, located at the left end of the tool, is the part designed for pounding."
+ },
+ "hammer_03_00000016_grasp": {
+  "id": "hammer_03_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole hammer (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC1: \"the handle of the hammer (another region)\". Object part (covers 26% of the object). Found by 1 method.\nC2: \"the head of the hammer\". Object part (covers 31% of the object). Found by 4 methods.\nC3 (default candidate): \"the handle of the hammer\". Object part (covers 65% of the object). Found by 13 methods.\nC4: \"the whole hammer\". Whole object (covers 98% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The wooden handle of the hammer is the part designed to be grasped by a hand."
+ },
+ "spoon_02_00000076_scoop": {
+  "id": "spoon_02_00000076_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the mouth of the ladle\". Object part (covers 0% of the object). Found by 1 method.\nC1: \"the handle of the ladle\". Object part (covers 2% of the object). Found by 2 methods.\nC2 (default candidate): \"the bowl of the ladle\". Object part (covers 4% of the object). Found by 11 methods.\nC3: \"the blade of the ladle\". Object part (covers 6% of the object). Found by 2 methods.\nC4: \"the whole ladle\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "The bowl of the ladle is the part designed to scoop, located at the bottom of the ladle."
+ },
+ "spoon_02_00000076_grasp": {
+  "id": "spoon_02_00000076_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the spoon\". Object part (covers 34% of the object). Found by 9 methods.\nC1: \"the grip of the spoon\". Object part (covers 16% of the object). Found by 3 methods.\nC2: \"the neck of the spoon\". Object part (covers 11% of the object). Found by 6 methods.\nC3: \"the whole spoon\". Whole object (covers 95% of the object). Found by 3 methods.\nC4: \"the blade of the spoon\". Object part (covers 75% of the object). Found by 5 methods.",
+  "choice": "C1",
+  "reason": "The blue grip on the spoon's handle is designed for holding, making it the part that can grasp."
+ },
+ "trowel_05_00000016_scoop": {
+  "id": "trowel_05_00000016_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0 (default candidate): \"the blade of the shovel\". Object part (covers 68% of the object). Found by 13 methods.\nC1: \"the blade of the shovel (another region)\". Object part (covers 13% of the object). Found by 1 method.\nC2: \"the whole shovel\". Whole object (covers 98% of the object). Found by 3 methods.\nC3: \"the whole shovel (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"the handle of the shovel\". Object part (covers 25% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The green blade of the shovel, located at the center of the blue board, is the part designed for scooping."
+ },
+ "trowel_05_00000016_grasp": {
+  "id": "trowel_05_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the blade of the shovel (another region)\". Object part (covers 12% of the object). Found by 1 method.\nC1: \"the whole shovel\". Whole object (covers 90% of the object). Found by 3 methods.\nC2 (default candidate): \"the handle of the shovel\". Object part (covers 24% of the object). Found by 13 methods.\nC3: \"the whole shovel (another region)\". Whole object (covers 92% of the object). Found by 2 methods.\nC4: \"the blade of the shovel\". Object part (covers 63% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The wooden handle of the shovel is the part designed to be grasped by a hand."
+ },
+ "mug_02_00000136_contain": {
+  "id": "mug_02_00000136_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0 (default candidate): \"the cup of the mug\". Object part (covers 56% of the object). Found by 3 methods.\nC1: \"the mouth of the mug\". Object part (covers 38% of the object). Found by 4 methods.\nC2: \"the mug of the box\". Whole object (covers 98% of the object). Found by 6 methods.\nC3: \"the whole mug\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"the mug of the cup\". Whole object (covers 86% of the object). Found by 6 methods.",
+  "choice": "C1",
+  "reason": "The open top of the mug, visible as a pinkish interior, is the part designed to hold liquids."
+ },
+ "mug_02_00000136_grasp": {
+  "id": "mug_02_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole mug\". Whole object (covers 85% of the object). Found by 2 methods.\nC1: \"the mouth of the mug\". Object part (covers 36% of the object). Found by 2 methods.\nC2: \"the exterior of the mug\". Whole object (covers 92% of the object). Found by 5 methods.\nC3 (default candidate): \"the handle of the mug\". Object part (covers 11% of the object). Found by 10 methods.\nC4: \"the body of the mug\". Object part (covers 79% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The handle of the mug is the part designed for grasping, making it the correct region for the instruction."
+ },
+ "scissors_07_00000106_cut": {
+  "id": "scissors_07_00000106_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the lid of the scissors\". Object part (covers 13% of the object). Found by 2 methods.\nC1: \"the pivot of the scissors\". Whole object (covers 80% of the object). Found by 3 methods.\nC2: \"the whole scissors\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the body of the scissors\". Whole object (covers 96% of the object). Found by 5 methods.\nC4 (default candidate): \"the blade of the scissors\". Object part (covers 14% of the object). Found by 6 methods.",
+  "choice": "C4",
+  "reason": "The blade of the scissors (C4) is the part designed for cutting, located at the center of the image."
+ },
+ "mug_11_00000016_contain": {
+  "id": "mug_11_00000016_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the handle of the mug\". Object part (covers 12% of the object). Found by 4 methods.\nC1: \"the logo of the mug (another region)\". Object part (covers 9% of the object). Found by 3 methods.\nC2 (default candidate): \"the cup of the mug\". Whole object (covers 88% of the object). Found by 6 methods.\nC3: \"the mug of the table\". Whole object (covers 99% of the object). Found by 9 methods.\nC4: \"the mouth of the mug\". Object part (covers 34% of the object). Found by 6 methods.",
+  "choice": "C4",
+  "reason": "The open top (mouth) of the mug is the specific part designed to hold liquids."
+ },
+ "mug_11_00000016_grasp": {
+  "id": "mug_11_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"an unnamed region\". Object part (covers 3% of the object). Found by 2 methods.\nC1: \"the exterior of the mug\". Whole object (covers 97% of the object). Found by 7 methods.\nC2: \"the body of the mug\". Whole object (covers 84% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the mug\". Object part (covers 11% of the object). Found by 12 methods.\nC4: \"the mouth of the mug\". Object part (covers 31% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The handle of the mug (C3) is the part designed for grasping, making it the correct region for the instruction."
+ },
+ "pot_01_00000076_contain": {
+  "id": "pot_01_00000076_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the opening of the cup\". Outside the object. Found by 3 methods.\nC1: \"the corner markers of the table\". Outside the object. Found by 2 methods.\nC2: \"the top of the table\". Whole object (covers 97% of the object). Found by 6 methods.\nC3: \"the cup of the table (another region)\". Outside the object. Found by 3 methods.\nC4 (default candidate): \"the cup of the table\". Outside the object. Found by 11 methods.",
+  "choice": "C4",
+  "reason": "The teal cup placed centrally on the blue mat is the part of the object that can contain items."
+ },
+ "mug_16_00000046_contain": {
+  "id": "mug_16_00000046_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the whole mug\". Whole object (covers 100% of the object). Found by 2 methods.\nC1: \"the handle of the mug\". Object part (covers 7% of the object). Found by 2 methods.\nC2 (default candidate): \"the cup of the mug\". Whole object (covers 88% of the object). Found by 12 methods.\nC3: \"the exterior of the mug\". Object part (covers 45% of the object). Found by 3 methods.\nC4: \"the inside of the cup\". Object part (covers 46% of the object). Found by 7 methods.",
+  "choice": "C4",
+  "reason": "The white interior of the mug, visible at the top, is the part designed to hold liquids."
+ },
+ "mug_16_00000046_grasp": {
+  "id": "mug_16_00000046_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the opening of the cup\". Object part (covers 48% of the object). Found by 5 methods.\nC1: \"the logo of the cup\". Whole object (covers 98% of the object). Found by 7 methods.\nC2 (default candidate): \"the handle of the cup\". Object part (covers 8% of the object). Found by 10 methods.\nC3: \"the logo of the cup (another region)\". Object part (covers 50% of the object). Found by 2 methods.\nC4: \"the whole cup\". Whole object (covers 100% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the cup (C2) is the part designed for grasping, making it the correct region."
+ },
+ "scissors_05_00000016_cut": {
+  "id": "scissors_05_00000016_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0 (default candidate): \"the blade of the scissors\". Object part (covers 32% of the object). Found by 8 methods.\nC1: \"the blades of the scissors\". Object part (covers 29% of the object). Found by 5 methods.\nC2: \"the pivot of the scissors\". Object part (covers 63% of the object). Found by 4 methods.\nC3: \"the body of the scissors\". Whole object (covers 97% of the object). Found by 4 methods.\nC4: \"the whole scissors\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "The blade of the scissors is the part designed for cutting, making it the correct region."
+ },
+ "scissors_05_00000016_grasp": {
+  "id": "scissors_05_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the body of the scissors\". Whole object (covers 96% of the object). Found by 4 methods.\nC1: \"the pivot of the scissors\". Object part (covers 63% of the object). Found by 3 methods.\nC2 (default candidate): \"the handle of the scissors\". Object part (covers 63% of the object). Found by 10 methods.\nC3: \"the blades of the scissors\". Object part (covers 32% of the object). Found by 4 methods.\nC4: \"the whole scissors\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "The handle of the scissors (C2) is the part designed for grasping, located at the center of the image."
+ },
+ "scissors_03_00000076_cut": {
+  "id": "scissors_03_00000076_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0 (default candidate): \"the blade of the scissors\". Object part (covers 10% of the object). Found by 6 methods.\nC1: \"the mouth of the scissors\". Object part (covers 4% of the object). Found by 3 methods.\nC2: \"the whole scissors\". Object part (covers 77% of the object). Found by 7 methods.\nC3: \"the blades of the scissors\". Object part (covers 17% of the object). Found by 4 methods.\nC4: \"the whole scissors (another region)\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "The blades of the scissors, located in the center of the blue surface, are the part designed for cutting."
+ },
+ "scissors_03_00000076_grasp": {
+  "id": "scissors_03_00000076_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the mouth of the scissors\". Object part (covers 5% of the object). Found by 3 methods.\nC1: \"the handles of the scissors\". Object part (covers 28% of the object). Found by 3 methods.\nC2: \"the body of the scissors\". Whole object (covers 83% of the object). Found by 3 methods.\nC3: \"the whole scissors\". Whole object (covers 90% of the object). Found by 4 methods.\nC4 (default candidate): \"the handle of the scissors\". Object part (covers 48% of the object). Found by 5 methods.",
+  "choice": "C4",
+  "reason": "The handles of the scissors, located at the bottom of the tool, are designed for grasping and are the most prominent part for holding."
+ },
+ "turner_05_00000046_support": {
+  "id": "turner_05_00000046_support",
+  "trps": "Find the part of the object in the center of the image that can support",
+  "table": "C0 (default candidate): \"the handle of the spatula\". Object part (covers 28% of the object). Found by 7 methods.\nC1: \"the head of the spatula\". Object part (covers 65% of the object). Found by 5 methods.\nC2: \"the whole spatula\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the mouth of the spatula\". Object part (covers 3% of the object). Found by 3 methods.\nC4: \"an unnamed region\". Outside the object. Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The flat, broad head of the spatula (C1) is the part designed to support and lift items."
+ },
+ "turner_05_00000046_grasp": {
+  "id": "turner_05_00000046_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole spatula\". Whole object (covers 100% of the object). Found by 2 methods.\nC1: \"the head of the spatula\". Whole object (covers 86% of the object). Found by 7 methods.\nC2 (default candidate): \"the handle of the spatula\". Object part (covers 24% of the object). Found by 9 methods.\nC3: \"the neck of the spatula\". Object part (covers 27% of the object). Found by 2 methods.\nC4: \"the mouth of the spatula\". Object part (covers 2% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "The handle of the spatula (C2) is the part designed for grasping, as it is the long, narrow section meant to be held."
+ },
+ "mug_15_00000046_contain": {
+  "id": "mug_15_00000046_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the whole mug\". Whole object (covers 100% of the object). Found by 1 method.\nC1: \"the rim of the mug\". Object part (covers 55% of the object). Found by 2 methods.\nC2: \"the mouth of the mug\". Object part (covers 49% of the object). Found by 6 methods.\nC3 (default candidate): \"the cup of the mug\". Whole object (covers 92% of the object). Found by 14 methods.\nC4: \"the cup of the mug (another region)\". Object part (covers 19% of the object). Found by 1 method.",
+  "choice": "C3",
+  "reason": "The blue mug's cup part, which is the main container section, is centrally located on the blue board."
+ },
+ "mug_15_00000046_grasp": {
+  "id": "mug_15_00000046_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the spout of the cup\". Object part (covers 8% of the object). Found by 2 methods.\nC1 (default candidate): \"the handle of the cup\". Object part (covers 7% of the object). Found by 8 methods.\nC2: \"the whole cup\". Whole object (covers 100% of the object). Found by 1 method.\nC3: \"the body of the cup\". Whole object (covers 98% of the object). Found by 8 methods.\nC4: \"the opening of the cup\". Object part (covers 49% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "The handle of the cup (C1) is the part designed for grasping, making it the correct region for the instruction."
+ },
+ "ladle_03_00000196_contain": {
+  "id": "ladle_03_00000196_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"an unnamed region\". Object part (covers 5% of the object). Found by 3 methods.\nC1: \"the handle of the ladle (another region)\". Object part (covers 3% of the object). Found by 2 methods.\nC2: \"the handle of the ladle\". Object part (covers 8% of the object). Found by 2 methods.\nC3: \"the whole ladle\". Whole object (covers 100% of the object). Found by 2 methods.\nC4 (default candidate): \"the bowl of the ladle\". Object part (covers 4% of the object). Found by 7 methods.",
+  "choice": "C4",
+  "reason": "The bowl of the ladle is the part designed to hold or contain liquids or food."
+ },
+ "ladle_03_00000196_grasp": {
+  "id": "ladle_03_00000196_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the ladle\". Object part (covers 36% of the object). Found by 10 methods.\nC1: \"the whole ladle (another region)\". Whole object (covers 100% of the object). Found by 1 method.\nC2: \"the whole ladle\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the mouth of the ladle\". Object part (covers 8% of the object). Found by 4 methods.\nC4: \"the bowl of the ladle\". Object part (covers 49% of the object). Found by 1 method.",
+  "choice": "C0",
+  "reason": "The yellow handle of the ladle is the part designed for grasping, making it the correct region."
+ },
+ "ladle_02_00000016_grasp": {
+  "id": "ladle_02_00000016_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole ladle (another region)\". Whole object (covers 100% of the object). Found by 1 method.\nC1 (default candidate): \"the handle of the ladle\". Object part (covers 35% of the object). Found by 12 methods.\nC2: \"the mouth of the ladle\". Object part (covers 44% of the object). Found by 4 methods.\nC3: \"the whole ladle\". Whole object (covers 95% of the object). Found by 3 methods.\nC4: \"an unnamed region\". Object part (covers 14% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "The handle of the ladle (C1) is the part designed for grasping, as it is the long, black section meant to be held."
+ },
+ "turner_06_00000046_support": {
+  "id": "turner_06_00000046_support",
+  "trps": "Find the part of the object in the center of the image that can support",
+  "table": "C0: \"an unnamed region\". Outside the object. Found by 2 methods.\nC1: \"the mouth of the spatula\". Object part (covers 47% of the object). Found by 3 methods.\nC2 (default candidate): \"the handle of the spatula\". Object part (covers 27% of the object). Found by 10 methods.\nC3: \"the body of the spatula\". Object part (covers 76% of the object). Found by 3 methods.\nC4: \"the whole spatula\". Whole object (covers 88% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "The mouth of the spatula is the part that can support or hold food, making it the relevant region for the instruction."
+ },
+ "turner_06_00000046_grasp": {
+  "id": "turner_06_00000046_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the spatula\". Object part (covers 35% of the object). Found by 12 methods.\nC1: \"the whole spatula (another region)\". Whole object (covers 100% of the object). Found by 1 method.\nC2: \"the whole spatula\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the body of the spatula\". Whole object (covers 98% of the object). Found by 5 methods.\nC4: \"the mouth of the spatula\". Object part (covers 61% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The handle of the spatula (C0) is the part designed for grasping, as it extends from the head for holding."
+ },
+ "mug_06_00000226_contain": {
+  "id": "mug_06_00000226_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the rim of the mug\". Object part (covers 46% of the object). Found by 2 methods.\nC1: \"the mug of the table\". Whole object (covers 97% of the object). Found by 6 methods.\nC2: \"the whole mug\". Whole object (covers 100% of the object). Found by 2 methods.\nC3: \"the mouth of the mug\". Object part (covers 33% of the object). Found by 5 methods.\nC4 (default candidate): \"the cup of the mug\". Whole object (covers 88% of the object). Found by 9 methods.",
+  "choice": "C3",
+  "reason": "The open top (mouth) of the mug is the specific part designed to hold liquids."
+ },
+ "mug_06_00000226_grasp": {
+  "id": "mug_06_00000226_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the body of the mug\". Whole object (covers 82% of the object). Found by 5 methods.\nC1 (default candidate): \"the handle of the mug\". Object part (covers 10% of the object). Found by 10 methods.\nC2: \"the whole mug\". Whole object (covers 94% of the object). Found by 2 methods.\nC3: \"the mouth of the mug\". Object part (covers 32% of the object). Found by 2 methods.\nC4: \"an unnamed region\". Object part (covers 8% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "The handle of the mug (C1) is the part designed for grasping, making it the correct region."
+ },
+ "turner_01_00000136_grasp": {
+  "id": "turner_01_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the handle of the spatula (another region)\". Whole object (covers 99% of the object). Found by 5 methods.\nC1: \"the head of the spatula\". Object part (covers 51% of the object). Found by 4 methods.\nC2 (default candidate): \"the handle of the spatula\". Object part (covers 45% of the object). Found by 9 methods.\nC3: \"the whole spatula\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"the whole spatula (another region)\". Whole object (covers 80% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the spatula is the part designed for grasping, making it the correct region."
+ },
+ "bowl_08_00000256_contain": {
+  "id": "bowl_08_00000256_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the blue board of the table\". Outside the object. Found by 3 methods.\nC1 (default candidate): \"the bowl of the table\". Outside the object. Found by 11 methods.\nC2: \"the top of the table\". Whole object (covers 99% of the object). Found by 3 methods.\nC3: \"the wooden rim of the table\". Outside the object. Found by 2 methods.\nC4: \"an unnamed region\". Outside the object. Found by 3 methods.",
+  "choice": "C1",
+  "reason": "The bowl is the only part of the object in the center of the image that can contain something."
+ },
+ "bowl_05_00000136_contain": {
+  "id": "bowl_05_00000136_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"an unnamed region\". Outside the object. Found by 2 methods.\nC1 (default candidate): \"the bowl of the table\". Outside the object. Found by 11 methods.\nC2: \"the top of the table\". Whole object (covers 97% of the object). Found by 5 methods.\nC3: \"the corner markers of the table\". Outside the object. Found by 3 methods.\nC4: \"the black bowl of the table\". Outside the object. Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The black bowl is centrally located on the blue table, making it the part that can contain items."
+ },
+ "mug_04_00000076_contain": {
+  "id": "mug_04_00000076_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the mug of the cup\". Whole object (covers 98% of the object). Found by 10 methods.\nC1: \"the handle of the mug\". Object part (covers 5% of the object). Found by 4 methods.\nC2: \"the interior of the cup\". Object part (covers 33% of the object). Found by 5 methods.\nC3 (default candidate): \"the cup of the mug\". Object part (covers 70% of the object). Found by 4 methods.\nC4: \"the rim of the mug\". Object part (covers 62% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The interior of the cup (C2) is the hollow space inside the mug, which is designed to hold liquids."
+ },
+ "shears_02_00000136_cut": {
+  "id": "shears_02_00000136_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the body of the pliers\". Whole object (covers 83% of the object). Found by 6 methods.\nC1: \"the lid of the pliers\". Object part (covers 39% of the object). Found by 4 methods.\nC2 (default candidate): \"the blade of the pliers\". Object part (covers 12% of the object). Found by 7 methods.\nC3: \"the nose of the pliers\". Object part (covers 14% of the object). Found by 3 methods.\nC4: \"the handles of the pliers\". Object part (covers 39% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The blade of the pliers, located at the top of the tool, is the part designed for cutting."
+ },
+ "shears_02_00000136_grasp": {
+  "id": "shears_02_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the handles of the pliers (another region)\". Object part (covers 22% of the object). Found by 3 methods.\nC1: \"the body of the pliers\". Whole object (covers 97% of the object). Found by 5 methods.\nC2 (default candidate): \"the handle of the pliers\". Object part (covers 48% of the object). Found by 5 methods.\nC3: \"the nose of the pliers\". Object part (covers 15% of the object). Found by 4 methods.\nC4: \"the lid of the pliers\". Object part (covers 45% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "The black handles of the pliers, located centrally on the blue board, are the part designed for grasping."
+ },
+ "knife_04_00000166_cut": {
+  "id": "knife_04_00000166_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the lid of the knife\". Object part (covers 76% of the object). Found by 5 methods.\nC1: \"the whole knife\". Whole object (covers 94% of the object). Found by 2 methods.\nC2: \"the handle of the knife\". Object part (covers 20% of the object). Found by 3 methods.\nC3: \"the whole knife (another region)\". Whole object (covers 81% of the object). Found by 1 method.\nC4 (default candidate): \"the blade of the knife\". Object part (covers 54% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "The blade of the knife, located in the center of the image, is the part designed for cutting."
+ },
+ "knife_04_00000166_grasp": {
+  "id": "knife_04_00000166_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole knife\". Whole object (covers 91% of the object). Found by 2 methods.\nC1: \"the tang of the knife\". Object part (covers 63% of the object). Found by 3 methods.\nC2: \"an unnamed region\". Object part (covers 2% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the knife\". Object part (covers 24% of the object). Found by 12 methods.\nC4: \"the lid of the knife\". Whole object (covers 88% of the object). Found by 5 methods.",
+  "choice": "C3",
+  "reason": "The handle of the knife (C3) is the part designed for grasping, located at the top of the knife."
+ },
+ "cup_02_00000196_contain": {
+  "id": "cup_02_00000196_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the top of the table\". Whole object (covers 95% of the object). Found by 5 methods.\nC1: \"the cup of the table (another region)\". Outside the object. Found by 1 method.\nC2 (default candidate): \"the cup of the table\". Outside the object. Found by 11 methods.\nC3: \"the rim of the table\". Object part (covers 5% of the object). Found by 3 methods.\nC4: \"the mat of the table\". Outside the object. Found by 3 methods.",
+  "choice": "C2",
+  "reason": "The white cup in the center of the blue mat is the part that can contain items."
+ },
+ "knife_02_00000226_cut": {
+  "id": "knife_02_00000226_cut",
+  "trps": "Find the part of the object in the center of the image that can cut",
+  "table": "C0: \"the handle of the knife\". Object part (covers 25% of the object). Found by 4 methods.\nC1: \"the body of the knife\". Whole object (covers 84% of the object). Found by 5 methods.\nC2 (default candidate): \"the blade of the knife\". Object part (covers 56% of the object). Found by 11 methods.\nC3: \"the tang of the knife\". Object part (covers 62% of the object). Found by 3 methods.\nC4: \"the whole knife\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "The blade of the knife, which is the sharp, cutting part, is located in the center of the image."
+ },
+ "knife_02_00000226_grasp": {
+  "id": "knife_02_00000226_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the tang of the knife\". Object part (covers 46% of the object). Found by 4 methods.\nC1: \"the body of the knife\". Object part (covers 68% of the object). Found by 5 methods.\nC2 (default candidate): \"the handle of the knife\". Object part (covers 23% of the object). Found by 13 methods.\nC3: \"the whole knife\". Whole object (covers 99% of the object). Found by 2 methods.\nC4: \"the whole knife (another region)\". Whole object (covers 90% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the knife (C2) is the part designed for grasping, located at the top of the knife."
+ },
+ "spoon_09_00000076_scoop": {
+  "id": "spoon_09_00000076_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the neck of the spoon\". Object part (covers 37% of the object). Found by 3 methods.\nC1: \"the mouth of the spoon\". Object part (covers 67% of the object). Found by 2 methods.\nC2: \"the whole spoon\". Whole object (covers 98% of the object). Found by 3 methods.\nC3: \"the whole spoon (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC4 (default candidate): \"the bowl of the spoon\". Object part (covers 62% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The bowl of the spoon is the part designed to scoop, located at the rounded end of the utensil."
+ },
+ "spoon_09_00000076_grasp": {
+  "id": "spoon_09_00000076_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the spoon\". Object part (covers 36% of the object). Found by 11 methods.\nC1: \"the whole spoon\". Whole object (covers 100% of the object). Found by 2 methods.\nC2: \"the whole spoon (another region)\". Whole object (covers 99% of the object). Found by 2 methods.\nC3: \"an unnamed region\". Outside the object. Found by 2 methods.\nC4: \"the mouth of the spoon\". Object part (covers 59% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The handle of the spoon (C0) is the part designed for grasping, as it is the long, thin section meant to be held."
+ },
+ "scoop_01_00000046_scoop": {
+  "id": "scoop_01_00000046_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the whole ladle\". Whole object (covers 91% of the object). Found by 2 methods.\nC1: \"the whole ladle (another region)\". Whole object (covers 98% of the object). Found by 1 method.\nC2: \"the handle of the ladle\". Object part (covers 17% of the object). Found by 4 methods.\nC3 (default candidate): \"the bowl of the ladle\". Object part (covers 72% of the object). Found by 12 methods.\nC4: \"the spoon of the ladle\". Whole object (covers 85% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "The bowl of the ladle, located at the center of the blue board, is the part designed for scooping."
+ },
+ "scoop_01_00000046_grasp": {
+  "id": "scoop_01_00000046_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the bowl of the ladle\". Object part (covers 79% of the object). Found by 4 methods.\nC1: \"the handle of the ladle (another region)\". Object part (covers 8% of the object). Found by 1 method.\nC2 (default candidate): \"the handle of the ladle\". Object part (covers 19% of the object). Found by 12 methods.\nC3: \"the whole ladle\". Whole object (covers 94% of the object). Found by 3 methods.\nC4: \"the whole ladle (another region)\". Whole object (covers 100% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The handle of the ladle (C2) is the part designed for grasping, located at the end of the ladle opposite the bowl."
+ },
+ "shovel_02_00000136_support": {
+  "id": "shovel_02_00000136_support",
+  "trps": "Find the part of the object in the center of the image that can support",
+  "table": "C0: \"the body of the shovel\". Whole object (covers 99% of the object). Found by 8 methods.\nC1 (default candidate): \"the handle of the shovel\". Object part (covers 22% of the object). Found by 13 methods.\nC2: \"the scoop of the shovel\". Object part (covers 76% of the object). Found by 2 methods.\nC3: \"the whole shovel\". Whole object (covers 100% of the object). Found by 2 methods.\nC4: \"the handle of the shovel (another region)\". Object part (covers 7% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "The green scoop of the shovel is the part that can support or hold objects, making it the relevant region."
+ },
+ "shovel_02_00000136_grasp": {
+  "id": "shovel_02_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0 (default candidate): \"the handle of the shovel\". Object part (covers 22% of the object). Found by 13 methods.\nC1: \"the whole shovel\". Whole object (covers 100% of the object). Found by 2 methods.\nC2: \"the body of the shovel\". Whole object (covers 99% of the object). Found by 8 methods.\nC3: \"the scoop of the shovel\". Object part (covers 76% of the object). Found by 2 methods.\nC4: \"the handle of the shovel (another region)\". Object part (covers 7% of the object). Found by 1 method.",
+  "choice": "C0",
+  "reason": "The handle of the shovel is the part designed for grasping, making it the correct region for the instruction."
+ },
+ "tenderizer_01_00000136_pound": {
+  "id": "tenderizer_01_00000136_pound",
+  "trps": "Find the part of the object in the center of the image that can pound",
+  "table": "C0: \"the handle of the hammer\". Object part (covers 54% of the object). Found by 1 method.\nC1: \"the face of the hammer\". Object part (covers 25% of the object). Found by 3 methods.\nC2: \"the whole hammer (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC3 (default candidate): \"the head of the hammer\". Object part (covers 46% of the object). Found by 10 methods.\nC4: \"the whole hammer\". Whole object (covers 98% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The head of the hammer, located at the end of the handle, is the part designed to pound."
+ },
+ "tenderizer_01_00000136_grasp": {
+  "id": "tenderizer_01_00000136_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the tines of the fork (another region)\". Object part (covers 2% of the object). Found by 4 methods.\nC1: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC2: \"the handle of the fork\". Object part (covers 1% of the object). Found by 2 methods.\nC3: \"the whole fork\". Whole object (covers 100% of the object). Found by 2 methods.\nC4 (default candidate): \"the tines of the fork\". Object part (covers 0% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The handle of the fork (C2) is the part designed to be held, making it the grasping section."
+ },
+ "mallet_03_00000196_pound": {
+  "id": "mallet_03_00000196_pound",
+  "trps": "Find the part of the object in the center of the image that can pound",
+  "table": "C0: \"an unnamed region\". Object part (covers 2% of the object). Found by 2 methods.\nC1: \"the whole hammer\". Whole object (covers 99% of the object). Found by 2 methods.\nC2: \"the hammer of the gavel\". Whole object (covers 99% of the object). Found by 4 methods.\nC3 (default candidate): \"the head of the hammer\". Object part (covers 43% of the object). Found by 13 methods.\nC4: \"the handle of the hammer\". Object part (covers 55% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "The black head of the hammer, located at the top of the wooden handle, is the part designed for pounding."
+ },
+ "mallet_03_00000196_grasp": {
+  "id": "mallet_03_00000196_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the whole hammer\". Whole object (covers 99% of the object). Found by 3 methods.\nC1: \"the whole hammer (another region)\". Whole object (covers 100% of the object). Found by 2 methods.\nC2: \"an unnamed region\". Object part (covers 2% of the object). Found by 3 methods.\nC3: \"the lid of the hammer\". Object part (covers 42% of the object). Found by 4 methods.\nC4 (default candidate): \"the handle of the hammer\". Object part (covers 55% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The wooden handle of the hammer is the part designed to be grasped by a hand."
+ },
+ "spoon_05_00000196_scoop": {
+  "id": "spoon_05_00000196_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0 (default candidate): \"the bowl of the spoon\". Object part (covers 51% of the object). Found by 13 methods.\nC1: \"the neck of the spoon\". Object part (covers 43% of the object). Found by 3 methods.\nC2: \"an unnamed region\". Object part (covers 3% of the object). Found by 5 methods.\nC3: \"the whole spoon (another region)\". Whole object (covers 100% of the object). Found by 1 method.\nC4: \"the whole spoon\". Whole object (covers 98% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The bowl of the spoon, located at the top end, is the part designed for scooping."
+ },
+ "spoon_05_00000196_grasp": {
+  "id": "spoon_05_00000196_grasp",
+  "trps": "Find the part of the object in the center of the image that can grasp",
+  "table": "C0: \"the hole of the spoon\". Object part (covers 1% of the object). Found by 2 methods.\nC1: \"the whole spoon\". Object part (covers 68% of the object). Found by 3 methods.\nC2: \"the whole spoon (another region)\". Whole object (covers 99% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the spoon\". Object part (covers 31% of the object). Found by 13 methods.\nC4: \"the mouth of the spoon\". Object part (covers 36% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "The handle of the spoon is the part designed to be grasped, making it the correct region for the instruction."
+ },
+ "trowel_02_00000166_scoop": {
+  "id": "trowel_02_00000166_scoop",
+  "trps": "Find the part of the object in the center of the image that can scoop",
+  "table": "C0: \"the whole trowel\". Whole object (covers 92% of the object). Found by 2 methods.\nC1 (default candidate): \"the blade of the trowel\". Object part (covers 52% of the object). Found by 11 methods.\nC2: \"the label of the trowel\". Object part (covers 11% of the object). Found by 3 methods.\nC3: \"the shovel of the trowel\". Whole object (covers 85% of the object). Found by 7 methods.\nC4: \"the grip of the trowel\". Object part (covers 25% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The black, flat blade of the trowel is the part designed for scooping, located at the top of the tool."
+ },
+ "bowl_10_00000196_contain": {
+  "id": "bowl_10_00000196_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0 (default candidate): \"the bowl of the table\". Outside the object. Found by 11 methods.\nC1: \"an unnamed region\". Outside the object. Found by 3 methods.\nC2: \"the wooden rim of the table\". Outside the object. Found by 2 methods.\nC3: \"the top of the table\". Whole object (covers 99% of the object). Found by 6 methods.\nC4: \"the blue board of the table\". Outside the object. Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The red bowl in the center of the blue board is the part that can contain items."
+ },
+ "cup_03_00000196_contain": {
+  "id": "cup_03_00000196_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the opening of the cup\". Outside the object. Found by 4 methods.\nC1 (default candidate): \"the cup of the table\". Outside the object. Found by 11 methods.\nC2: \"the top of the table\". Whole object (covers 99% of the object). Found by 5 methods.\nC3: \"the blue board of the table\". Outside the object. Found by 3 methods.\nC4: \"the cup of the table (another region)\". Outside the object. Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The blue cup placed centrally on the blue board is the part that can contain items."
+ },
+ "mug_03_00000016_contain": {
+  "id": "mug_03_00000016_contain",
+  "trps": "Find the part of the object in the center of the image that can contain",
+  "table": "C0: \"the mug of the table\". Whole object (covers 98% of the object). Found by 6 methods.\nC1: \"the mouth of the mug\". Object part (covers 39% of the object). Found by 6 methods.\nC2 (default candidate): \"the cup of the mug\". Object part (covers 56% of the object). Found by 3 methods.\nC3: \"the handle of the mug\". Object part (covers 13% of the object). Found by 4 methods.\nC4: \"the whole mug\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C1",
+  "reason": "The open top of the mug, visible as a circular opening, is the part designed to hold liquids."
+ }
+}

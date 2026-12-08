@@ -1,0 +1,266 @@
+{
+ "H1_0": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction asks for a part that can \"support\" or \"contain\" a load, prioritize the functional working end (like a shovel blade or ladle bowl) over the handle, even if the handle is the typical gripping point.",
+  "keep": false,
+  "all": 109.688,
+  "part": 62.514,
+  "whole": 47.174,
+  "d": {
+   "all": -0.601,
+   "part": -0.601,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 4,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 26
+  }
+ },
+ "H1_1": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction specifies a function like \"cut,\" select the region that fully encompasses the active cutting edges rather than a partial or single blade.",
+  "keep": false,
+  "all": 109.369,
+  "part": 62.194,
+  "whole": 47.174,
+  "d": {
+   "all": -0.92,
+   "part": -0.921,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 3,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 26
+  }
+ },
+ "H1_2": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the alternative region is a smaller, more precise subset of the default region that specifically targets the functional area described in the instruction, switch to the alternative.",
+  "keep": true,
+  "all": 112.543,
+  "part": 65.369,
+  "whole": 47.174,
+  "d": {
+   "all": 2.254,
+   "part": 2.254,
+   "whole": -0.0
+  },
+  "new_lost": 1,
+  "new_rec": 3,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 2,
+   "n": 26
+  }
+ },
+ "H1_3": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Do not switch to a separate region that represents a non-functional part (like a \"mouth\" on scissors) when the default region already correctly identifies the functional part (like the blade).",
+  "keep": false,
+  "all": 109.267,
+  "part": 62.333,
+  "whole": 46.933,
+  "d": {
+   "all": -1.022,
+   "part": -0.782,
+   "whole": -0.241
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 8,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 26
+  }
+ },
+ "H1_4": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the two regions partly overlap and the alternative region more tightly isolates the specific functional surface required by the instruction, choose the alternative over the broader default.",
+  "keep": true,
+  "all": 111.53,
+  "part": 64.356,
+  "whole": 47.174,
+  "d": {
+   "all": 1.241,
+   "part": 1.241,
+   "whole": -0.0
+  },
+  "new_lost": 0,
+  "new_rec": 2,
+  "flips": 4,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 26
+  }
+ },
+ "H1_5": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Avoid keeping the default region if it highlights a structural part like a handle when the instruction explicitly requires the part that performs the action, such as supporting a load or containing an item.",
+  "keep": false,
+  "all": 107.46,
+  "part": 63.372,
+  "whole": 44.088,
+  "d": {
+   "all": -2.829,
+   "part": 0.257,
+   "whole": -3.086
+  },
+  "new_lost": 7,
+  "new_rec": 1,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 3,
+   "n": 26
+  }
+ },
+ "H2_0": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction asks for a specific functional part like a blade or tines, keep the smaller region that isolates that part rather than switching to a larger region that includes non-functional areas like handles.",
+  "keep": true,
+  "all": 117.078,
+  "part": 59.485,
+  "whole": 57.592,
+  "d": {
+   "all": 0.383,
+   "part": 0.729,
+   "whole": -0.347
+  },
+  "new_lost": 1,
+  "new_rec": 1,
+  "flips": 9,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 22
+  }
+ },
+ "H2_1": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction requires an action like containing or holding, switch to the region that highlights the interior, opening, or rim instead of the default region that only outlines the exterior shell.",
+  "keep": false,
+  "all": 116.221,
+  "part": 58.628,
+  "whole": 57.592,
+  "d": {
+   "all": -0.474,
+   "part": -0.128,
+   "whole": -0.347
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 6,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 22
+  }
+ },
+ "H2_2": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction specifies grasping a tool, verify whether the highlighted region covers the gripping mechanism itself or the handle used to operate it, and switch only if the default region incorrectly highlights the handle.",
+  "keep": false,
+  "all": 113.569,
+  "part": 55.631,
+  "whole": 57.939,
+  "d": {
+   "all": -3.126,
+   "part": -3.125,
+   "whole": 0.0
+  },
+  "new_lost": 3,
+  "new_rec": 0,
+  "flips": 9,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 1,
+   "n": 22
+  }
+ },
+ "H2_3": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the two regions are separate and the default region already marks the functional part described in the instruction, do not switch to the alternative region even if it appears to be a different part of the object.",
+  "keep": false,
+  "all": 115.059,
+  "part": 57.594,
+  "whole": 57.464,
+  "d": {
+   "all": -1.636,
+   "part": -1.162,
+   "whole": -0.475
+  },
+  "new_lost": 2,
+  "new_rec": 1,
+  "flips": 16,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 22
+  }
+ },
+ "H2_4": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the alternative region is a small, precise subset inside the default region, switch to it only if the instruction demands that specific sub-part rather than the broader component.",
+  "keep": false,
+  "all": 116.18,
+  "part": 58.242,
+  "whole": 57.939,
+  "d": {
+   "all": -0.515,
+   "part": -0.514,
+   "whole": 0.0
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 2,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 22
+  }
+ },
+ "H2_5": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the regions partly overlap and the instruction targets a specific feature like an opening or cutting edge, choose the region that most accurately isolates that feature over one that includes surrounding non-functional material.",
+  "keep": false,
+  "all": 115.781,
+  "part": 58.189,
+  "whole": 57.592,
+  "d": {
+   "all": -0.914,
+   "part": -0.567,
+   "whole": -0.347
+  },
+  "new_lost": 1,
+  "new_rec": 0,
+  "flips": 7,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 0,
+   "now": 0,
+   "n": 22
+  }
+ }
+}

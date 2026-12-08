@@ -1,0 +1,17 @@
+{
+ "L": [
+  "If the instruction asks where to place a body part (like a back, head, or feet) for support or comfort, choose the region representing the surface designed for contact (like a seat or mattress) rather than a structural frame or backrest.",
+  "When the instruction involves accessing the interior of a container or placing materials inside, select the region covering the main body or opening of the container instead of just the lid or rim.",
+  "Do not switch to a larger region that encompasses the default region if the instruction targets a specific functional component, such as a handle for gripping or a blade for cutting, as the specific part is usually the intended target.",
+  "If the instruction asks which part of a tool performs an action (like cutting), select the specific functional part (like the blade) instead of the entire tool or its handle.",
+  "If the instruction asks for a specific small part of an object to perform a precise action, do not switch to a larger region that contains it unless the instruction explicitly asks for the whole object."
+ ],
+ "from_": [
+  "H2",
+  "H2",
+  "H2",
+  "H1",
+  "H1"
+ ],
+ "seed": 2
+}

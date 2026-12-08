@@ -1,0 +1,713 @@
+{
+ "counts": {
+  "tfz2": {
+   "n": 200,
+   "typeA": 34,
+   "typeA_rate": 0.17,
+   "typeB": 15,
+   "typeB_rate": 0.075,
+   "typeA_fam3": 34,
+   "typeA_fam3_rate": 0.17,
+   "n_with_default": 174,
+   "pool_mean": 19.9,
+   "per_src_in": {
+    "3": 0.87,
+    "13": 2.67,
+    "SSpt": 4.69,
+    "Z2-sam3": 0.845,
+    "E±": 0.87,
+    "Gsub": 3.335,
+    "3u": 0.845,
+    "S": 1.555,
+    "P": 4.56,
+    "O": 1.25,
+    "R": 1.0,
+    "RP": 4.395,
+    "K1": 5.3,
+    "K2": 0.95,
+    "KU": 2.09
+   },
+   "per_src_first": {
+    "3": 0.87,
+    "13": 2.33,
+    "SSpt": 2.85,
+    "Z2-sam3": 0.655,
+    "E±": 0.16,
+    "Gsub": 2.68,
+    "3u": 0.185,
+    "S": 0.435,
+    "P": 3.085,
+    "O": 0.385,
+    "R": 0.31,
+    "RP": 2.27,
+    "K1": 2.77,
+    "K2": 0.625,
+    "KU": 0.29
+   },
+   "default_only": {
+    "ge50": 0.525
+   }
+  },
+  "tfz4umd": {
+   "n": 200,
+   "typeA": 27,
+   "typeA_rate": 0.135,
+   "typeB": 7,
+   "typeB_rate": 0.035,
+   "typeA_fam3": 27,
+   "typeA_fam3_rate": 0.135,
+   "n_with_default": 190,
+   "pool_mean": 13.475,
+   "per_src_in": {
+    "3": 0.95,
+    "13": 2.85,
+    "SSpt": 4.61,
+    "Z2-sam3": 0.875,
+    "E±": 0.95,
+    "Gsub": 1.505,
+    "3u": 0.94,
+    "S": 1.22,
+    "P": 4.315,
+    "O": 0.955,
+    "R": 1.0,
+    "RP": 3.995,
+    "K1": 3.12,
+    "K2": 0.46,
+    "KU": 1.795
+   },
+   "per_src_first": {
+    "3": 0.95,
+    "13": 2.305,
+    "SSpt": 2.055,
+    "Z2-sam3": 0.54,
+    "E±": 0.085,
+    "Gsub": 0.86,
+    "3u": 0.015,
+    "S": 0.075,
+    "P": 2.65,
+    "O": 0.025,
+    "R": 0.405,
+    "RP": 1.94,
+    "K1": 1.14,
+    "K2": 0.265,
+    "KU": 0.165
+   },
+   "default_only": {
+    "ge50": 0.605
+   }
+  },
+  "tfz3ra": {
+   "n": 200,
+   "typeA": 44,
+   "typeA_rate": 0.22,
+   "typeB": 4,
+   "typeB_rate": 0.02,
+   "typeA_fam3": 44,
+   "typeA_fam3_rate": 0.22,
+   "n_with_default": 195,
+   "pool_mean": 24.0,
+   "per_src_in": {
+    "3": 0.975,
+    "13": 2.765,
+    "SSpt": 4.595,
+    "Z2-sam3": 0.935,
+    "E±": 0.975,
+    "Gsub": 3.235,
+    "3u": 0.97,
+    "S": 1.21,
+    "P": 7.73,
+    "O": 1.19,
+    "R": 1.0,
+    "RP": 5.925,
+    "K1": 7.11,
+    "K2": 1.575,
+    "KU": 3.23
+   },
+   "per_src_first": {
+    "3": 0.975,
+    "13": 2.4,
+    "SSpt": 2.545,
+    "Z2-sam3": 0.54,
+    "E±": 0.08,
+    "Gsub": 2.575,
+    "3u": 0.07,
+    "S": 0.175,
+    "P": 5.825,
+    "O": 0.34,
+    "R": 0.325,
+    "RP": 3.02,
+    "K1": 3.65,
+    "K2": 0.98,
+    "KU": 0.5
+   },
+   "default_only": {
+    "ge50": 0.55
+   }
+  }
+ },
+ "picks": [
+  [
+   "tfz2",
+   "ego_01652_C877FACD722807A155D491FB6626111E_01_95"
+  ],
+  [
+   "tfz2",
+   "ego_00756_8C27026BB289A25638F04C98113D574B_08_35"
+  ],
+  [
+   "tfz2",
+   "ego_09547_102ACB5637BECC32A9DA511BC15A21AF_03_5"
+  ]
+ ],
+ "figs": [
+  {
+   "bench": "3DOI",
+   "tag": "tfz2",
+   "id": "ego_01652_C877FACD722807A155D491FB6626111E_01_95",
+   "instruction": "I need some lipstick. Could you find me one?",
+   "v1_text": "the lipstick of the lipstick",
+   "object": "lipstick",
+   "n_pool": 25,
+   "default_iou": 0.21630917684605425,
+   "best_iou": 0.9504848801054591,
+   "best_srcs": [
+    "13",
+    "Z2-sam3",
+    "SSpt",
+    "O",
+    "R",
+    "RP",
+    "K1"
+   ],
+   "best_paths": [
+    "L0 점→SAM",
+    "L0 확대",
+    "L0 점→SS",
+    "L2 물체",
+    "L3 Rex",
+    "L3 부위Rex",
+    "L4 조각"
+   ],
+   "best_in_top5": 2,
+   "per_cell_masks": {
+    "c3": 1,
+    "c3v": 2,
+    "cS": 2,
+    "cPO": 12,
+    "c13": 3,
+    "cSS": 5,
+    "cZ": 1,
+    "cR": 5,
+    "cG": 1,
+    "cK": 11,
+    "cKU": 4
+   },
+   "per_src_masks": {
+    "3": 1,
+    "3u": 1,
+    "E±": 1,
+    "S": 2,
+    "P": 9,
+    "O": 3,
+    "R": 1,
+    "RP": 5,
+    "13": 3,
+    "SSpt": 5,
+    "Z2-sam3": 1,
+    "Gsub": 1,
+    "K1": 11,
+    "K2": 0,
+    "KU": 4
+   },
+   "top5": [
+    {
+     "pos": 1,
+     "name": "the whole lipstick",
+     "iou": 0.216,
+     "default": true,
+     "srcs": [
+      "3",
+      "E±",
+      "Gsub",
+      "K1",
+      "P",
+      "RP",
+      "S"
+     ]
+    },
+    {
+     "pos": 2,
+     "name": "the tube of the lipstick",
+     "iou": 0.95,
+     "default": false,
+     "srcs": [
+      "13",
+      "K1",
+      "O",
+      "R",
+      "RP",
+      "SSpt",
+      "Z2-sam3"
+     ]
+    },
+    {
+     "pos": 3,
+     "name": "the lipstick of the tube",
+     "iou": 0.501,
+     "default": false,
+     "srcs": [
+      "3u",
+      "KU",
+      "P",
+      "S"
+     ]
+    },
+    {
+     "pos": 4,
+     "name": "the cap of the lipstick",
+     "iou": 0.548,
+     "default": false,
+     "srcs": [
+      "13",
+      "K1",
+      "SSpt"
+     ]
+    },
+    {
+     "pos": 5,
+     "name": "the base of the lipstick",
+     "iou": 0.735,
+     "default": false,
+     "srcs": [
+      "13",
+      "RP",
+      "SSpt"
+     ]
+    }
+   ],
+   "fam_check": {
+    "ok": true,
+    "fams": [
+     "이름",
+     "점",
+     "박스",
+     "조각"
+    ],
+    "pick": [
+     0,
+     1,
+     16,
+     6
+    ]
+   },
+   "have": {
+    "이름 글자 (v1)": true,
+    "점 (bench gen)": true,
+    "예시 상자 (axes ex)": true,
+    "확대 창 (axes zoom Z2_win)": true,
+    "뽑은 이름 5 개 (names5)": true,
+    "부위 이름 목록 (parts)": true,
+    "Rex 상자 좌표": false,
+    "물체 상자 (pieces box)": true,
+    "하위 조각의 출처 (= 기본 마스크, 코드 규칙)": true
+   },
+   "missing": {
+    "cR": [
+     "Rex 상자 좌표"
+    ]
+   },
+   "roi": [
+    451,
+    1503,
+    185,
+    992
+   ],
+   "files": {
+    "combined.png": 460976,
+    "1_original.png": 102596,
+    "2_methods.png": 216747,
+    "3_arrow.png": 9628,
+    "4_top5.png": 84326,
+    "5_gt.png": 29126,
+    "2_cell_c3.png": 32768,
+    "2_cell_c3v.png": 39164,
+    "2_cell_cS.png": 38152,
+    "2_cell_cPO.png": 40342,
+    "2_cell_c13.png": 32457,
+    "2_cell_cSS.png": 34800,
+    "2_cell_cZ.png": 30587,
+    "2_cell_cR.png": 40134,
+    "2_cell_cG.png": 31666,
+    "2_cell_cK.png": 34722,
+    "2_cell_cKU.png": 39461,
+    "4_top5_1.png": 27858,
+    "4_top5_2.png": 28365,
+    "4_top5_3.png": 29470,
+    "4_top5_4.png": 27836,
+    "4_top5_5.png": 28174
+   },
+   "png_size": [
+    2300,
+    800
+   ]
+  },
+  {
+   "bench": "3DOI",
+   "tag": "tfz2",
+   "id": "ego_00756_8C27026BB289A25638F04C98113D574B_08_35",
+   "instruction": "Can you please hand me a pillow?",
+   "v1_text": "the armrest of the sofa",
+   "object": "sofa",
+   "n_pool": 27,
+   "default_iou": 5.309001588973239e-05,
+   "best_iou": 0.9377144972925914,
+   "best_srcs": [
+    "13",
+    "K1"
+   ],
+   "best_paths": [
+    "L0 점→SAM",
+    "L4 조각"
+   ],
+   "best_in_top5": 5,
+   "per_cell_masks": {
+    "c3": 1,
+    "c3v": 1,
+    "cS": 2,
+    "cPO": 10,
+    "c13": 3,
+    "cSS": 5,
+    "cZ": 1,
+    "cR": 8,
+    "cG": 1,
+    "cK": 13,
+    "cKU": 4
+   },
+   "per_src_masks": {
+    "3": 1,
+    "3u": 1,
+    "E±": 1,
+    "S": 2,
+    "P": 8,
+    "O": 2,
+    "R": 1,
+    "RP": 8,
+    "13": 3,
+    "SSpt": 5,
+    "Z2-sam3": 1,
+    "Gsub": 1,
+    "K1": 11,
+    "K2": 2,
+    "KU": 4
+   },
+   "top5": [
+    {
+     "pos": 1,
+     "name": "the armrest of the sofa",
+     "iou": 0.0,
+     "default": true,
+     "srcs": [
+      "3",
+      "3u",
+      "E±",
+      "K1",
+      "P",
+      "R",
+      "RP",
+      "S"
+     ]
+    },
+    {
+     "pos": 2,
+     "name": "the backrest of the sofa",
+     "iou": 0.0,
+     "default": false,
+     "srcs": [
+      "K1",
+      "KU",
+      "P",
+      "RP",
+      "S"
+     ]
+    },
+    {
+     "pos": 3,
+     "name": "the whole sofa",
+     "iou": 0.187,
+     "default": false,
+     "srcs": [
+      "13",
+      "K1",
+      "O",
+      "SSpt"
+     ]
+    },
+    {
+     "pos": 4,
+     "name": "the seat cushion of the sofa",
+     "iou": 0.0,
+     "default": false,
+     "srcs": [
+      "K1",
+      "KU",
+      "P",
+      "RP"
+     ]
+    },
+    {
+     "pos": 5,
+     "name": "an unnamed region",
+     "iou": 0.938,
+     "default": false,
+     "srcs": [
+      "13",
+      "K1",
+      "SSpt"
+     ]
+    }
+   ],
+   "fam_check": {
+    "ok": true,
+    "fams": [
+     "이름",
+     "점",
+     "박스",
+     "조각"
+    ],
+    "pick": [
+     0,
+     1,
+     9,
+     3
+    ]
+   },
+   "have": {
+    "이름 글자 (v1)": true,
+    "점 (bench gen)": true,
+    "예시 상자 (axes ex)": true,
+    "확대 창 (axes zoom Z2_win)": true,
+    "뽑은 이름 5 개 (names5)": true,
+    "부위 이름 목록 (parts)": true,
+    "Rex 상자 좌표": false,
+    "물체 상자 (pieces box)": true,
+    "하위 조각의 출처 (= 기본 마스크, 코드 규칙)": true
+   },
+   "missing": {
+    "cR": [
+     "Rex 상자 좌표"
+    ]
+   },
+   "roi": [
+    0,
+    1920,
+    0,
+    1080
+   ],
+   "files": {
+    "combined.png": 432223,
+    "1_original.png": 96425,
+    "2_methods.png": 211237,
+    "3_arrow.png": 9522,
+    "4_top5.png": 77121,
+    "5_gt.png": 22810,
+    "2_cell_c3.png": 29598,
+    "2_cell_c3v.png": 33485,
+    "2_cell_cS.png": 36075,
+    "2_cell_cPO.png": 37126,
+    "2_cell_c13.png": 29354,
+    "2_cell_cSS.png": 31620,
+    "2_cell_cZ.png": 28586,
+    "2_cell_cR.png": 39804,
+    "2_cell_cG.png": 28964,
+    "2_cell_cK.png": 32447,
+    "2_cell_cKU.png": 34434,
+    "4_top5_1.png": 23489,
+    "4_top5_2.png": 23090,
+    "4_top5_3.png": 22343,
+    "4_top5_4.png": 22722,
+    "4_top5_5.png": 21971
+   },
+   "png_size": [
+    2300,
+    800
+   ]
+  },
+  {
+   "bench": "3DOI",
+   "tag": "tfz2",
+   "id": "ego_09547_102ACB5637BECC32A9DA511BC15A21AF_03_5",
+   "instruction": "Open the door, please.",
+   "v1_text": "the handle of the door",
+   "object": "door",
+   "n_pool": 21,
+   "default_iou": 0.48685097446492936,
+   "best_iou": 0.7214611806259253,
+   "best_srcs": [
+    "R",
+    "RP"
+   ],
+   "best_paths": [
+    "L3 Rex",
+    "L3 부위Rex"
+   ],
+   "best_in_top5": 4,
+   "per_cell_masks": {
+    "c3": 1,
+    "c3v": 2,
+    "cS": 2,
+    "cPO": 6,
+    "c13": 3,
+    "cSS": 4,
+    "cZ": 1,
+    "cR": 5,
+    "cG": 4,
+    "cK": 2,
+    "cKU": 1
+   },
+   "per_src_masks": {
+    "3": 1,
+    "3u": 1,
+    "E±": 1,
+    "S": 2,
+    "P": 6,
+    "O": 1,
+    "R": 1,
+    "RP": 5,
+    "13": 3,
+    "SSpt": 4,
+    "Z2-sam3": 1,
+    "Gsub": 4,
+    "K1": 2,
+    "K2": 0,
+    "KU": 1
+   },
+   "top5": [
+    {
+     "pos": 1,
+     "name": "the handle of the door",
+     "iou": 0.487,
+     "default": true,
+     "srcs": [
+      "3",
+      "3u",
+      "P",
+      "S"
+     ]
+    },
+    {
+     "pos": 2,
+     "name": "the whole door",
+     "iou": 0.01,
+     "default": false,
+     "srcs": [
+      "13",
+      "K1",
+      "KU",
+      "O",
+      "P",
+      "RP",
+      "SSpt"
+     ]
+    },
+    {
+     "pos": 3,
+     "name": "the doorknob of the door",
+     "iou": 0.705,
+     "default": false,
+     "srcs": [
+      "E±",
+      "P",
+      "S"
+     ]
+    },
+    {
+     "pos": 4,
+     "name": "the door handle of the door",
+     "iou": 0.721,
+     "default": false,
+     "srcs": [
+      "Gsub",
+      "R",
+      "RP"
+     ]
+    },
+    {
+     "pos": 5,
+     "name": "the door frame of the door",
+     "iou": 0.01,
+     "default": false,
+     "srcs": [
+      "13",
+      "RP"
+     ]
+    }
+   ],
+   "fam_check": {
+    "ok": true,
+    "fams": [
+     "이름",
+     "점",
+     "박스",
+     "조각"
+    ],
+    "pick": [
+     0,
+     1,
+     17,
+     6
+    ]
+   },
+   "have": {
+    "이름 글자 (v1)": true,
+    "점 (bench gen)": true,
+    "예시 상자 (axes ex)": true,
+    "확대 창 (axes zoom Z2_win)": true,
+    "뽑은 이름 5 개 (names5)": true,
+    "부위 이름 목록 (parts)": true,
+    "Rex 상자 좌표": false,
+    "물체 상자 (pieces box)": true,
+    "하위 조각의 출처 (= 기본 마스크, 코드 규칙)": true
+   },
+   "missing": {
+    "cR": [
+     "Rex 상자 좌표"
+    ]
+   },
+   "roi": [
+    1080,
+    1752,
+    0,
+    838
+   ],
+   "files": {
+    "combined.png": 408485,
+    "1_original.png": 81912,
+    "2_methods.png": 204279,
+    "3_arrow.png": 9409,
+    "4_top5.png": 72748,
+    "5_gt.png": 23019,
+    "2_cell_c3.png": 28910,
+    "2_cell_c3v.png": 34642,
+    "2_cell_cS.png": 33111,
+    "2_cell_cPO.png": 35762,
+    "2_cell_c13.png": 31004,
+    "2_cell_cSS.png": 34233,
+    "2_cell_cZ.png": 28820,
+    "2_cell_cR.png": 38465,
+    "2_cell_cG.png": 30377,
+    "2_cell_cK.png": 32021,
+    "2_cell_cKU.png": 31427,
+    "4_top5_1.png": 22347,
+    "4_top5_2.png": 22653,
+    "4_top5_3.png": 21797,
+    "4_top5_4.png": 21991,
+    "4_top5_5.png": 23592
+   },
+   "png_size": [
+    2300,
+    800
+   ]
+  }
+ ],
+ "rule": "design_tfgrpo.md §47"
+}

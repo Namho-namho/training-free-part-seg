@@ -1,0 +1,16 @@
+{
+ "L": [
+  "If the default region highlights a specific functional part like a handle and the alternative highlights the whole object or a non-graspable part, keep the default region.",
+  "When the instruction asks to grasp an object with a handle, such as a mug, knife, or scissors, prefer the region highlighting the handle over one highlighting the body or blade.",
+  "When the regions are separate parts of the same object, select the part that is physically designed to be held, such as a handle, rather than a sharp or fragile part like a blade.",
+  "If the instruction involves grasping an object with a dedicated handle, such as a jug, spoon, or tennis racket, the region covering the handle is usually better than one covering the main body or head.",
+  "When two regions partly overlap and one is an unnamed or vague area while the other specifically names the target object, switch to the more specific region if it better isolates the item."
+ ],
+ "from_": [
+  "H2",
+  "H2",
+  "H2",
+  "H1",
+  "H2"
+ ]
+}

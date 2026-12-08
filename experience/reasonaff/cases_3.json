@@ -1,0 +1,457 @@
+{
+ "ra_1653": {
+  "id": "ra_1653",
+  "trps": "Where would you place your fingers if you were about to pick up this knife?",
+  "table": "C0: \"the tang of the knife\". Object part (covers 58% of the object). Found by 5 methods.\nC1: \"the body of the knife\". Whole object (covers 90% of the object). Found by 5 methods.\nC2: \"the whole knife\". Whole object (covers 96% of the object). Found by 1 method.\nC3: \"an unnamed region\". Object part (covers 2% of the object). Found by 3 methods.\nC4 (default candidate): \"the handle of the knife\". Object part (covers 30% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "The handle of the knife (C4) is the part designed for gripping, making it the correct place to pick up the knife."
+ },
+ "ra_256": {
+  "id": "ra_256",
+  "trps": "Where would you place your hand if you were to pick up this pitcher?",
+  "table": "C0 (default candidate): \"the handle of the pitcher\". Object part (covers 5% of the object). Found by 13 methods.\nC1: \"the rim of the pitcher\". Object part (covers 5% of the object). Found by 2 methods.\nC2: \"the lid of the pitcher\". Object part (covers 8% of the object). Found by 4 methods.\nC3: \"the whole pitcher\". Whole object (covers 99% of the object). Found by 6 methods.\nC4: \"the body of the pitcher\". Object part (covers 79% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The handle (C0) is the part designed for gripping, making it the natural place to hold when picking up the pitcher."
+ },
+ "ra_1764": {
+  "id": "ra_1764",
+  "trps": "Where would you place your fingers to safely pick up this knife without cutting yourself?",
+  "table": "C0: \"the lid of the knife\". Object part (covers 30% of the object). Found by 4 methods.\nC1: \"the pivot of the knife\". Object part (covers 9% of the object). Found by 6 methods.\nC2: \"the finger choil of the knife\". Object part (covers 6% of the object). Found by 3 methods.\nC3: \"the whole knife\". Whole object (covers 99% of the object). Found by 4 methods.\nC4 (default candidate): \"the handle of the knife\". Object part (covers 65% of the object). Found by 11 methods.",
+  "choice": "C4",
+  "reason": "The handle (C4) is the safe gripping area, featuring textured inserts for secure handling away from the sharp blade."
+ },
+ "ra_310": {
+  "id": "ra_310",
+  "trps": "Where would you place your hand if you were about to pour water from this kettle?",
+  "table": "C0 (default candidate): \"the handle of the kettle\". Object part (covers 16% of the object). Found by 8 methods.\nC1: \"the body of the kettle\". Whole object (covers 83% of the object). Found by 5 methods.\nC2: \"the handle of the kettle (another region)\". Object part (covers 5% of the object). Found by 4 methods.\nC3: \"the lid of the kettle\". Object part (covers 4% of the object). Found by 4 methods.\nC4: \"the spout of the kettle\". Object part (covers 11% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the large, curved handle on the kettle, which is the part you would grip to lift and pour water."
+ },
+ "ra_2291": {
+  "id": "ra_2291",
+  "trps": "To hold this wine glass securely, where on the glass should your hand rest?",
+  "table": "C0: \"the liquid of the wine glass\". Object part (covers 41% of the object). Found by 4 methods.\nC1: \"the ice of the wine glass\". Object part (covers 77% of the object). Found by 8 methods.\nC2: \"the bowl of the wine glass\". Object part (covers 69% of the object). Found by 3 methods.\nC3: \"the bottom of the wine glass\". Object part (covers 22% of the object). Found by 5 methods.\nC4 (default candidate): \"the stem of the wine glass\". Object part (covers 7% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "The stem of the wine glass is the correct part to hold, as it prevents warming the drink and keeps fingerprints off the bowl."
+ },
+ "ra_1798": {
+  "id": "ra_1798",
+  "trps": "Where would you place your hand to open the oven door without damaging it?",
+  "table": "C0: \"an unnamed region\". Object part (covers 1% of the object). Found by 3 methods.\nC1 (default candidate): \"the handle of the oven\". Object part (covers 7% of the object). Found by 10 methods.\nC2: \"the whole oven\". Whole object (covers 100% of the object). Found by 5 methods.\nC3: \"the handle of the oven (another region)\". Object part (covers 1% of the object). Found by 3 methods.\nC4: \"the mouth of the oven\". Object part (covers 38% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "C1 is the handle of the oven, which is designed for gripping and opening the door safely."
+ },
+ "ra_1015": {
+  "id": "ra_1015",
+  "trps": "What part of the chair would you use to steady yourself while standing up?",
+  "table": "C0: \"the handle of the chair\". Object part (covers 3% of the object). Found by 7 methods.\nC1: \"the seat of the chair\". Object part (covers 22% of the object). Found by 4 methods.\nC2: \"the backrest of the chair\". Object part (covers 37% of the object). Found by 5 methods.\nC3: \"the body of the chair\". Whole object (covers 93% of the object). Found by 7 methods.\nC4 (default candidate): \"the armrest of the chair\". Object part (covers 7% of the object). Found by 4 methods.",
+  "choice": "C4",
+  "reason": "The armrests of the chair are the parts you would use to steady yourself while standing up."
+ },
+ "ra_1016": {
+  "id": "ra_1016",
+  "trps": "What part of the chair would you lean against to maintain balance while standing?",
+  "table": "C0: \"the seat of the chair\". Object part (covers 22% of the object). Found by 4 methods.\nC1: \"the body of the chair\". Whole object (covers 95% of the object). Found by 8 methods.\nC2: \"the back of the chair\". Object part (covers 47% of the object). Found by 4 methods.\nC3: \"the handle of the chair\". Object part (covers 3% of the object). Found by 3 methods.\nC4 (default candidate): \"the backrest of the chair\". Object part (covers 37% of the object). Found by 11 methods.",
+  "choice": "C4",
+  "reason": "The backrest of the chair is the part you would lean against to maintain balance while standing."
+ },
+ "ra_1017": {
+  "id": "ra_1017",
+  "trps": "What would someone sit on if they wanted to relax by the old-fashioned stove?",
+  "table": "C0: \"the handle of the chair\". Object part (covers 3% of the object). Found by 3 methods.\nC1: \"the whole chair\". Whole object (covers 81% of the object). Found by 2 methods.\nC2: \"the body of the chair\". Whole object (covers 95% of the object). Found by 7 methods.\nC3: \"the backrest of the chair\". Object part (covers 37% of the object). Found by 4 methods.\nC4 (default candidate): \"the seat of the chair\". Object part (covers 22% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "C4 is the seat of the chair, which is the part designed for sitting and relaxing by the stove."
+ },
+ "ra_2052": {
+  "id": "ra_2052",
+  "trps": "What part of the shovel would you use to dig into the ground?",
+  "table": "C0 (default candidate): \"the blade of the shovel\". Object part (covers 54% of the object). Found by 9 methods.\nC1: \"the shaft of the shovel\". Object part (covers 7% of the object). Found by 2 methods.\nC2: \"the whole shovel\". Whole object (covers 96% of the object). Found by 6 methods.\nC3: \"the socket of the shovel\". Object part (covers 70% of the object). Found by 6 methods.\nC4: \"the mouth of the shovel\". Object part (covers 39% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The blade of the shovel is the part designed to dig into the ground, as it is the flat, pointed end that penetrates soil."
+ },
+ "ra_2001": {
+  "id": "ra_2001",
+  "trps": "What material do you think the blades of the scissors are made from, considering their appearance?",
+  "table": "C0: \"the handles of the scissors\". Object part (covers 38% of the object). Found by 2 methods.\nC1: \"the lid of the scissors\". Object part (covers 23% of the object). Found by 4 methods.\nC2 (default candidate): \"the blades of the scissors\". Object part (covers 53% of the object). Found by 9 methods.\nC3: \"the blades of the scissors (another region)\". Object part (covers 20% of the object). Found by 3 methods.\nC4: \"the lid of the scissors (another region)\". Object part (covers 7% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "C2 is the correct region because it specifically identifies the blades of the scissors, which are the focus of the question regarding their material."
+ },
+ "ra_2002": {
+  "id": "ra_2002",
+  "trps": "Where would you place your fingers to grip the handles of these scissors effectively?",
+  "table": "C0: \"the blades of the scissors\". Object part (covers 49% of the object). Found by 3 methods.\nC1: \"the body of the scissors\". Whole object (covers 98% of the object). Found by 3 methods.\nC2: \"the button of the scissors\". Object part (covers 17% of the object). Found by 3 methods.\nC3 (default candidate): \"the handles of the scissors\". Object part (covers 35% of the object). Found by 9 methods.\nC4: \"an unnamed region\". Object part (covers 4% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "C3 is the correct region because it specifically identifies the handles, which are the part of the scissors designed for gripping with fingers."
+ },
+ "ra_1314": {
+  "id": "ra_1314",
+  "trps": "To grip this cup securely, which area should your fingers wrap around?",
+  "table": "C0: \"the body of the cup\". Object part (covers 42% of the object). Found by 4 methods.\nC1: \"the latte art of the cup\". Object part (covers 15% of the object). Found by 3 methods.\nC2: \"the coffee of the cup\". Object part (covers 58% of the object). Found by 7 methods.\nC3 (default candidate): \"the handle of the cup\". Object part (covers 6% of the object). Found by 8 methods.\nC4: \"the whole cup\". Whole object (covers 100% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "The handle (C3) is the part designed for gripping, allowing a secure hold without touching the hot body of the cup."
+ },
+ "ra_319": {
+  "id": "ra_319",
+  "trps": "What part of the toilet would you press down to lower the seat?",
+  "table": "C0: \"the base of the toilet\". Object part (covers 12% of the object). Found by 4 methods.\nC1: \"the seat of the toilet\". Object part (covers 22% of the object). Found by 6 methods.\nC2 (default candidate): \"the lid of the toilet\". Object part (covers 19% of the object). Found by 11 methods.\nC3: \"the body of the toilet\". Whole object (covers 99% of the object). Found by 6 methods.\nC4: \"the tank of the toilet\". Object part (covers 54% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the lid of the toilet, which is the part you press down to lower the seat."
+ },
+ "ra_320": {
+  "id": "ra_320",
+  "trps": "What part of the towel would you swipe to clean the sink area?",
+  "table": "C0: \"the whole towel (another region 2)\". Object part (covers 40% of the object). Found by 2 methods.\nC1: \"the wall mount of the towel\". Outside the object. Found by 2 methods.\nC2 (default candidate): \"the whole towel\". Whole object (covers 89% of the object). Found by 14 methods.\nC3: \"the whole towel (another region)\". Object part (covers 45% of the object). Found by 4 methods.\nC4: \"an unnamed region\". Object part (covers 3% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the whole towel, which is the appropriate part to swipe for cleaning the sink area."
+ },
+ "ra_321": {
+  "id": "ra_321",
+  "trps": "What materials might be inside the trash can to ensure it doesn't overflow?",
+  "table": "C0 (default candidate): \"the lid of the trash can\". Object part (covers 48% of the object). Found by 10 methods.\nC1: \"the body of the trash can\". Whole object (covers 99% of the object). Found by 7 methods.\nC2: \"the opening of the trash can\". Object part (covers 63% of the object). Found by 1 method.\nC3: \"the bottom of the trash can\". Object part (covers 51% of the object). Found by 4 methods.\nC4: \"an unnamed region\". Object part (covers 3% of the object). Found by 1 method.",
+  "choice": "C1",
+  "reason": "The body of the trash can (C1) is the main container where materials are placed to prevent overflow."
+ },
+ "ra_322": {
+  "id": "ra_322",
+  "trps": "Where would you place your hand to throw away trash in this bathroom?",
+  "table": "C0 (default candidate): \"the lid of the trash can\". Object part (covers 44% of the object). Found by 10 methods.\nC1: \"the body of the trash can\". Whole object (covers 91% of the object). Found by 7 methods.\nC2: \"the bottom of the trash can\". Object part (covers 47% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Object part (covers 4% of the object). Found by 1 method.\nC4: \"the opening of the trash can\". Object part (covers 58% of the object). Found by 1 method.",
+  "choice": "C4",
+  "reason": "C4 is the opening of the trash can, which is the part you would use to throw away trash."
+ },
+ "ra_961": {
+  "id": "ra_961",
+  "trps": "Where would you place your bottom if you were to sit on this chair?",
+  "table": "C0: \"the top rail of the chair\". Object part (covers 3% of the object). Found by 4 methods.\nC1: \"the body of the chair\". Whole object (covers 97% of the object). Found by 7 methods.\nC2: \"the stile of the chair\". Object part (covers 73% of the object). Found by 2 methods.\nC3 (default candidate): \"the seat of the chair\". Object part (covers 22% of the object). Found by 12 methods.\nC4: \"the legs of the chair\". Object part (covers 30% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The flat, horizontal surface of the seat (C3) is specifically designed to support a person's bottom when sitting."
+ },
+ "ra_1306": {
+  "id": "ra_1306",
+  "trps": "To grip this mug securely, which area should your thumb rest on?",
+  "table": "C0: \"the body of the mug\". Object part (covers 69% of the object). Found by 3 methods.\nC1: \"the mouth of the mug\". Object part (covers 10% of the object). Found by 4 methods.\nC2 (default candidate): \"the handle of the mug\". Object part (covers 9% of the object). Found by 11 methods.\nC3: \"the whole mug\". Whole object (covers 93% of the object). Found by 4 methods.\nC4: \"an unnamed region\". Outside the object. Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The handle of the mug is designed for gripping, making it the secure area for your thumb to rest."
+ },
+ "ra_504": {
+  "id": "ra_504",
+  "trps": "Where would you place your hand if you were about to lift the lid off this pot?",
+  "table": "C0: \"an unnamed region\". Outside the object. Found by 5 methods.\nC1: \"the aluminum foil of the lid\". Whole object (covers 96% of the object). Found by 2 methods.\nC2: \"the whole lid\". Whole object (covers 92% of the object). Found by 6 methods.\nC3 (default candidate): \"the handle of the lid\". Outside the object. Found by 4 methods.\nC4: \"the handle of the lid (another region)\". Object part (covers 6% of the object). Found by 7 methods.",
+  "choice": "C4",
+  "reason": "C4 is the handle of the lid, which is the part you would grasp to lift the lid off the pot."
+ },
+ "ra_132": {
+  "id": "ra_132",
+  "trps": "What is the best way to open one of these drawers without damaging it?",
+  "table": "C0: \"the bottom drawer of the drawer\". Object part (covers 22% of the object). Found by 3 methods.\nC1: \"the knob of the drawer (another region)\". Object part (covers 0% of the object). Found by 4 methods.\nC2 (default candidate): \"the knob of the drawer\". Object part (covers 1% of the object). Found by 7 methods.\nC3: \"the whole drawer\". Whole object (covers 100% of the object). Found by 3 methods.\nC4: \"the top drawer of the drawer\". Object part (covers 9% of the object). Found by 5 methods.",
+  "choice": "C2",
+  "reason": "The knob on the drawer is the handle used to pull and open the drawer without causing damage."
+ },
+ "ra_2340": {
+  "id": "ra_2340",
+  "trps": "To hold this wine glass securely, which part of your hand should make contact with the stem?",
+  "table": "C0 (default candidate): \"the stem of the wine glass\". Object part (covers 11% of the object). Found by 13 methods.\nC1: \"the rim of the wine glass\". Object part (covers 4% of the object). Found by 4 methods.\nC2: \"the liquid of the wine glass (another region)\". Object part (covers 30% of the object). Found by 3 methods.\nC3: \"the bubbles of the wine glass\". Whole object (covers 99% of the object). Found by 6 methods.\nC4: \"the bottom of the wine glass\". Object part (covers 13% of the object). Found by 6 methods.",
+  "choice": "C0",
+  "reason": "The stem is the narrow, vertical part of the glass designed to be held, keeping the hand away from the bowl to avoid warming the liquid."
+ },
+ "ra_686": {
+  "id": "ra_686",
+  "trps": "What part of the bench would you sit on if you were to sit down?",
+  "table": "C0: \"the table top of the bench (another region 4)\". Object part (covers 2% of the object). Found by 3 methods.\nC1: \"the table top of the bench (another region)\". Object part (covers 5% of the object). Found by 3 methods.\nC2: \"the table top of the bench\". Object part (covers 5% of the object). Found by 4 methods.\nC3: \"the support of the bench\". Whole object (covers 99% of the object). Found by 6 methods.\nC4 (default candidate): \"the seat of the bench\". Object part (covers 18% of the object). Found by 8 methods.",
+  "choice": "C4",
+  "reason": "C4 is the flat, horizontal part of the bench designed for sitting, covered with fallen purple flowers."
+ },
+ "ra_1365": {
+  "id": "ra_1365",
+  "trps": "Where would you place your hand if you were about to lift this fork from the plate?",
+  "table": "C0: \"the neck of the fork (another region)\". Object part (covers 16% of the object). Found by 2 methods.\nC1: \"the tines of the fork\". Object part (covers 55% of the object). Found by 2 methods.\nC2: \"the whole fork\". Object part (covers 48% of the object). Found by 2 methods.\nC3 (default candidate): \"the handle of the fork\". Object part (covers 26% of the object). Found by 12 methods.\nC4: \"the blade of the fork\". Object part (covers 46% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "The handle of the fork (C3) is the part you would grip to lift it, as it's designed for holding and maneuvering the utensil."
+ },
+ "ra_1366": {
+  "id": "ra_1366",
+  "trps": "What part of the fork would you use to pierce through the waffle and berries?",
+  "table": "C0: \"the tines of the fork (another region)\". Whole object (covers 91% of the object). Found by 4 methods.\nC1 (default candidate): \"the tines of the fork\". Object part (covers 26% of the object). Found by 6 methods.\nC2: \"the tines of the fork (another region 2)\". Object part (covers 6% of the object). Found by 4 methods.\nC3: \"the fork head of the fork\". Object part (covers 46% of the object). Found by 3 methods.\nC4: \"the neck of the fork\". Object part (covers 36% of the object). Found by 3 methods.",
+  "choice": "C1",
+  "reason": "The tines of the fork are designed to pierce and hold food, making them the appropriate part for piercing through the waffle and berries."
+ },
+ "ra_1219": {
+  "id": "ra_1219",
+  "trps": "To secure the cup while pouring water into it, which parts of the cup's body should you grip?",
+  "table": "C0 (default candidate): \"the handle of the cup\". Object part (covers 14% of the object). Found by 11 methods.\nC1: \"the water stream of the cup\". Outside the object. Found by 2 methods.\nC2: \"an unnamed region\". Outside the object. Found by 4 methods.\nC3: \"the rim of the cup\". Object part (covers 3% of the object). Found by 2 methods.\nC4: \"the body of the cup\". Whole object (covers 84% of the object). Found by 4 methods.",
+  "choice": "C4",
+  "reason": "The main body of the red cup is the largest surface area available to grip securely while pouring."
+ },
+ "ra_1220": {
+  "id": "ra_1220",
+  "trps": "To grip this cup securely, which area should your fingers wrap around?",
+  "table": "C0: \"the water stream of the cup\". Outside the object. Found by 2 methods.\nC1: \"the body of the cup\". Whole object (covers 84% of the object). Found by 4 methods.\nC2: \"an unnamed region\". Outside the object. Found by 4 methods.\nC3: \"the rim of the cup\". Object part (covers 3% of the object). Found by 2 methods.\nC4 (default candidate): \"the handle of the cup\". Object part (covers 14% of the object). Found by 11 methods.",
+  "choice": "C4",
+  "reason": "The handle of the cup is designed for gripping, making it the secure area to hold the cup."
+ },
+ "ra_1993": {
+  "id": "ra_1993",
+  "trps": "What material do you think the blades of the scissors are made from, considering their sharpness and durability?",
+  "table": "C0: \"the blade of the scissors\". Object part (covers 9% of the object). Found by 4 methods.\nC1 (default candidate): \"the blades of the scissors\". Object part (covers 26% of the object). Found by 13 methods.\nC2: \"the handle of the scissors\". Object part (covers 57% of the object). Found by 3 methods.\nC3: \"the screw of the scissors\". Object part (covers 4% of the object). Found by 3 methods.\nC4: \"the body of the scissors\". Whole object (covers 98% of the object). Found by 4 methods.",
+  "choice": "C1",
+  "reason": "C1 is the correct region because it specifically identifies the blades, which are the sharp, durable cutting parts of the scissors."
+ },
+ "ra_803": {
+  "id": "ra_803",
+  "trps": "To hold this bottle securely, which areas on its body should your hand grip?",
+  "table": "C0: \"the neck of the bottle\". Object part (covers 8% of the object). Found by 4 methods.\nC1: \"the rim of the bottle\". Object part (covers 9% of the object). Found by 3 methods.\nC2 (default candidate): \"the body of the bottle\". Whole object (covers 83% of the object). Found by 12 methods.\nC3: \"the shoulder of the bottle\". Whole object (covers 100% of the object). Found by 5 methods.\nC4: \"the inner body of the bottle\". Object part (covers 59% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the correct region because the body of the bottle is the largest and most stable part to grip securely."
+ },
+ "ra_804": {
+  "id": "ra_804",
+  "trps": "To open this bottle, where on the cap should you apply pressure?",
+  "table": "C0 (default candidate): \"the cap of the bottle\". Object part (covers 15% of the object). Found by 11 methods.\nC1: \"the sipper of the bottle\". Object part (covers 10% of the object). Found by 5 methods.\nC2: \"the inner body of the bottle\". Whole object (covers 84% of the object). Found by 5 methods.\nC3: \"the cap of the bottle (another region)\". Object part (covers 4% of the object). Found by 4 methods.\nC4: \"the shoulder of the bottle\". Whole object (covers 99% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "C0 is the correct region because it identifies the cap, which is the part you twist or press to open the bottle."
+ },
+ "ra_1592": {
+  "id": "ra_1592",
+  "trps": "Which part of the knife's handle would you grip to lift it off the cutting board?",
+  "table": "C0: \"an unnamed region\". Object part (covers 1% of the object). Found by 1 method.\nC1: \"the heel of the knife\". Object part (covers 32% of the object). Found by 4 methods.\nC2: \"the tang of the knife\". Object part (covers 51% of the object). Found by 3 methods.\nC3 (default candidate): \"the handle of the knife\". Object part (covers 37% of the object). Found by 8 methods.\nC4: \"the body of the knife\". Whole object (covers 87% of the object). Found by 6 methods.",
+  "choice": "C3",
+  "reason": "C3 is the handle, the part designed to be gripped for lifting the knife."
+ },
+ "ra_2158": {
+  "id": "ra_2158",
+  "trps": "Which part of the suitcase would you grip to lift it off the ground?",
+  "table": "C0 (default candidate): \"the handle of the suitcase\". Object part (covers 6% of the object). Found by 13 methods.\nC1: \"the body of the suitcase\". Whole object (covers 100% of the object). Found by 7 methods.\nC2: \"the base of the suitcase\". Object part (covers 4% of the object). Found by 3 methods.\nC3: \"an unnamed region\". Object part (covers 0% of the object). Found by 2 methods.\nC4: \"the lid of the suitcase\". Object part (covers 24% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The handle (C0) is the part designed for gripping and lifting the suitcase, as indicated by its prominent placement and structure."
+ },
+ "ra_906": {
+  "id": "ra_906",
+  "trps": "What would you do if you wanted to check the time displayed on this phone?",
+  "table": "C0: \"the charging port of the phone\". Object part (covers 0% of the object). Found by 2 methods.\nC1: \"the screen of the phone (another region)\". Object part (covers 10% of the object). Found by 2 methods.\nC2 (default candidate): \"the screen of the phone\". Whole object (covers 81% of the object). Found by 14 methods.\nC3: \"the home button of the phone\". Object part (covers 0% of the object). Found by 1 method.\nC4: \"the recent apps button of the phone\". Object part (covers 0% of the object). Found by 1 method.",
+  "choice": "C2",
+  "reason": "C2 is the phone's screen, which is where the time would be displayed when the device is active."
+ },
+ "ra_112": {
+  "id": "ra_112",
+  "trps": "What material do the blades of the scissors appear to be made of, and how does this affect their cutting ability?",
+  "table": "C0: \"the blades of the scissors (another region 2)\". Object part (covers 8% of the object). Found by 3 methods.\nC1: \"the textured grip of the scissors\". Object part (covers 54% of the object). Found by 4 methods.\nC2: \"the metal shank of the scissors\". Whole object (covers 96% of the object). Found by 4 methods.\nC3 (default candidate): \"the blades of the scissors\". Object part (covers 43% of the object). Found by 11 methods.\nC4: \"the blades of the scissors (another region)\". Object part (covers 20% of the object). Found by 5 methods.",
+  "choice": "C3",
+  "reason": "C3 is the region that answers the instruction because it specifically highlights the blades of the scissors, which are visibly metallic and designed for cutting."
+ },
+ "ra_113": {
+  "id": "ra_113",
+  "trps": "Where would you place your fingers to comfortably hold these scissors without slipping?",
+  "table": "C0 (default candidate): \"the handle of the scissors\". Object part (covers 54% of the object). Found by 10 methods.\nC1: \"the textured grip of the scissors\". Object part (covers 29% of the object). Found by 4 methods.\nC2: \"the metal shank of the scissors\". Whole object (covers 97% of the object). Found by 4 methods.\nC3: \"the textured grip of the scissors (another region)\". Object part (covers 26% of the object). Found by 2 methods.\nC4: \"the blades of the scissors (another region 2)\". Object part (covers 43% of the object). Found by 2 methods.",
+  "choice": "C0",
+  "reason": "C0 is the handle of the scissors, which is designed for comfortable and secure finger placement to prevent slipping."
+ },
+ "ra_1532": {
+  "id": "ra_1532",
+  "trps": "What would be the most effective angle to apply pressure to the blade of the knife to cut through a piece of wood?",
+  "table": "C0 (default candidate): \"the blade of the knife\". Object part (covers 47% of the object). Found by 8 methods.\nC1: \"the tang of the knife (another region)\". Object part (covers 18% of the object). Found by 3 methods.\nC2: \"the whole knife\". Object part (covers 56% of the object). Found by 4 methods.\nC3: \"the tang of the knife\". Object part (covers 29% of the object). Found by 5 methods.\nC4: \"the lid of the knife\". Whole object (covers 97% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The sharp, metallic blade (C0) is the cutting edge designed to apply pressure and slice through materials like wood."
+ },
+ "ra_1533": {
+  "id": "ra_1533",
+  "trps": "Which part of the knife's handle would you grip to safely pick it up from the wooden surface?",
+  "table": "C0: \"the tang of the knife\". Object part (covers 39% of the object). Found by 5 methods.\nC1: \"the whole knife\". Object part (covers 56% of the object). Found by 4 methods.\nC2: \"the pivot of the knife\". Object part (covers 27% of the object). Found by 5 methods.\nC3 (default candidate): \"the handle of the knife\". Object part (covers 36% of the object). Found by 13 methods.\nC4: \"an unnamed region\". Object part (covers 3% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The wooden handle (C3) is the part designed for gripping, making it the safe and intended area to pick up the knife."
+ },
+ "ra_2005": {
+  "id": "ra_2005",
+  "trps": "Where would you place the scissors to cut through the string without damaging the beads?",
+  "table": "C0: \"the tip of the scissors\". Object part (covers 3% of the object). Found by 2 methods.\nC1: \"the body of the scissors\". Object part (covers 65% of the object). Found by 3 methods.\nC2: \"the thumb ring of the scissors\". Object part (covers 24% of the object). Found by 3 methods.\nC3 (default candidate): \"the blades of the scissors\". Object part (covers 16% of the object). Found by 8 methods.\nC4: \"the button of the scissors\". Object part (covers 5% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "The blades of the scissors (C3) are the sharp cutting edges designed to slice through materials like string."
+ },
+ "ra_922": {
+  "id": "ra_922",
+  "trps": "What would you do if you needed to check the time on this phone while it's charging?",
+  "table": "C0 (default candidate): \"the screen of the phone\". Object part (covers 48% of the object). Found by 9 methods.\nC1: \"the whole phone\". Whole object (covers 100% of the object). Found by 6 methods.\nC2: \"the cable of the phone\". Outside the object. Found by 2 methods.\nC3: \"the side button of the phone\". Object part (covers 2% of the object). Found by 4 methods.\nC4: \"the body of the phone\". Object part (covers 63% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the screen, which displays the time when the phone is unlocked or on the lock screen."
+ },
+ "ra_661": {
+  "id": "ra_661",
+  "trps": "What part of the bench would someone sit on if they were to sit down?",
+  "table": "C0: \"the body of the bench\". Object part (covers 78% of the object). Found by 4 methods.\nC1: \"the seat of the bench (another region 2)\". Whole object (covers 94% of the object). Found by 3 methods.\nC2 (default candidate): \"the seat of the bench\". Object part (covers 30% of the object). Found by 6 methods.\nC3: \"the seat of the bench (another region)\". Object part (covers 14% of the object). Found by 4 methods.\nC4: \"the rim of the bench\". Object part (covers 18% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the horizontal slats forming the sitting surface, which is the designated area for sitting on the bench."
+ },
+ "ra_768": {
+  "id": "ra_768",
+  "trps": "What part of the bench would you place your bottom on if you were to sit down?",
+  "table": "C0: \"the body of the bench\". Whole object (covers 99% of the object). Found by 4 methods.\nC1: \"the backrest log of the bench\". Object part (covers 24% of the object). Found by 4 methods.\nC2 (default candidate): \"the seat of the bench\". Object part (covers 49% of the object). Found by 6 methods.\nC3: \"the table top of the bench (another region)\". Object part (covers 18% of the object). Found by 6 methods.\nC4: \"the table top of the bench\". Object part (covers 15% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the flat, horizontal surface of the bench specifically designed for sitting, making it the correct part to place your bottom on."
+ },
+ "ra_2278": {
+  "id": "ra_2278",
+  "trps": "What part of the wine glass would you touch if you were to pour water into it?",
+  "table": "C0: \"the garnish of the wine glass\". Object part (covers 8% of the object). Found by 4 methods.\nC1: \"the liquid of the wine glass\". Object part (covers 49% of the object). Found by 6 methods.\nC2 (default candidate): \"the bowl of the wine glass\". Object part (covers 66% of the object). Found by 9 methods.\nC3: \"the ice of the wine glass\". Whole object (covers 97% of the object). Found by 5 methods.\nC4: \"the foot of the wine glass\". Object part (covers 17% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "The bowl of the wine glass is the part you would touch to pour water into it, as it holds the liquid."
+ },
+ "ra_2279": {
+  "id": "ra_2279",
+  "trps": "To hold this wine glass securely, which part of the glass should your hand grip?",
+  "table": "C0 (default candidate): \"the stem of the wine glass\". Object part (covers 6% of the object). Found by 11 methods.\nC1: \"the ice of the wine glass\". Whole object (covers 98% of the object). Found by 7 methods.\nC2: \"the stem of the wine glass (another region)\". Object part (covers 24% of the object). Found by 5 methods.\nC3: \"the foot of the wine glass\". Object part (covers 18% of the object). Found by 4 methods.\nC4: \"the liquid of the wine glass\". Object part (covers 51% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "The stem of the wine glass is the part designed for gripping, ensuring a secure hold without warming the drink."
+ },
+ "ra_1813": {
+  "id": "ra_1813",
+  "trps": "Where would you place your hand to open the oven door without damaging it?",
+  "table": "C0 (default candidate): \"the handle of the oven\". Object part (covers 6% of the object). Found by 11 methods.\nC1: \"the handle of the toaster oven\". Object part (covers 5% of the object). Found by 5 methods.\nC2: \"the base of the oven\". Object part (covers 8% of the object). Found by 4 methods.\nC3: \"the stainless steel body of the oven\". Whole object (covers 98% of the object). Found by 6 methods.\nC4: \"the glass door of the oven\". Object part (covers 59% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the horizontal handle on the oven door, designed for gripping to open it safely."
+ },
+ "ra_1234": {
+  "id": "ra_1234",
+  "trps": "To grip this cup securely, which area should your thumb rest on?",
+  "table": "C0: \"the spoon of the cup\". Outside the object. Found by 2 methods.\nC1 (default candidate): \"the handle of the cup\". Object part (covers 15% of the object). Found by 13 methods.\nC2: \"the mouth of the cup\". Whole object (covers 84% of the object). Found by 4 methods.\nC3: \"an unnamed region\". Outside the object. Found by 2 methods.\nC4: \"the handle of the cup (another region)\". Outside the object. Found by 1 method.",
+  "choice": "C1",
+  "reason": "The handle of the cup is designed for gripping, making it the secure area for your thumb to rest."
+ },
+ "ra_1946": {
+  "id": "ra_1946",
+  "trps": "What would happen if you tried to cut through the fabric with these scissors?",
+  "table": "C0: \"the blades of the scissors (another region)\". Object part (covers 15% of the object). Found by 3 methods.\nC1 (default candidate): \"the blades of the scissors\". Object part (covers 38% of the object). Found by 10 methods.\nC2: \"the scissor body of the scissors\". Whole object (covers 83% of the object). Found by 5 methods.\nC3: \"the lid of the scissors\". Object part (covers 46% of the object). Found by 5 methods.\nC4: \"the whole scissors\". Whole object (covers 97% of the object). Found by 3 methods.",
+  "choice": "C1",
+  "reason": "The blades of the scissors (C1) are the sharp, cutting part designed to slice through fabric."
+ },
+ "ra_1801": {
+  "id": "ra_1801",
+  "trps": "Where would you place your hand to open the oven door without touching the hot surface inside?",
+  "table": "C0: \"the mouth of the oven\". Object part (covers 11% of the object). Found by 3 methods.\nC1 (default candidate): \"the handle of the oven\". Object part (covers 5% of the object). Found by 12 methods.\nC2: \"the ventilation holes of the oven\". Whole object (covers 100% of the object). Found by 6 methods.\nC3: \"the control panel of the oven\". Object part (covers 11% of the object). Found by 4 methods.\nC4: \"the base of the oven\". Object part (covers 10% of the object). Found by 3 methods.",
+  "choice": "C1",
+  "reason": "C1 is the handle of the oven, which is designed for gripping and opening the door safely without touching the hot interior."
+ },
+ "ra_2106": {
+  "id": "ra_2106",
+  "trps": "Where would you place your hand if you were about to pick up this suitcase?",
+  "table": "C0 (default candidate): \"the handle of the suitcase\". Object part (covers 6% of the object). Found by 5 methods.\nC1: \"the handle of the suitcase (another region)\". Object part (covers 1% of the object). Found by 4 methods.\nC2: \"an unnamed region\". Object part (covers 0% of the object). Found by 3 methods.\nC3: \"the telescopic handle of the suitcase\". Object part (covers 5% of the object). Found by 5 methods.\nC4: \"the body of the suitcase\". Whole object (covers 99% of the object). Found by 7 methods.",
+  "choice": "C1",
+  "reason": "C1 is the top handle, which is the most natural and accessible part to grip when picking up the suitcase."
+ },
+ "ra_2107": {
+  "id": "ra_2107",
+  "trps": "Where would you place your hand if you needed to pull out the telescopic handle of this suitcase?",
+  "table": "C0: \"the shell of the suitcase\". Object part (covers 73% of the object). Found by 2 methods.\nC1: \"the telescopic handle of the suitcase\". Object part (covers 6% of the object). Found by 7 methods.\nC2: \"an unnamed region\". Object part (covers 0% of the object). Found by 2 methods.\nC3: \"the body of the suitcase\". Whole object (covers 99% of the object). Found by 7 methods.\nC4 (default candidate): \"the handle of the suitcase\". Object part (covers 6% of the object). Found by 6 methods.",
+  "choice": "C1",
+  "reason": "C1 is the telescopic handle, which is the part you would grasp to pull it out."
+ },
+ "ra_1593": {
+  "id": "ra_1593",
+  "trps": "Where would you place the bread to ensure it's cut evenly by the knife?",
+  "table": "C0: \"the spine of the knife (another region)\". Object part (covers 8% of the object). Found by 4 methods.\nC1: \"the body of the knife\". Whole object (covers 98% of the object). Found by 3 methods.\nC2 (default candidate): \"the blade of the knife\". Object part (covers 50% of the object). Found by 6 methods.\nC3: \"the branding of the knife\". Object part (covers 5% of the object). Found by 4 methods.\nC4: \"the handle of the knife\". Object part (covers 42% of the object). Found by 5 methods.",
+  "choice": "C2",
+  "reason": "The serrated blade (C2) is designed to cut through bread evenly, making it the correct region for slicing."
+ },
+ "ra_1594": {
+  "id": "ra_1594",
+  "trps": "Where would you place your fingers if you were about to pick up this knife?",
+  "table": "C0: \"the branding of the knife (another region)\". Object part (covers 8% of the object). Found by 3 methods.\nC1: \"the branding of the knife\". Object part (covers 4% of the object). Found by 2 methods.\nC2 (default candidate): \"the handle of the knife\". Object part (covers 42% of the object). Found by 13 methods.\nC3: \"the spine of the knife\". Object part (covers 8% of the object). Found by 4 methods.\nC4: \"the body of the knife\". Whole object (covers 99% of the object). Found by 5 methods.",
+  "choice": "C2",
+  "reason": "The red handle (C2) is the part designed to be held, making it the correct place to grip the knife."
+ },
+ "ra_292": {
+  "id": "ra_292",
+  "trps": "What part of the trash can would you press down on to open both lids simultaneously?",
+  "table": "C0: \"the whole trash can\". Object part (covers 49% of the object). Found by 4 methods.\nC1: \"the lid of the trash can (another region)\". Object part (covers 13% of the object). Found by 5 methods.\nC2 (default candidate): \"the lid of the trash can\". Object part (covers 44% of the object). Found by 9 methods.\nC3: \"the base of the trash can\". Object part (covers 52% of the object). Found by 3 methods.\nC4: \"the lid of the trash can (another region 2)\". Object part (covers 14% of the object). Found by 2 methods.",
+  "choice": "C2",
+  "reason": "C2 is the top lid of the trash can, which is the part you would press down on to open it."
+ },
+ "ra_1790": {
+  "id": "ra_1790",
+  "trps": "Where would you place your hand to open the oven door?",
+  "table": "C0 (default candidate): \"the handle of the oven\". Object part (covers 8% of the object). Found by 10 methods.\nC1: \"an unnamed region\". Object part (covers 0% of the object). Found by 3 methods.\nC2: \"the whole oven\". Whole object (covers 99% of the object). Found by 4 methods.\nC3: \"the base of the oven\". Object part (covers 7% of the object). Found by 5 methods.\nC4: \"the glass door of the oven\". Object part (covers 39% of the object). Found by 4 methods.",
+  "choice": "C0",
+  "reason": "C0 is the handle of the oven, which is the part you would grasp to open the door."
+ },
+ "ra_2121": {
+  "id": "ra_2121",
+  "trps": "Where would you place your hand if you wanted to pull out the telescopic handle of this suitcase?",
+  "table": "C0: \"the zipper of the suitcase\". Whole object (covers 97% of the object). Found by 6 methods.\nC1: \"the telescopic handle of the suitcase (another region)\". Object part (covers 7% of the object). Found by 3 methods.\nC2: \"the telescopic handle of the suitcase\". Object part (covers 4% of the object). Found by 5 methods.\nC3 (default candidate): \"the handle of the suitcase\". Object part (covers 2% of the object). Found by 7 methods.\nC4: \"the mouth of the suitcase\". Object part (covers 4% of the object). Found by 4 methods.",
+  "choice": "C3",
+  "reason": "C3 is the top handle of the suitcase, which is the part you would grab to pull out the telescopic handle."
+ },
+ "ra_351": {
+  "id": "ra_351",
+  "trps": "What button should you press to release the door of this microwave before attempting to open it?",
+  "table": "C0 (default candidate): \"the door release button of the microwave\". Object part (covers 5% of the object). Found by 1 method.\nC1: \"the control panel of the microwave\". Object part (covers 4% of the object). Found by 3 methods.\nC2: \"an unnamed region\". Object part (covers 1% of the object). Found by 4 methods.\nC3: \"the body of the microwave\". Whole object (covers 100% of the object). Found by 8 methods.\nC4: \"the control panel of the microwave (another region)\". Object part (covers 21% of the object). Found by 3 methods.",
+  "choice": "C2",
+  "reason": "C2 is the door release button, located on the right side of the microwave's control panel, used to unlock the door."
+ },
+ "ra_1316": {
+  "id": "ra_1316",
+  "trps": "To grip this cup securely, which area should your thumb rest on?",
+  "table": "C0: \"the whole cup\". Whole object (covers 86% of the object). Found by 7 methods.\nC1: \"the saucer of the cup\". Outside the object. Found by 2 methods.\nC2: \"an unnamed region\". Object part (covers 0% of the object). Found by 2 methods.\nC3: \"the liquid of the cup\". Whole object (covers 86% of the object). Found by 3 methods.\nC4 (default candidate): \"the handle of the cup\". Object part (covers 5% of the object). Found by 13 methods.",
+  "choice": "C4",
+  "reason": "The handle of the cup is designed for gripping, making it the secure area to hold the cup."
+ },
+ "ra_974": {
+  "id": "ra_974",
+  "trps": "What part of the chair would you lean against if you needed to rest your back?",
+  "table": "C0: \"the seat of the chair\". Object part (covers 15% of the object). Found by 3 methods.\nC1: \"the wooden legs of the chair\". Object part (covers 5% of the object). Found by 2 methods.\nC2: \"the lid of the chair\". Whole object (covers 87% of the object). Found by 9 methods.\nC3 (default candidate): \"the backrest of the chair\". Object part (covers 70% of the object). Found by 8 methods.\nC4: \"the whole chair\". Whole object (covers 100% of the object). Found by 3 methods.",
+  "choice": "C3",
+  "reason": "The backrest of the chair is the part you would lean against to rest your back."
+ },
+ "ra_975": {
+  "id": "ra_975",
+  "trps": "What part of the chair would you place your bottom on if you were to sit down?",
+  "table": "C0: \"the lid of the chair\". Whole object (covers 94% of the object). Found by 8 methods.\nC1: \"the wooden legs of the chair\". Object part (covers 5% of the object). Found by 2 methods.\nC2: \"the base of the chair\". Object part (covers 6% of the object). Found by 2 methods.\nC3 (default candidate): \"the seat of the chair\". Object part (covers 16% of the object). Found by 12 methods.\nC4: \"the backrest of the chair\". Object part (covers 73% of the object). Found by 2 methods.",
+  "choice": "C3",
+  "reason": "C3 is the flat, cushioned area at the bottom of the chair, specifically designed for sitting."
+ },
+ "ra_377": {
+  "id": "ra_377",
+  "trps": "To turn off the faucet, where on the handle should you place your finger?",
+  "table": "C0: \"the handle of the faucet (another region 3)\". Object part (covers 6% of the object). Found by 3 methods.\nC1: \"the handle of the faucet (another region)\". Object part (covers 7% of the object). Found by 3 methods.\nC2 (default candidate): \"the handle of the faucet\". Object part (covers 21% of the object). Found by 6 methods.\nC3: \"the body of the faucet\". Whole object (covers 99% of the object). Found by 4 methods.\nC4: \"the valve of the faucet\". Object part (covers 19% of the object). Found by 8 methods.",
+  "choice": "C2",
+  "reason": "C2 is the correct region because it specifically identifies the handle of the faucet, which is the part you would turn to control the water flow."
+ },
+ "ra_1486": {
+  "id": "ra_1486",
+  "trps": "Where would you place the tip of the knife if you were about to cut one of the carrots?",
+  "table": "C0: \"the handle of the knife\". Object part (covers 80% of the object). Found by 3 methods.\nC1: \"the tang of the knife\". Object part (covers 9% of the object). Found by 3 methods.\nC2: \"the tang of the knife (another region)\". Object part (covers 9% of the object). Found by 3 methods.\nC3: \"the body of the knife\". Whole object (covers 99% of the object). Found by 5 methods.\nC4 (default candidate): \"the blade of the knife\". Object part (covers 18% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "The blade of the knife (C4) is the sharp part designed for cutting, making it the correct region to place on the carrot."
+ },
+ "ra_1487": {
+  "id": "ra_1487",
+  "trps": "Which part of the knife's handle would you grip to lift it off the cutting board?",
+  "table": "C0: \"the bolster of the knife\". Object part (covers 18% of the object). Found by 3 methods.\nC1: \"the button of the knife\". Object part (covers 2% of the object). Found by 4 methods.\nC2: \"the body of the knife\". Whole object (covers 99% of the object). Found by 5 methods.\nC3: \"an unnamed region\". Object part (covers 2% of the object). Found by 4 methods.\nC4 (default candidate): \"the handle of the knife\". Object part (covers 80% of the object). Found by 12 methods.",
+  "choice": "C4",
+  "reason": "The handle of the knife, which is the black part with three silver rivets, is the part you would grip to lift it."
+ },
+ "ra_2290": {
+  "id": "ra_2290",
+  "trps": "What part of the wine glass would you touch if you wanted to pour the drink without spilling?",
+  "table": "C0 (default candidate): \"the stem of the wine glass\". Object part (covers 7% of the object). Found by 12 methods.\nC1: \"the bottom of the wine glass\". Object part (covers 22% of the object). Found by 5 methods.\nC2: \"the liquid of the wine glass\". Object part (covers 41% of the object). Found by 4 methods.\nC3: \"the bowl of the wine glass\". Object part (covers 69% of the object). Found by 3 methods.\nC4: \"the ice of the wine glass\". Object part (covers 77% of the object). Found by 8 methods.",
+  "choice": "C3",
+  "reason": "The bowl of the wine glass, filled with the drink, is the part you would touch to pour without spilling."
+ },
+ "ra_503": {
+  "id": "ra_503",
+  "trps": "What part of the pot's lid would you press down on to ensure it stays securely closed while cooking?",
+  "table": "C0: \"the whole lid\". Object part (covers 62% of the object). Found by 7 methods.\nC1: \"an unnamed region\". Outside the object. Found by 5 methods.\nC2 (default candidate): \"the handle of the lid\". Object part (covers 5% of the object). Found by 4 methods.\nC3: \"the handle of the lid (another region)\". Object part (covers 4% of the object). Found by 7 methods.\nC4: \"the aluminum foil of the lid\". Whole object (covers 86% of the object). Found by 3 methods.",
+  "choice": "C0",
+  "reason": "C0 is the whole lid, which you would press down on to ensure it stays securely closed while cooking."
+ },
+ "ra_291": {
+  "id": "ra_291",
+  "trps": "What area of the trash can bodies would you need to press down on to ensure they contain their respective lids?",
+  "table": "C0 (default candidate): \"the lid of the trash can\". Object part (covers 44% of the object). Found by 9 methods.\nC1: \"the whole trash can\". Object part (covers 48% of the object). Found by 4 methods.\nC2: \"the base of the trash can\". Object part (covers 52% of the object). Found by 4 methods.\nC3: \"the lid of the trash can (another region 2)\". Object part (covers 21% of the object). Found by 4 methods.\nC4: \"the lid of the trash can (another region)\". Object part (covers 5% of the object). Found by 4 methods.",
+  "choice": "C2",
+  "reason": "C2 is the base of the trash can, which is the part you would press down on to ensure the lid stays in place."
+ },
+ "ra_616": {
+  "id": "ra_616",
+  "trps": "What area of the bed would you place your feet to feel the most support while lying down?",
+  "table": "C0: \"the mattress of the bed\". Outside the object. Found by 5 methods.\nC1 (default candidate): \"the footboard of the bed\". Whole object (covers 91% of the object). Found by 11 methods.\nC2: \"the footboard of the bed (another region)\". Object part (covers 13% of the object). Found by 3 methods.\nC3: \"the lid of the bed\". Object part (covers 6% of the object). Found by 4 methods.\nC4: \"the pillows of the bed\". Outside the object. Found by 4 methods.",
+  "choice": "C0",
+  "reason": "The mattress is the soft, cushioned surface designed to support the body, including the feet, when lying down."
+ }
+}

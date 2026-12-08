@@ -1,0 +1,266 @@
+{
+ "H1_0": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction asks where to place a body part (like a back, head, or feet) on furniture, choose the region covering the actual surface for contact (like a seat or mattress) rather than a structural frame or backrest.",
+  "keep": true,
+  "all": 104.582,
+  "part": 104.582,
+  "whole": 0,
+  "d": {
+   "all": 1.986,
+   "part": 1.986,
+   "whole": 0
+  },
+  "new_lost": 0,
+  "new_rec": 3,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 5,
+   "n": 32
+  }
+ },
+ "H1_1": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction asks which part of an object to grasp or touch, prefer the specific functional part (like a handle or stem) over a region that includes the entire object or its contents.",
+  "keep": false,
+  "all": 100.193,
+  "part": 100.193,
+  "whole": 0,
+  "d": {
+   "all": -2.403,
+   "part": -2.403,
+   "whole": 0
+  },
+  "new_lost": 6,
+  "new_rec": 2,
+  "flips": 11,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 7,
+   "n": 32
+  }
+ },
+ "H1_2": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction specifies a precise tool part for an action (like a knife tip or blade), keep the smaller, specific region and avoid switching to a larger region that includes the whole tool or unrelated parts.",
+  "keep": false,
+  "all": 101.574,
+  "part": 101.574,
+  "whole": 0,
+  "d": {
+   "all": -1.022,
+   "part": -1.022,
+   "whole": 0
+  },
+  "new_lost": 6,
+  "new_rec": 5,
+  "flips": 17,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 2,
+   "n": 32
+  }
+ },
+ "H1_3": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction asks for a surface to place an object on, select the region highlighting the tool's contact point (like a blade) rather than the external surface (like a cutting board) unless the instruction explicitly asks for the board itself.",
+  "keep": true,
+  "all": 103.403,
+  "part": 103.403,
+  "whole": 0,
+  "d": {
+   "all": 0.807,
+   "part": 0.807,
+   "whole": 0
+  },
+  "new_lost": 2,
+  "new_rec": 2,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 7,
+   "n": 32
+  }
+ },
+ "H1_4": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the alternative region is a small part inside the default region, keep the default region unless the instruction explicitly targets that specific sub-part for a unique function.",
+  "keep": false,
+  "all": 101.974,
+  "part": 101.974,
+  "whole": 0,
+  "d": {
+   "all": -0.622,
+   "part": -0.622,
+   "whole": 0
+  },
+  "new_lost": 5,
+  "new_rec": 2,
+  "flips": 14,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 11,
+   "n": 32
+  }
+ },
+ "H1_5": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Do not switch to a region containing liquid, ice, or internal contents when the instruction asks for a part to touch or hold, as these are not the intended contact points for manipulation.",
+  "keep": false,
+  "all": 102.67,
+  "part": 102.67,
+  "whole": 0,
+  "d": {
+   "all": 0.074,
+   "part": 0.074,
+   "whole": 0
+  },
+  "new_lost": 2,
+  "new_rec": 1,
+  "flips": 7,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 6,
+   "now": 6,
+   "n": 32
+  }
+ },
+ "H2_0": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction asks for a specific functional part like a handle, blade, or backrest, prefer the smaller region that isolates that part over a larger region containing the whole object.",
+  "keep": false,
+  "all": 94.926,
+  "part": 94.926,
+  "whole": 0,
+  "d": {
+   "all": -2.937,
+   "part": -2.937,
+   "whole": 0
+  },
+  "new_lost": 6,
+  "new_rec": 4,
+  "flips": 16,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 0,
+   "n": 25
+  }
+ },
+ "H2_1": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction describes an action requiring contact with a specific surface such as sitting, leaning, or placing a head, choose the region that covers the entire relevant surface rather than a small sub-part.",
+  "keep": false,
+  "all": 97.316,
+  "part": 97.316,
+  "whole": 0,
+  "d": {
+   "all": -0.547,
+   "part": -0.547,
+   "whole": 0
+  },
+  "new_lost": 6,
+  "new_rec": 4,
+  "flips": 17,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 8,
+   "n": 25
+  }
+ },
+ "H2_2": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction implies interacting with the interior or contents of an object, select the larger region representing the main body or container over a small region like a lid or rim.",
+  "keep": true,
+  "all": 99.041,
+  "part": 99.041,
+  "whole": 0,
+  "d": {
+   "all": 1.178,
+   "part": 1.178,
+   "whole": 0
+  },
+  "new_lost": 4,
+  "new_rec": 4,
+  "flips": 15,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 6,
+   "n": 25
+  }
+ },
+ "H2_3": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the instruction asks to press, switch, or activate a control, choose the smaller region that precisely targets the button or switch over a larger region encompassing the entire device.",
+  "keep": true,
+  "all": 100.693,
+  "part": 100.693,
+  "whole": 0,
+  "d": {
+   "all": 2.83,
+   "part": 2.83,
+   "whole": 0
+  },
+  "new_lost": 1,
+  "new_rec": 6,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 2,
+   "n": 25
+  }
+ },
+ "H2_4": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction involves gripping an object by its main body or wrapping fingers around it, the larger region covering the body is better than a smaller region highlighting only a handle.",
+  "keep": false,
+  "all": 94.624,
+  "part": 94.624,
+  "whole": 0,
+  "d": {
+   "all": -3.239,
+   "part": -3.239,
+   "whole": 0
+  },
+  "new_lost": 11,
+  "new_rec": 6,
+  "flips": 26,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 9,
+   "n": 25
+  }
+ },
+ "H2_5": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the two regions are separate parts, strictly follow the instruction's specific body part or object component mentioned (e.g., \"back\" vs. \"seat\") rather than assuming the default region is correct.",
+  "keep": false,
+  "all": 97.772,
+  "part": 97.772,
+  "whole": 0,
+  "d": {
+   "all": -0.091,
+   "part": -0.091,
+   "whole": 0
+  },
+  "new_lost": 3,
+  "new_rec": 3,
+  "flips": 9,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 4,
+   "now": 4,
+   "n": 25
+  }
+ }
+}

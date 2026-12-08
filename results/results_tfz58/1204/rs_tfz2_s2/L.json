@@ -1,0 +1,19 @@
+{
+ "L": [
+  "For separate regions representing different parts of the same object, choose the part designed for gripping (like a handle) over the main body or other non-grippable sections.",
+  "If the regions partly overlap, select the one that isolates the specific functional part needed for the action, such as the handle of scissors or the grip of a spoon.",
+  "Do not switch to a larger region that encompasses the whole object if the instruction implies a specific grip point, as the smaller, targeted region is usually more accurate.",
+  "If the instruction targets a specific part of an object, such as a handle for gripping, choose the region that isolates that part rather than one that includes the whole object or unrelated components.",
+  "When regions partly overlap, switch to the alternative only if it clearly excludes irrelevant items or focuses more precisely on the intended grasp point.",
+  "If the two regions are separate and one highlights a functional part like a handle while the other marks a non-graspable area like a blade or backrest, select the functional part."
+ ],
+ "from_": [
+  "H2",
+  "H2",
+  "H1",
+  "H1",
+  "H1",
+  "H1"
+ ],
+ "seed": 2
+}

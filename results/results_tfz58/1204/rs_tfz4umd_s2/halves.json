@@ -1,0 +1,62 @@
+{
+ "seed": 2,
+ "H": {
+  "H1": [
+   "bowl_08",
+   "cup_02",
+   "cup_03",
+   "knife_02",
+   "knife_04",
+   "knife_06",
+   "ladle_02",
+   "ladle_03",
+   "mallet_03",
+   "mug_02",
+   "mug_03",
+   "saw_01",
+   "scissors_03",
+   "scissors_07",
+   "shovel_02",
+   "spoon_02",
+   "trowel_02",
+   "turner_05",
+   "turner_06"
+  ],
+  "H2": [
+   "bowl_05",
+   "bowl_10",
+   "hammer_03",
+   "knife_11",
+   "mug_04",
+   "mug_06",
+   "mug_11",
+   "mug_15",
+   "mug_16",
+   "pot_01",
+   "scissors_05",
+   "scoop_01",
+   "shears_02",
+   "spoon_05",
+   "spoon_09",
+   "tenderizer_01",
+   "trowel_05",
+   "turner_01"
+  ]
+ },
+ "n_pairs": {
+  "H1": 201,
+  "H2": 179
+ },
+ "base": {
+  "H1": {
+   "all": 116.695,
+   "part": 58.756,
+   "whole": 57.939
+  },
+  "H2": {
+   "all": 110.289,
+   "part": 63.115,
+   "whole": 47.174
+  }
+ }
+}

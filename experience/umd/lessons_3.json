@@ -1,0 +1,772 @@
+[
+ {
+  "no": 1,
+  "cat": "find",
+  "text": "If the default candidate is a specific functional part found by the most methods, keep it even if another part candidate covers a larger percentage of the object.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "shears_02_00000286_cut",
+    "ADD"
+   ],
+   [
+    1,
+    "mug_06_00000226_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "tenderizer_01_00000166_pound",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 2,
+  "cat": "find",
+  "text": "If the default candidate is a specific object part found by many methods and its name matches the action's functional requirement, keep it even if other parts have higher method counts or cover more area.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "shears_02_00000286_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 3,
+  "cat": "find",
+  "text": "If the instruction implies a plural component, prefer a candidate with a plural name over a singular default, even if the default is found by more methods.",
+  "score": 7,
+  "hist": [
+   [
+    1,
+    "shovel_02_00000016_support",
+    "ADD"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_11_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "scissors_03_00000076_cut",
+    "EDIT"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_03_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_06_00000226_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_04_00000076_contain",
+    "UP"
+   ],
+   [
+    3,
+    "shears_02_00000286_grasp",
+    "DOWN"
+   ],
+   [
+    3,
+    "scissors_03_00000076_cut",
+    "UP"
+   ],
+   [
+    3,
+    "scissors_03_00000076_grasp",
+    "DOWN"
+   ],
+   [
+    3,
+    "shears_02_00000136_grasp",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 4,
+  "cat": "find",
+  "text": "If the instruction asks for a specific functional part, prefer a candidate explicitly named as that part over the default, even if the default has more methods.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "tenderizer_01_00000166_pound",
+    "ADD"
+   ],
+   [
+    1,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 5,
+  "cat": "find",
+  "text": "When the instruction asks for a specific functional part, prioritize the candidate whose name explicitly describes that function over candidates with higher method counts.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "tenderizer_01_00000166_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "turner_05_00000046_support",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 6,
+  "cat": "find",
+  "text": "If the default candidate is an object part with high method support, do not switch to another object part with low method support unless the default is clearly the whole object.",
+  "score": -2,
+  "hist": [
+   [
+    1,
+    "hammer_03_00000016_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 7,
+  "cat": "find",
+  "text": "If the instruction asks for a specific functional part, prefer a candidate explicitly named as that part over the whole object or a larger default, even if the whole object is found by more methods.",
+  "score": 9,
+  "hist": [
+   [
+    1,
+    "spoon_02_00000076_grasp",
+    "ADD"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "UP"
+   ],
+   [
+    3,
+    "tenderizer_01_00000166_pound",
+    "UP"
+   ],
+   [
+    3,
+    "spoon_02_00000076_grasp",
+    "UP"
+   ],
+   [
+    3,
+    "mug_02_00000136_contain",
+    "EDIT"
+   ],
+   [
+    3,
+    "mug_11_00000016_contain",
+    "UP"
+   ],
+   [
+    3,
+    "ladle_02_00000016_contain",
+    "UP"
+   ],
+   [
+    3,
+    "mug_03_00000016_contain",
+    "EDIT"
+   ],
+   [
+    3,
+    "mug_06_00000226_contain",
+    "EDIT"
+   ],
+   [
+    3,
+    "mug_04_00000076_contain",
+    "EDIT"
+   ],
+   [
+    3,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 8,
+  "cat": "find",
+  "text": "If the instruction asks for a specific part, prefer candidates labeled 'Object part' with semantically matching names over the default or 'Whole object' candidates.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "mug_02_00000136_contain",
+    "ADD"
+   ],
+   [
+    1,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 9,
+  "cat": "find",
+  "text": "If the instruction asks for a 'part' of an object, prefer candidates explicitly labeled as 'object part' over those labeled as 'whole object', regardless of method count.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "mug_11_00000016_contain",
+    "ADD"
+   ],
+   [
+    1,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 10,
+  "cat": "find",
+  "text": "If the default candidate is a small part found by many methods but the instruction implies a larger or plural component, check for candidates with plural names or larger coverage found by fewer methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "scissors_03_00000076_cut",
+    "ADD"
+   ],
+   [
+    2,
+    "scissors_03_00000076_cut",
+    "UP"
+   ],
+   [
+    2,
+    "scissors_03_00000076_grasp",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 11,
+  "cat": "find",
+  "text": "If the default candidate is a specific object part found by the most methods, keep it even if other parts have similar method counts.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "scissors_03_00000076_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "turner_06_00000046_support",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "mug_11_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 12,
+  "cat": "find",
+  "text": "If the instruction asks for a functional part that supports or performs an action, prefer the candidate covering the largest portion of the object over the default candidate, even if the default has more detection methods.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "turner_05_00000046_support",
+    "ADD"
+   ],
+   [
+    1,
+    "scissors_03_00000076_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "mug_02_00000136_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "tenderizer_01_00000166_pound",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 13,
+  "cat": "find",
+  "text": "If the instruction asks for a specific functional part, keep the default candidate if it is a precise part found by many methods, even if a plural-named candidate exists.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ladle_02_00000016_contain",
+    "ADD"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "UP"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_11_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_16_00000046_contain",
+    "EDIT"
+   ],
+   [
+    2,
+    "scissors_03_00000076_grasp",
+    "EDIT"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_03_00000016_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_06_00000226_contain",
+    "UP"
+   ],
+   [
+    2,
+    "mug_04_00000076_contain",
+    "UP"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_06_00000226_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "scissors_03_00000076_cut",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "shears_02_00000286_grasp",
+    "UP"
+   ],
+   [
+    3,
+    "tenderizer_01_00000166_pound",
+    "DOWN"
+   ],
+   [
+    3,
+    "spoon_02_00000076_grasp",
+    "DOWN"
+   ],
+   [
+    3,
+    "mug_02_00000136_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "mug_11_00000016_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "scissors_03_00000076_cut",
+    "DOWN"
+   ],
+   [
+    3,
+    "scissors_03_00000076_grasp",
+    "UP"
+   ],
+   [
+    3,
+    "ladle_02_00000016_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "mug_03_00000016_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "mug_06_00000226_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "mug_04_00000076_contain",
+    "DOWN"
+   ],
+   [
+    3,
+    "shears_02_00000136_grasp",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 14,
+  "cat": "find",
+  "text": "If the instruction asks for a functional part like 'support', do not keep the default candidate if it is a handle or non-functional part, even if found by many methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "turner_06_00000046_support",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 15,
+  "cat": "find",
+  "text": "If the instruction implies a container's opening (e.g., 'can contain'), prefer the candidate named 'mouth' or 'opening' over the main body part, even if the body is the default.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "mug_03_00000016_contain",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 16,
+  "cat": "find",
+  "text": "If the instruction asks for a 'part' of an object, do not keep the default candidate if it is labeled as the 'whole object', even if it has the highest method count.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "mug_06_00000226_contain",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 17,
+  "cat": "find",
+  "text": "If the default candidate is found by many methods and covers the main object, do not switch to a candidate described as 'too small' or a specific sub-part unless the instruction explicitly targets that sub-part.",
+  "score": -2,
+  "hist": [
+   [
+    1,
+    "bowl_05_00000136_contain",
+    "ADD"
+   ],
+   [
+    1,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 18,
+  "cat": "find",
+  "text": "If the default candidate is a part with the highest method count and its name matches the function in the instruction, keep it even if other parts have high counts.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "shears_02_00000136_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "spoon_02_00000076_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "mug_03_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 19,
+  "cat": "find",
+  "text": "Avoid selecting a candidate that is a subset of a larger functional part if the default candidate already covers the main functional area described.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "shears_02_00000136_grasp",
+    "ADD"
+   ],
+   [
+    2,
+    "mug_06_00000226_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 20,
+  "cat": "find",
+  "text": "If the default candidate is an object part found by many methods and matches the functional description, keep it even if other parts are found by fewer methods.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "scoop_01_00000046_grasp",
+    "ADD"
+   ],
+   [
+    1,
+    "tenderizer_01_00000136_grasp",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "mug_11_00000016_contain",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ladle_02_00000016_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 21,
+  "cat": "find",
+  "text": "Do not keep the default candidate if its name describes a part that cannot perform the action requested, even if it has the highest method count.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "shovel_02_00000136_support",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 22,
+  "cat": "find",
+  "text": "When the instruction specifies a functional part like 'grasp', prioritize the candidate named 'handle' over 'tines' or 'whole object', even if the handle has fewer method votes.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "tenderizer_01_00000136_grasp",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 23,
+  "cat": "find",
+  "text": "If the instruction asks for a part that can 'contain' something, do not select a handle or non-container part, even if it is a distinct object part found by methods.",
+  "score": 1,
+  "hist": [
+   [
+    2,
+    "mug_16_00000046_contain",
+    "ADD"
+   ],
+   [
+    2,
+    "mug_02_00000136_contain",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ }
+]

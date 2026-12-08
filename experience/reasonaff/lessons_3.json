@@ -1,0 +1,1347 @@
+[
+ {
+  "no": 1,
+  "cat": "find",
+  "text": "If the instruction asks where to place a body part to sit, choose the flat seating surface (e.g., 'table top') over the backrest or structural parts, even if the latter is the default or found by more methods.",
+  "score": 12,
+  "hist": [
+   [
+    1,
+    "ra_733",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_733",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1049",
+    "UP"
+   ],
+   [
+    2,
+    "ra_714",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1076",
+    "UP"
+   ],
+   [
+    2,
+    "ra_677",
+    "UP"
+   ],
+   [
+    3,
+    "ra_733",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1049",
+    "UP"
+   ],
+   [
+    3,
+    "ra_714",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1076",
+    "UP"
+   ],
+   [
+    3,
+    "ra_677",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 2,
+  "cat": "find",
+  "text": "If the default candidate is a small structural part found by many methods, change it to the whole object or a larger functional part if the instruction implies general interaction.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_1652",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_1652",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_311",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_2377",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_1049",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1652",
+    "UP"
+   ],
+   [
+    3,
+    "ra_311",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_2377",
+    "EDIT"
+   ],
+   [
+    3,
+    "ra_1049",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1076",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_733",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 3,
+  "cat": "give",
+  "text": "If the instruction asks for a specific part to perform an action, do not keep the default candidate if it is a different part, even if found by more methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_1763",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_1763",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1763",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1315",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1763",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1315",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1763",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 4,
+  "cat": "find",
+  "text": "If the default candidate is a specific part found by multiple methods, keep it even if another part has a slightly higher method count, unless the instruction explicitly targets a different mechanism.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ra_311",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_311",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_1652",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_714",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 5,
+  "cat": "other",
+  "text": "If the instruction asks for the part containing the liquid or the main body, do not keep the default candidate if it is a structural part like a stem or base, even if found by many methods.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ra_2290",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_2290",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 6,
+  "cat": "other",
+  "text": "If the instruction asks for a functional part for interaction, choose the candidate describing that part over the default 'whole object' or structural part, even if the default has more method votes.",
+  "score": 7,
+  "hist": [
+   [
+    1,
+    "ra_1313",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_1313",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1305",
+    "UP"
+   ],
+   [
+    2,
+    "ra_503",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1219",
+    "UP"
+   ],
+   [
+    2,
+    "ra_917",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_1305",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_917",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_2290",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1313",
+    "UP"
+   ],
+   [
+    3,
+    "ra_638",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1305",
+    "UP"
+   ],
+   [
+    3,
+    "ra_503",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1219",
+    "UP"
+   ],
+   [
+    3,
+    "ra_616",
+    "EDIT"
+   ],
+   [
+    3,
+    "ra_917",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1313",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_638",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1305",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_503",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1219",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_917",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 7,
+  "cat": "other",
+  "text": "If the instruction asks for a functional part to interact with, do not keep the default candidate if it is a tiny icon or small detail, even if found by many methods; choose a larger functional region instead.",
+  "score": 13,
+  "hist": [
+   [
+    1,
+    "ra_638",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_2290",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1313",
+    "UP"
+   ],
+   [
+    2,
+    "ra_638",
+    "UP"
+   ],
+   [
+    2,
+    "ra_503",
+    "UP"
+   ],
+   [
+    2,
+    "ra_616",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_917",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_2290",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1313",
+    "UP"
+   ],
+   [
+    3,
+    "ra_638",
+    "UP"
+   ],
+   [
+    3,
+    "ra_503",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1219",
+    "UP"
+   ],
+   [
+    3,
+    "ra_616",
+    "UP"
+   ],
+   [
+    3,
+    "ra_917",
+    "EDIT"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 8,
+  "cat": "other",
+  "text": "If the instruction asks about contents or capacity, prefer the 'whole object' candidate over parts like lids or openings, even if the part has more method votes.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_321",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 9,
+  "cat": "other",
+  "text": "If the instruction implies holding the entire object, choose the 'whole object' candidate over a 'part' candidate, even if the part has more method votes.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ra_1305",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_1305",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1219",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1591",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_1305",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1591",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 10,
+  "cat": "other",
+  "text": "If the instruction asks for a part to press down on to secure an object, prefer the whole object or a large surface area over a small handle or component, even if the small part is found by more methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_503",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 11,
+  "cat": "give",
+  "text": "If the instruction implies grasping the main body of an object, prefer a 'whole object' candidate over a 'part' candidate like a handle, even if the part is found by more methods.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ra_504",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_1763",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_504",
+    "UP"
+   ],
+   [
+    2,
+    "ra_2106",
+    "UP"
+   ],
+   [
+    2,
+    "ra_2121",
+    "DOWN"
+   ],
+   [
+    2,
+    "ra_1315",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_1763",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_2106",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1763",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_504",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_2106",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_1315",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1763",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_2106",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 12,
+  "cat": "find",
+  "text": "If the instruction implies stabilizing the entire object, prefer a 'whole object' candidate over a 'part' candidate, even if the part has more method votes.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_2339",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_2339",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_2339",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 13,
+  "cat": "other",
+  "text": "If a candidate is an object part but covers a very small fraction of the object, prefer a larger part or the default candidate if it better represents the functional area.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_1366",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_917",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_917",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 14,
+  "cat": "find",
+  "text": "If the instruction asks for a specific part to interact with, do not keep the default candidate if it is a different part, even if it has the highest method count.",
+  "score": -1,
+  "hist": [
+   [
+    1,
+    "ra_1049",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_1049",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1049",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1076",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 15,
+  "cat": "find",
+  "text": "If the instruction asks where to place a body part to sit, choose the seat surface over the backrest, even if the backrest is the default or found by more methods.",
+  "score": 11,
+  "hist": [
+   [
+    1,
+    "ra_714",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_733",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1049",
+    "UP"
+   ],
+   [
+    2,
+    "ra_714",
+    "UP"
+   ],
+   [
+    2,
+    "ra_1076",
+    "UP"
+   ],
+   [
+    2,
+    "ra_677",
+    "UP"
+   ],
+   [
+    3,
+    "ra_733",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1049",
+    "UP"
+   ],
+   [
+    3,
+    "ra_714",
+    "UP"
+   ],
+   [
+    3,
+    "ra_1076",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 16,
+  "cat": "other",
+  "text": "If the instruction asks to grip the object's body, choose the whole object candidate over a specific part, even if the part is the default or found by more methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_1219",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 17,
+  "cat": "other",
+  "text": "If the instruction asks what surface to place the object on, do not select the surface itself; keep the default candidate representing the object part.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_1591",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_616",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_616",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 18,
+  "cat": "find",
+  "text": "If the instruction asks for a functional part to interact with, do not select the candidate with the highest method count if a more semantically appropriate whole object or larger part exists.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ra_1076",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_311",
+    "DOWN"
+   ],
+   [
+    2,
+    "ra_2339",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_2377",
+    "EDIT"
+   ],
+   [
+    2,
+    "ra_677",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_1652",
+    "UP"
+   ],
+   [
+    3,
+    "ra_311",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_2339",
+    "EDIT"
+   ],
+   [
+    3,
+    "ra_2377",
+    "EDIT"
+   ],
+   [
+    3,
+    "ra_1076",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_677",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_733",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 19,
+  "cat": "find",
+  "text": "If the instruction asks where to place a body part for sitting, do not keep the default candidate if it is the backrest; instead, choose the candidate described as the seating surface or table top.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ra_677",
+    "ADD"
+   ],
+   [
+    3,
+    "ra_677",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 20,
+  "cat": "other",
+  "text": "If the instruction asks for a specific functional part of an object, do not keep the default candidate if it is labeled as the 'whole object' or a structural part like a 'footboard' that does not match the function.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_616",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_503",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_917",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 21,
+  "cat": "find",
+  "text": "If the instruction asks for a functional area like a grip or handle, prefer the candidate describing the whole functional part over one describing only a specific sub-feature like texture.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_113",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 22,
+  "cat": "find",
+  "text": "If the default candidate covers a significant functional part of the object and is found by many methods, keep it even if a smaller, more precise part is available.",
+  "score": -2,
+  "hist": [
+   [
+    1,
+    "ra_2005",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_2377",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_2377",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1652",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_714",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 23,
+  "cat": "other",
+  "text": "If the default candidate is a tiny part of the object, prefer a candidate described as the whole object, even if it has fewer method votes.",
+  "score": 1,
+  "hist": [
+   [
+    1,
+    "ra_917",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_1946",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 24,
+  "cat": "other",
+  "text": "If the instruction asks about a specific function or action, prefer the candidate describing the relevant part over the whole object, even if the whole object has high area coverage.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_1946",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_503",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_2290",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 25,
+  "cat": "give",
+  "text": "If the default candidate is a large part of an object, prefer a smaller, more specific part with a similar name if it better isolates the target area.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ra_2106",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_504",
+    "UP"
+   ],
+   [
+    2,
+    "ra_2106",
+    "UP"
+   ],
+   [
+    2,
+    "ra_2121",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_1763",
+    "DOWN"
+   ],
+   [
+    3,
+    "ra_504",
+    "UP"
+   ],
+   [
+    3,
+    "ra_2106",
+    "UP"
+   ],
+   [
+    3,
+    "ra_2121",
+    "DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 26,
+  "cat": "need",
+  "text": "If the instruction asks for a part to perform an action, and the default candidate is named a different part (like a lid), change to a candidate named the required body part, even if the default has more methods.",
+  "score": 3,
+  "hist": [
+   [
+    1,
+    "ra_291",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_291",
+    "EDIT"
+   ],
+   [
+    3,
+    "ra_291",
+    "UP"
+   ],
+   [
+    3,
+    "ra_291",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 27,
+  "cat": "find",
+  "text": "If the instruction implies handling the entire object (e.g., picking up), prefer the 'whole object' candidate over a specific part, even if the part has more detection methods.",
+  "score": 2,
+  "hist": [
+   [
+    1,
+    "ra_2377",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 28,
+  "cat": "give",
+  "text": "If the default candidate is a small object part found by many methods, keep it even if other candidates have names matching the instruction but cover a larger area.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_2121",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_2106",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_1315",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 29,
+  "cat": "operate",
+  "text": "If the default candidate is named as the target but has low detection consensus compared to an unnamed region, change to the unnamed region with higher consensus.",
+  "score": 4,
+  "hist": [
+   [
+    1,
+    "ra_351",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_351",
+    "UP"
+   ],
+   [
+    3,
+    "ra_351",
+    "UP"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 30,
+  "cat": "give",
+  "text": "If the instruction implies grasping or holding an object securely, prefer candidates labeled as the 'whole object' over small parts, even if the part is the default candidate.",
+  "score": 0,
+  "hist": [
+   [
+    1,
+    "ra_1315",
+    "ADD"
+   ],
+   [
+    1,
+    "ra_1763",
+    "VOTE_DOWN"
+   ],
+   [
+    1,
+    "ra_2106",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 1
+ },
+ {
+  "no": 31,
+  "cat": "find",
+  "text": "If the instruction asks where to place a tool tip, choose the functional part of the tool (e.g., blade) over a tiny tip region, even if the tip is the default.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ra_1652",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 32,
+  "cat": "other",
+  "text": "If the instruction asks for a functional part used for comfort or support, choose the main body over a structural part like a headboard, even if the structural part has more method votes.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ra_638",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 33,
+  "cat": "find",
+  "text": "If the instruction asks where to place a hand to stabilize an object, choose the whole object or the main body over a thin structural part like a stem, even if the part has more detections.",
+  "score": 0,
+  "hist": [
+   [
+    2,
+    "ra_2339",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_2339",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_2339",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 34,
+  "cat": "other",
+  "text": "If the instruction asks for a surface to place an object on, do not select an external object like a board; instead, keep the default candidate if it is the functional part of the object.",
+  "score": 2,
+  "hist": [
+   [
+    2,
+    "ra_1591",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 35,
+  "cat": "other",
+  "text": "If the instruction asks for a specific functional part for an action, choose that part over the default 'whole object' candidate, even if the default has more method votes.",
+  "score": -1,
+  "hist": [
+   [
+    2,
+    "ra_616",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_616",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1219",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_1305",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 36,
+  "cat": "find",
+  "text": "If the instruction asks where to place fingers to hold an object, keep the default candidate if it is described as the handle or grip, even if other candidates describe specific textured sub-parts.",
+  "score": 0,
+  "hist": [
+   [
+    2,
+    "ra_113",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_2377",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_2377",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 37,
+  "cat": "other",
+  "text": "If the instruction asks for a functional area to tap or interact with, choose a larger 'part' candidate over a tiny 'part' candidate, even if the tiny one has more method votes.",
+  "score": 0,
+  "hist": [
+   [
+    2,
+    "ra_917",
+    "ADD"
+   ],
+   [
+    2,
+    "ra_917",
+    "VOTE_DOWN"
+   ],
+   [
+    2,
+    "ra_638",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 2
+ },
+ {
+  "no": 38,
+  "cat": "find",
+  "text": "If the instruction asks where to place a body part to stabilize an object, choose the whole object or a large surface area over a small structural part like a stem, even if the part has more method detections.",
+  "score": 2,
+  "hist": [
+   [
+    3,
+    "ra_2339",
+    "ADD"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 39,
+  "cat": "other",
+  "text": "If the instruction asks for a surface to place the object on, do not select an external object; keep the default candidate if it is a part of the object.",
+  "score": 0,
+  "hist": [
+   [
+    3,
+    "ra_1591",
+    "ADD"
+   ],
+   [
+    3,
+    "ra_1591",
+    "VOTE_DOWN"
+   ],
+   [
+    3,
+    "ra_638",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ },
+ {
+  "no": 40,
+  "cat": "give",
+  "text": "If the instruction asks for a specific small part to perform an action, prefer the smallest candidate with the matching name over larger candidates, even if the larger ones cover more of the object.",
+  "score": 1,
+  "hist": [
+   [
+    3,
+    "ra_2121",
+    "ADD"
+   ],
+   [
+    3,
+    "ra_1763",
+    "VOTE_DOWN"
+   ]
+  ],
+  "scope": "this_action",
+  "judged_it": 3
+ }
+]

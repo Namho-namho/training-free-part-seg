@@ -1,0 +1,266 @@
+{
+ "H1_0": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When the instruction asks to retrieve a specific object, prefer the region that highlights the entire object over one that only marks a small part like a handle or lens.",
+  "keep": false,
+  "all": 75.351,
+  "part": 42.564,
+  "whole": 32.787,
+  "d": {
+   "all": -8.588,
+   "part": -10.514,
+   "whole": 1.927
+  },
+  "new_lost": 16,
+  "new_rec": 2,
+  "flips": 30,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 8,
+   "n": 11
+  }
+ },
+ "H1_1": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the instruction targets a specific part of an object, such as a handle for gripping, choose the region that isolates that part rather than one that includes the whole object or unrelated components.",
+  "keep": true,
+  "all": 84.441,
+  "part": 54.409,
+  "whole": 30.032,
+  "d": {
+   "all": 0.502,
+   "part": 1.331,
+   "whole": -0.828
+  },
+  "new_lost": 1,
+  "new_rec": 2,
+  "flips": 12,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 0,
+   "n": 11
+  }
+ },
+ "H1_2": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "When regions partly overlap, switch to the alternative only if it clearly excludes irrelevant items or focuses more precisely on the intended grasp point.",
+  "keep": true,
+  "all": 84.361,
+  "part": 53.261,
+  "whole": 31.099,
+  "d": {
+   "all": 0.422,
+   "part": 0.183,
+   "whole": 0.239
+  },
+  "new_lost": 1,
+  "new_rec": 1,
+  "flips": 8,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 2,
+   "n": 11
+  }
+ },
+ "H1_3": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "If the two regions are separate and one highlights a functional part like a handle while the other marks a non-graspable area like a blade or backrest, select the functional part.",
+  "keep": true,
+  "all": 84.217,
+  "part": 53.354,
+  "whole": 30.863,
+  "d": {
+   "all": 0.278,
+   "part": 0.276,
+   "whole": 0.003
+  },
+  "new_lost": 1,
+  "new_rec": 1,
+  "flips": 6,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 2,
+   "n": 11
+  }
+ },
+ "H1_4": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Do not switch to a larger region that encompasses the whole object if the instruction implies a specific grip point, as the smaller, targeted region is usually more accurate.",
+  "keep": true,
+  "all": 84.947,
+  "part": 54.917,
+  "whole": 30.03,
+  "d": {
+   "all": 1.008,
+   "part": 1.839,
+   "whole": -0.83
+  },
+  "new_lost": 1,
+  "new_rec": 3,
+  "flips": 10,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 0,
+   "n": 11
+  }
+ },
+ "H1_5": {
+  "half": "H1",
+  "tested_on": "H2",
+  "exp": "Avoid selecting a region that includes multiple objects or background elements when the alternative region isolates the single target object mentioned in the instruction.",
+  "keep": false,
+  "all": 81.502,
+  "part": 49.929,
+  "whole": 31.573,
+  "d": {
+   "all": -2.437,
+   "part": -3.149,
+   "whole": 0.713
+  },
+  "new_lost": 4,
+  "new_rec": 1,
+  "flips": 12,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 1,
+   "now": 3,
+   "n": 11
+  }
+ },
+ "H2_0": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the instruction is to bring or hand an object, prefer the region highlighting the handle or the main body over a small functional part like a cap, button, or specific pattern.",
+  "keep": false,
+  "all": 65.628,
+  "part": 28.219,
+  "whole": 37.409,
+  "d": {
+   "all": -0.205,
+   "part": 0.506,
+   "whole": -0.711
+  },
+  "new_lost": 3,
+  "new_rec": 5,
+  "flips": 20,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H2_1": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the alternative region is a small part inside the default region, keep the default region unless the instruction specifically targets that small part for operation.",
+  "keep": false,
+  "all": 63.475,
+  "part": 25.419,
+  "whole": 38.056,
+  "d": {
+   "all": -2.358,
+   "part": -2.294,
+   "whole": -0.064
+  },
+  "new_lost": 3,
+  "new_rec": 2,
+  "flips": 14,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H2_2": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "When the default region is a small part inside the larger alternative region, switch to the alternative only if the task requires interacting with the entire object rather than just the specific part.",
+  "keep": false,
+  "all": 61.173,
+  "part": 23.731,
+  "whole": 37.443,
+  "d": {
+   "all": -4.66,
+   "part": -3.982,
+   "whole": -0.677
+  },
+  "new_lost": 5,
+  "new_rec": 0,
+  "flips": 16,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H2_3": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "For separate regions representing different parts of the same object, choose the part designed for gripping (like a handle) over the main body or other non-grippable sections.",
+  "keep": true,
+  "all": 70.0,
+  "part": 32.685,
+  "whole": 37.315,
+  "d": {
+   "all": 4.167,
+   "part": 4.972,
+   "whole": -0.805
+  },
+  "new_lost": 3,
+  "new_rec": 6,
+  "flips": 17,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 1,
+   "n": 7
+  }
+ },
+ "H2_4": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "Do not switch to an alternative region that highlights a different object or an unrelated part when the default region already correctly identifies the target object.",
+  "keep": false,
+  "all": 64.595,
+  "part": 26.311,
+  "whole": 38.284,
+  "d": {
+   "all": -1.238,
+   "part": -1.402,
+   "whole": 0.164
+  },
+  "new_lost": 2,
+  "new_rec": 2,
+  "flips": 11,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 5,
+   "n": 7
+  }
+ },
+ "H2_5": {
+  "half": "H2",
+  "tested_on": "H1",
+  "exp": "If the regions partly overlap, select the one that isolates the specific functional part needed for the action, such as the handle of scissors or the grip of a spoon.",
+  "keep": true,
+  "all": 67.925,
+  "part": 29.929,
+  "whole": 37.996,
+  "d": {
+   "all": 2.092,
+   "part": 2.216,
+   "whole": -0.124
+  },
+  "new_lost": 2,
+  "new_rec": 5,
+  "flips": 11,
+  "part_narrow_to_wide_wrong_pass": {
+   "base": 3,
+   "now": 2,
+   "n": 7
+  }
+ }
+}
