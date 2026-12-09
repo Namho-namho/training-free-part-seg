@@ -139,7 +139,7 @@ def render():
     # 4 1단계
     runs = [r.get("cid") for r in V.get("runs", [])]
     tiles = [(overlay(photo, mk(R["j2"]), COL["comp"]), [f"5번 고른 결과: {', '.join('C%s' % c for c in runs)}", f"1단계 1위 = C{R['j2']}", f"비교 후보 = C{comp}" if comp is not None else "기본 후보 없음"], COL["comp"])]
-    panel("1단계: 보기 목록 글만 보고 5번 고름 (순서 섞음)", tiles, 1, tw=900, th=600).save(f"{OUT}/04_stage1.jpg", quality=90)
+    panel("1단계: 원본 사진과 후보 표를 보고 5번 고름 (순서 섞음)", tiles, 1, tw=900, th=600).save(f"{OUT}/04_stage1.jpg", quality=90)
     # 5 2단계
     ans = []
     if d is not None and comp is not None and comp != d:
