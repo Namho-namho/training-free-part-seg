@@ -55,7 +55,7 @@ STEPS = [
     ("1 후보 생성: 상자 → Rex-Omni + SAM 2.1", "rexsam", "grpo_pipeline/tfz_pool.py rex", {}),
     ("2 후보 정리: 중복 합치기 · 보기 5개", "ipeval", "grpo_pipeline/tfz_testprep.py", {}),
     ("3 1단계 준비: 경험 파일 연결", "ipeval", f"grpo_pipeline/tfz40_hprep.py --bench {BENCH} --src test --pool {TAG}", {}),
-    ("3 1단계: 글 판단 5번", "qwen35", f"grpo_pipeline/tfz_gpu.py val --it 3 --cond J2 --tag {FT} --tbv k5", {}),
+    ("3 1단계: 후보 이름으로 선택 5번", "qwen35", f"grpo_pipeline/tfz_gpu.py val --it 3 --cond J2 --tag {FT} --tbv k5", {}),
     ("4 2단계 준비: 그림", "ipeval", f"grpo_pipeline/tfz36_prep.py --tag {FT} --set dev", {}),
     ("4 2단계: 그림 비교 (순서 바꿔 두 번)", "qwen35", f"grpo_pipeline/tfz36_gpu.py --tag {FT} --set dev --L {L_JSON} --need", {}),
     ("5 최종 고름", "ipeval", f"grpo_pipeline/tfz40_hpick.py --bench {BENCH} --mode test --pool {TAG}", {}),
