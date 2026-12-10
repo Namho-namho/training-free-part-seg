@@ -1,0 +1,245 @@
+{
+ "tfz3ra": {
+  "n_photos": 600,
+  "n_gt_empty": 0,
+  "cand_per_photo_mean": 24.43,
+  "pool_all": {
+   "n": 14659,
+   "Whole object": {
+    "count": 1137,
+    "frac": 0.0776
+   },
+   "Object part": {
+    "count": 12536,
+    "frac": 0.8552
+   },
+   "Outside the object": {
+    "count": 986,
+    "frac": 0.0673
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "pool_iou50": {
+   "n": 1945,
+   "Whole object": {
+    "count": 297,
+    "frac": 0.1527
+   },
+   "Object part": {
+    "count": 1633,
+    "frac": 0.8396
+   },
+   "Outside the object": {
+    "count": 15,
+    "frac": 0.0077
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "options_all": {
+   "n": 3000,
+   "Whole object": {
+    "count": 585,
+    "frac": 0.195
+   },
+   "Object part": {
+    "count": 2308,
+    "frac": 0.7693
+   },
+   "Outside the object": {
+    "count": 107,
+    "frac": 0.0357
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "options_iou50": {
+   "n": 769,
+   "Whole object": {
+    "count": 174,
+    "frac": 0.2263
+   },
+   "Object part": {
+    "count": 591,
+    "frac": 0.7685
+   },
+   "Outside the object": {
+    "count": 4,
+    "frac": 0.0052
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  }
+ },
+ "tfz4umd": {
+  "n_photos": 2004,
+  "n_gt_empty": 240,
+  "cand_per_photo_mean": 13.51,
+  "pool_all": {
+   "n": 27081,
+   "Whole object": {
+    "count": 5163,
+    "frac": 0.1907
+   },
+   "Object part": {
+    "count": 18611,
+    "frac": 0.6872
+   },
+   "Outside the object": {
+    "count": 3307,
+    "frac": 0.1221
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "pool_iou50": {
+   "n": 5674,
+   "Whole object": {
+    "count": 516,
+    "frac": 0.0909
+   },
+   "Object part": {
+    "count": 4764,
+    "frac": 0.8396
+   },
+   "Outside the object": {
+    "count": 394,
+    "frac": 0.0694
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "options_all": {
+   "n": 9987,
+   "Whole object": {
+    "count": 3358,
+    "frac": 0.3362
+   },
+   "Object part": {
+    "count": 5702,
+    "frac": 0.5709
+   },
+   "Outside the object": {
+    "count": 927,
+    "frac": 0.0928
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  },
+  "options_iou50": {
+   "n": 2530,
+   "Whole object": {
+    "count": 367,
+    "frac": 0.1451
+   },
+   "Object part": {
+    "count": 1940,
+    "frac": 0.7668
+   },
+   "Outside the object": {
+    "count": 223,
+    "frac": 0.0881
+   },
+   "No object mask": {
+    "count": 0,
+    "frac": 0.0
+   }
+  }
+ },
+ "tfz2": {
+  "n_photos": 1012,
+  "n_gt_empty": 0,
+  "cand_per_photo_mean": 20.3,
+  "pool_all": {
+   "n": 20548,
+   "Whole object": {
+    "count": 2214,
+    "frac": 0.1077
+   },
+   "Object part": {
+    "count": 14666,
+    "frac": 0.7137
+   },
+   "Outside the object": {
+    "count": 3662,
+    "frac": 0.1782
+   },
+   "No object mask": {
+    "count": 6,
+    "frac": 0.0003
+   }
+  },
+  "pool_iou50": {
+   "n": 3253,
+   "Whole object": {
+    "count": 563,
+    "frac": 0.1731
+   },
+   "Object part": {
+    "count": 2333,
+    "frac": 0.7172
+   },
+   "Outside the object": {
+    "count": 354,
+    "frac": 0.1088
+   },
+   "No object mask": {
+    "count": 3,
+    "frac": 0.0009
+   }
+  },
+  "options_all": {
+   "n": 5030,
+   "Whole object": {
+    "count": 1006,
+    "frac": 0.2
+   },
+   "Object part": {
+    "count": 3319,
+    "frac": 0.6598
+   },
+   "Outside the object": {
+    "count": 701,
+    "frac": 0.1394
+   },
+   "No object mask": {
+    "count": 4,
+    "frac": 0.0008
+   }
+  },
+  "options_iou50": {
+   "n": 1289,
+   "Whole object": {
+    "count": 284,
+    "frac": 0.2203
+   },
+   "Object part": {
+    "count": 863,
+    "frac": 0.6695
+   },
+   "Outside the object": {
+    "count": 141,
+    "frac": 0.1094
+   },
+   "No object mask": {
+    "count": 1,
+    "frac": 0.0008
+   }
+  }
+ }
+}
