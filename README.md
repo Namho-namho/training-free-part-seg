@@ -11,13 +11,17 @@
 
 ---
 
-## 결과 요약 (test, gIoU / cIoU)
+## 결과 요약 (같은 300장, gIoU / cIoU)
 
-| 방법 | ReasonAff 600 | UMD 2,004쌍 | 3DOI 1,012 |
+벤치마크마다 id 정렬 → Random(0) 섞기 → 앞 300장입니다(UMD는 300쌍). 비교군 MLLM은 모두 Qwen3.5-27B NF4입니다.
+
+| 방법 | ReasonAff 300 | UMD 300쌍 | 3DOI 300 |
 |---|---|---|---|
-| A4-Agent (Qwen3.5-27B, Dreamer 없음) | 0.473 / 0.352 | 0.584 / 0.395 | **0.624 / 0.502** |
-| **Ours** | **0.556 / 0.444** | **0.629 / 0.466** | 0.607 / 0.463 |
-| Ours − A4-Agent, gIoU [95% 구간] | +0.083 [+0.059, +0.107] | +0.045 [+0.031, +0.060] | −0.017 [−0.038, +0.004] |
+| A4-Agent (Dreamer) | 0.489 / 0.369 | 0.576 / 0.275 | **0.635 / 0.517** |
+| A-Harness | 0.476 / 0.364 | 0.488 / 0.318 | 0.531 / 0.341 |
+| **Ours** | **0.555 / 0.424** | **0.647 / 0.496** | 0.605 / 0.420 |
+| Ours − A4-Agent, gIoU [95% 구간] | +0.066 [+0.027, +0.104] | +0.071 [+0.046, +0.098] | −0.029 [−0.071, +0.015] |
+| Ours − A-Harness, gIoU [95% 구간] | +0.080 [+0.040, +0.121] | +0.159 [+0.122, +0.195] | +0.074 [+0.033, +0.119] |
 
 전체 표는 아래 [표 1](#표-1--test-전체)과 [표 2](#표-2--같은-300장)에 있습니다. 숫자의 기준 문서는 `results/final_results.md`입니다.
 
@@ -207,7 +211,7 @@ python demo/demo.py --image my_photo.jpg --instruction "Turn on the tap to fill 
 
 ## 표 1 — test 전체
 
-gIoU / cIoU. 실패(오류 · 마스크 없음 · 답 못 읽음)는 빈 마스크로 셉니다. Ours · A4-Agent는 같은 Qwen3.5-27B NF4를 씁니다.
+gIoU / cIoU. 실패(오류 · 마스크 없음 · 답 못 읽음)는 빈 마스크로 셉니다. Ours는 Qwen3.5-27B NF4를 씁니다. A4-Agent · A-Harness 같은 학습 없는 비교군은 [표 2](#표-2--같은-300장)(같은 300장)에서 비교합니다.
 
 | 방법 | 학습 | ReasonAff 600 | UMD 2,004 | 3DOI 1,012 |
 |---|---|---|---|---|
@@ -215,7 +219,6 @@ gIoU / cIoU. 실패(오류 · 마스크 없음 · 답 못 읽음)는 빈 마스�
 | LISA-7B-v1 | 세 벤치마크 아님 | 0.224 / 0.200 † | 0.242 / 0.080 † | 0.223 / 0.149 † |
 | Affordance-R1 | **ReasonAff로 학습** | 0.671 / 0.613 | 0.426 / 0.369 | 0.513 / 0.422 (답 못 읽음 11) |
 | Vision Reasoner-7B | 세 벤치마크 아님 | 0.415 / 0.319 | 0.346 / 0.189 | 0.499 / 0.303 |
-| A4-Agent (Dreamer 없음) | 없음 | 0.473 / 0.352 | 0.584 / 0.395 | 0.624 / 0.502 |
 | **Ours** | 없음 | **0.556 / 0.444** | **0.629 / 0.466** | 0.607 / 0.463 |
 | Ours (경험 없음) | 없음 | 0.541 / 0.446 | 0.598 / 0.447 | 0.558 / 0.415 |
 
@@ -230,14 +233,14 @@ gIoU / cIoU. 실패(오류 · 마스크 없음 · 답 못 읽음)는 빈 마스�
 | SAM3 Agent | 0.515 / 0.348 | 0.524 / 0.214 | 0.524 / 0.321 |
 | VASA | 0.522 / 0.448 | 0.514 / 0.166 | 0.530 / 0.297 |
 | Evol-SAM3 | 0.513 / 0.356 | 0.469 / 0.249 | 0.510 / 0.295 |
-| A4-Agent (Dreamer 없음) | 0.484 / 0.323 | 0.592 / 0.337 | 0.616 / 0.457 |
-| A4-Agent (Dreamer 있음), 앞 150장만 | 0.509 / 0.375 | 0.568 / 0.349 | 0.632 / 0.535 |
-| **Ours** | **0.555 / 0.424** | **0.647 / 0.496** | **0.605 / 0.420** |
+| A4-Agent (Dreamer) | 0.489 / 0.369 | 0.576 / 0.275 | **0.635 / 0.517** |
+| A-Harness | 0.476 / 0.364 | 0.488 / 0.318 | 0.531 / 0.341 |
+| **Ours** | **0.555 / 0.424** | **0.647 / 0.496** | 0.605 / 0.420 |
 | Ours (경험 없음) | 0.544 / 0.413 | 0.622 / 0.460 | 0.540 / 0.371 |
 
-Dreamer 줄은 같은 목록의 앞 150장만 돌렸습니다. 같은 150장에서 Ours − A4-Agent(Dreamer)는 ReasonAff +0.058 [+0.007, +0.108], UMD +0.053 [+0.018, +0.086], 3DOI −0.044 [−0.101, +0.015]입니다.
+Ours − 비교군 15칸 중 13칸은 gIoU 구간이 0보다 큽니다. ReasonAff VASA(+0.033 [−0.004, +0.070])와 3DOI A4-Agent(−0.029 [−0.071, +0.015])는 0을 걸칩니다. ReasonAff VASA는 cIoU에서는 방향이 반대입니다(−0.024).
 
-Ours − 비교군 12칸 중 10칸은 gIoU 구간이 0보다 큽니다. ReasonAff VASA(+0.033 [−0.004, +0.070])와 3DOI A4-Agent(−0.011 [−0.051, +0.029])는 0을 걸칩니다. ReasonAff VASA는 cIoU에서는 방향이 반대입니다(−0.024).
+Dreamer를 끈 A4-Agent의 참고 값(test 전체, 같은 300장)은 `results/final_results.md` §1 · §2에 있습니다.
 
 ---
 
@@ -247,30 +250,34 @@ Ours − 비교군 12칸 중 10칸은 gIoU 구간이 0보다 큽니다. ReasonAf
 
 | final_results.md | 내용 | 결과 파일 |
 |---|---|---|
-| §1 표 1 (Ours · 경험 없음 · A4) | test 전체 점수, 짝 차이 | `results_tfz58/1204/c_stage_1206b.json` |
+| §1 표 1 (Ours · 경험 없음) | test 전체 점수, 짝 차이 | `results_tfz58/1204/c_stage_1206b.json` |
 | §1 표 1 (실패 수) | 항목별 실패 · 빠짐 | `results_tfz46/score46_tfz3ra_s1.json`, `score46_tfz4umd_s1.json`, `score46_tfz2_s2.json` |
 | §1 표 1 (학습 기반 모델) | AffordanceVLM · LISA · Affordance-R1 · Vision Reasoner | `results_tfz58/1204/lm_score_{ra,umd,3doi}_{val,affr1,vr}.json`, `results_tfz58/1203/lm_score_3doi.json`, `results_tfz55/lm_score_umd_s1.json` |
 | §1 표 1 (논문 값) | 논문에 보고된 숫자 | `results_tfz37/numbers_1d.md` |
 | §1-D 부록 | 두 형식 값, RAGNet 공식 경로 | `results_tfz58/1203/lm_score_chat_ra.json`, `results_tfz58/1204/lm_score_3doi_ragval.json` |
 | §2 표 2 | 같은 300장 점수와 짝 차이 | `results_tfz58/1204/t2_1206b_final300.json` |
-| §2 Dreamer 줄 · §2-D | 앞 150장, A4-Agent(Dreamer)와의 짝 차이 | `results_tfz58/1204/t2_a4d_final.json`, 부위만: `t2_s51_a4d.json` |
+| §2-E | A4-Agent(Dreamer) 같은 300장 점수, 짝 차이, 부위 · 물체 전체 층 | `results_tfz58/1211/t2x_a4d300.json`, 층: `t2x_s51_a4d300.json`, 2단계 재축적 비교: `rs_a4d300.json` |
 | §3 부위 사진 | 층 정의, 부위 · 물체 전체 | `results_tfz51/strata_s2.json`, `c_stage_1206b.json`, `results_tfz58/1204/t2_s51.json` |
 | §4 단계별 경험 몫 | 경험 빼기 조건별 차이 | `c_stage_1206b.json`, `results_tfz58/1204/c_stage_a5_tfz2_tfz3ra.json`, `rs_test_tfz4umd.json` |
 | §5 2단계 경험 재현 | 다시 쌓은 경험 문장, 몫 | `results_tfz58/1204/rs_<태그>_s{1,2}/`, `rs_dev_<태그>.json`, `rs_test*.json`, `rs_a4.json` |
 | §6 편향 확인 | 후보 · 1단계 · 2단계 편향 | `results_tfz58/bias_{test,dev,exp}.json`, `results_tfz58/1204/a2_<태그>.json` |
 | §7 그 밖의 진단 | 경험 합치기, 가짜 경험, UMD 겹침, 3DOI 물체 전체 | `results_tfz58/1204/a2m_<태그>.json`, `results_tfz37/ctrl39/ctrl39.json`, `results_tfz44/j2c_<태그>.json`, `results_tfz58/d2.json`, `d3.json` |
 | §9 후보 재현율 | 층별 누적 재현율 | `results_tfz47/pool_stats_<태그>.json`, `results_tfz47/candfig.json` |
+| §12 1단계 경험 재현 | 다시 쌓은 1단계 경험의 몫, 같은 300장 A4-Agent(Dreamer) 비교 | `results_tfz58/1213/q_test.json`, `q_a4d300.json` |
+| §13 A-Harness | 같은 300장 점수, 짝 차이, UMD 나누기, 은행 검색, 실패 | `results_tfz58/1213/ah58_s51_300.json` |
 | (채점 대조) | 코드 · 경험 해시, 영상 묶음 | `results_tfz37/hash41.txt`, `groups42.json` |
 
 ---
 
 ## 한계
 
-- **3DOI에서는 A4-Agent보다 낫다고 말할 수 없습니다.** test 전체 −0.017 [−0.038, +0.004]입니다. 물체 전체가 정답인 사진(611장)에서는 A4-Agent가 낫습니다(−0.031 [−0.058, −0.004]).
+- **3DOI에서는 A4-Agent보다 낫다고 말할 수 없습니다.** 같은 300장에서 Ours − A4-Agent(Dreamer)는 gIoU −0.029 [−0.071, +0.015]이고, cIoU는 −0.096 [−0.178, −0.002]로 A4-Agent가 높습니다. 부위가 정답인 사진(117장) −0.044 [−0.104, +0.020], 물체 전체가 정답인 사진(183장) −0.020 [−0.070, +0.036]도 모두 0을 걸칩니다.
 - **ReasonAff의 경험 몫은 작습니다.** gIoU에서만 보이는 작은 값이고 cIoU에서는 확인되지 않습니다.
-- **2단계 경험의 재현성**: 같은 코드로 경험을 다시 쌓으면(반쪽 나누기 seed만 바꿈) test에서는 6번 모두 몫이 0보다 컸지만, 개발용 200장에서는 6번 중 1번만 구간이 0보다 컸습니다. 몫의 크기도 seed마다 다릅니다.
-- **UMD 경험용 도구 37개가 모두 test에도 있습니다.** 이 도구들의 쌍을 빼고 세면 Ours − A4-Agent는 +0.039 [+0.022, +0.055]입니다(전체 +0.045).
-- **비교군은 원 논문 설정이 아닙니다.** MLLM을 모두 Qwen3.5-27B NF4로 바꿨고, A4-Agent의 장면 생성(Dreamer)은 일부 사진에서만 돌렸습니다. 바꾼 점은 `baselines/baseline_changes.md`에 있습니다.
+- **경험의 재현성**
+  - 2단계: 같은 코드로 경험을 다시 쌓으면(반쪽 나누기 seed만 바꿈) test에서는 6번 모두 몫이 0보다 컸지만, 개발용 200장에서는 6번 중 1번만 구간이 0보다 컸습니다. 몫의 크기도 seed마다 다릅니다.
+  - 1단계: 같은 쌓기를 seed만 바꿔 두 번 다시 하면, test에서 몫의 구간이 0보다 큰 경우는 6번 중 3번입니다(3DOI 2/2, ReasonAff 1/2, UMD 0/2). UMD는 본 실험의 1단계 몫도 0을 걸칩니다. 같은 300장에서 A4-Agent(Dreamer) 대비 판정은 두 seed 모두 본 실험과 같습니다(`final_results.md` §12).
+- **UMD 경험용 도구 37개가 모두 test에도 있습니다.** 이 도구들의 쌍을 뺀 test 1,306쌍(68개 도구)에서 Ours는 0.623 / 0.433입니다(test 전체 2,004쌍: 0.629 / 0.466).
+- **비교군은 원 논문 설정이 아닙니다.** MLLM을 모두 Qwen3.5-27B NF4로 바꿨습니다. A4-Agent는 장면 생성(Dreamer)을 켜고 같은 300장 전부에서 돌렸습니다. 바꾼 점은 `baselines/baseline_changes.md`에, A-Harness의 바꾼 점은 `results/final_results.md` §13-G에 있습니다.
 - **GPU에 따라 고름이 조금 달라질 수 있습니다.** 최종 실행의 일부는 A6000, 일부는 A5000에서 돌렸습니다(`final_results.md` §4).
 - **Rex-Omni 가중치는 비상업 연구용 라이선스**입니다. 후보 생성에 이 경로가 들어 있으므로 상업적으로 쓰려면 따로 확인해야 합니다.
 
@@ -293,6 +300,7 @@ Ours − 비교군 12칸 중 10칸은 gIoU 구간이 0보다 큽니다. ReasonAf
 | facebookresearch/segment-anything | 확인 못 함 (pip 설치, 커밋 기록 없음) | 후보 생성 (점) | Apache-2.0 (근거: 서버에 설치된 `segment_anything-1.0` 패키지의 LICENSE 파일. 클론이 아님) |
 | TencentCloudADP/youtu-agent (Training-Free GRPO) | — | 경험 축적 방식 참고 (코드 사용 없음) | — |
 | EnVision-Research/A4-Agent | cb83d39 | 비교군 (뽑기 설정 패치와 실행 스크립트 일부는 저장소에 없음, baseline_changes.md §18 · §21) | LICENSE 파일 없음 |
+| tenplusgood/A-Harness | 37d2be1 | 비교군 (실행기 · 상식 은행 만들기 · 바꾼 원 코드는 저장소에 없음, 바꾼 점은 final_results.md §13-G) | LICENSE 파일 없음 |
 | Wayne2Wang/VASA | 7310a0b | 비교군 | MIT |
 | AHideoKuzeA/Evol-SAM3 | 29b46c2 | 비교군 (실행기와 고친 원 코드는 저장소에 없음, §18 · §20) | MIT |
 | wudongming97/AffordanceNet (AffordanceVLM) | bf5a171 | 비교군 (실행기는 저장소에 없음, 다시 만드는 법 §19) | LICENSE 파일 없음 |
